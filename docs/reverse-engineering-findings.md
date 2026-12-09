@@ -27,14 +27,17 @@ APK asli dapat dipasang setelah dibuat ulang dengan `targetSdk=22`, tetapi game 
 4. Instruksi pada fungsi crash membaca pointer dari alamat nol. Ini mengonfirmasi null dereference saat gambar logo dirender; asal nilai null belum terbukti.
 5. Untuk build dengan `targetSdk >= 23`, Android 14 menolak memuat `libgame.so` karena dynamic text relocations (`DT_TEXTREL`). Mengubah target SDK saja tidak menyelesaikan crash dan justru menggagalkan pemuatan library.
 6. APK memiliki aset `assets/common/game_res/Logo.png.jpg`. Entri ZIP-nya disimpan tanpa kompresi, dan kode Java menetapkan `GAME_ASSETS_PATH="common/game_res"` serta akhiran `.jpg`.
-7. Probe sementara pada `WrapperJinterface.GetFileDescriptor` lolos verifikasi class setelah perbaikan instrumentasi, tetapi tidak menghasilkan log `HGAssetProbe` sebelum crash. Dengan demikian belum ada bukti bahwa metode itu dipanggil pada jalur pemuatan logo; keberadaan aset di ZIP juga belum membuktikan native berhasil membukanya atau mendekodenya.
-8. Trace statis mempersempit jalur aset: `LoadFile` memanggil `CS_knlGetResourceID`; fungsi itu mengembalikan `-1` jika global `theResourceManager` null, atau meneruskan permintaan ke `ResourceManager::Add`. `Add` mencoba cache lalu `File::Open`; `File::Open` menyelesaikan path melalui `File::GetFullPathName` sebelum mencoba `open()`.
-9. `File::GetFullPathName` memiliki cabang yang memanggil `CS_fsGetFileDescriptor`/`jGetFileDescriptorEx`, tetapi percobaan runtime tidak merekam callback Java tersebut. Belum diketahui apakah lookup memilih cabang path lain atau callback JNI gagal/terlewati. Ini mempersempit pencarian, bukan membuktikan akar masalah.
-10. Pada jalur statis `nativeInit`, `jGetRenderer` mengembalikan `5`, lalu nilai itu diteruskan ke `InitializeApp`. Jalur tersebut membuat `ResourceManager` dan menulis pointer ke `theResourceManager`; cabang normal `CountryInformation::Initialize` kembali tanpa membersihkan manager. Ini membuat hipotesis manager null kurang mungkin pada jalur startup normal, tetapi pointer belum diperiksa langsung saat runtime dan panggilan lain masih perlu dikesampingkan.
-11. Instrumentasi Java pada APK diagnostik package terpisah merekam `onSurfaceCreated`, `WrapperJinterface.initialize`, pemanggilan `nativeInit`, dan kembalinya `nativeInit`. Sesudahnya proses crash dengan `SIGSEGV` di alamat nol; backtrace menunjukkan `CSOGL_grpGetImageFrameBuffer` dipanggil oleh `CSOGL_grpDrawImage`. Ini memastikan crash terjadi pada jalur render logo setelah inisialisasi native selesai, bukan karena callback GL atau `nativeInit` tidak dijalankan.
-12. Aset `Logo.png.jpg` ternyata PNG paletted 480×320. Mengganti konten aset di APK diagnostik menjadi JPEG RGB 480×320 dengan nama yang sama tidak mengubah crash `CSOGL_grpGetImageFrameBuffer`. Jadi ketidakcocokan ekstensi `.jpg` dengan konten PNG saja bukan perbaikan yang cukup; masalah path, pembacaan, decode, atau handle masih terbuka.
-13. Trampoline native sementara yang dimaksudkan mencatat pemanggilan `LoadFile` tidak menghasilkan log dan mengubah perilaku sehingga proses crash sebelum `nativeInit` kembali. Hasil tersebut tidak valid untuk menyimpulkan apakah `LoadFile` dicapai; library ber-trampoline harus dianggap probe rusak dan tidak digunakan.
-14. Perangkat Android 14 menolak pemasangan ulang package target 22 tanpa opsi ADB `--bypass-low-target-sdk-block`; opsi ini hanya melewati kebijakan pemasangan untuk pengujian lokal, bukan memperbaiki kompatibilitas runtime atau menaikkan target SDK.
+7. Instrumentasi Java pada `WrapperJinterface.GetFileDescriptor` benar-benar terpanggil untuk `common/game_res/UI_loading_eng.png.jpg`. `AssetManager.openFd()` berhasil, dan array hasil callback berisi offset positif serta panjang `92,256` byte; nilai offset contoh yang terekam adalah `33,775,174` byte. Flag `closeFDdirectly` yang diterima adalah `true` pada jalur logo eksternal dan callback aset.
+8. Probe `open@plt` pada `File::Open` (`0x6f79e`) merekam pembukaan sukses: file eksternal `/sdcard/Android/data/com.heavygunner.nativeprobe/files/Logo.png` menghasilkan descriptor positif, dan aset APK membuka `base.apk` dengan descriptor positif. Jadi file/path dapat ditemukan dan `open()` tidak gagal.
+9. Probe sebelum `ParseOffsetAndLengthAndPath` (`0x6f7d6`) merekam string native aktual `@0|0|<jalur>/base.apk`, meskipun callback Java melaporkan offset dan panjang positif. Parser (`0x6ecb8`) mengembalikan offset `0` dan length `0`. Ini membuktikan nilai hilang sebelum parser, bukan akibat kegagalan `open()`.
+10. `File::GetLength() const` (`0x6ed90`) membaca field `File+0x110`. Pada runtime nilainya `0` untuk file logo eksternal maupun aset APK. `ResourceManager::Add(char const*, unsigned long*)` (`0x71840`) mengambil nilai itu dan menulisnya ke pointer ukuran yang digunakan `LoadFile`; probe `LoadImage` kemudian merekam `CreateImageEx ret=fffffffa ... size=0` sebelum render logo mengalami null dereference.
+11. Jalur statis `File::Open` hanya mengisi field offset/length dari string khusus `@offset|length|path`. Untuk path file biasa seperti logo eksternal, field length tidak diisi oleh cabang tersebut; `ResourceManager::Add` tetap memakai `GetLength()` sebagai ukuran output. Ini merupakan masalah terpisah untuk aset eksternal, selain hilangnya nilai offset/length pada jalur JNI aset APK.
+12. `jGetFileDescriptorEx` (`0x52144`) membuat array Java dua elemen, mengambil `GetIntArrayElements` dan menyimpan pointer elemen tersebut untuk dipakai kembali, lalu sesudah callback membaca dua integer langsung dari pointer cached itu. Java terbukti menulis nilai positif ke array yang diberikan, sementara string native tetap `@0|0|...`. Pola ini sangat konsisten dengan pointer array yang stale/copy pada ART Android 14, tetapi mekanisme ART yang tepat masih merupakan inferensi statis, belum dibuktikan lewat inspeksi runtime pointer.
+13. Probe eksperimental yang mengganti pembacaan pointer cached dengan `JNIEnv::GetIntArrayRegion` belum valid: proses probe mengalami `SIGSEGV` di dalam ART pada pemanggilan JNI yang ditambahkan. Patch tersebut bukan perbaikan dan tidak boleh digunakan.
+14. Trace statis `nativeInit` menunjukkan `jGetRenderer` mengembalikan `5`, lalu `InitializeApp` membuat `ResourceManager` dan menulis pointer ke `theResourceManager`. Jalur normal `CountryInformation::Initialize` kembali tanpa membersihkannya; hipotesis manager null menjadi kurang mungkin, tetapi pointer belum diperiksa langsung saat runtime.
+15. Instrumentasi Java merekam `onSurfaceCreated`, `WrapperJinterface.initialize`, pemanggilan dan kembalinya `nativeInit`. Proses lalu crash saat `DrawLogo` memanggil `CSOGL_grpDrawImage` dengan handle gambar null. Ini memastikan crash terjadi pada render logo setelah inisialisasi native, bukan karena callback GL atau `nativeInit` tidak dijalankan.
+16. Aset `Logo.png.jpg` di APK adalah PNG paletted 480×320. Menggantinya menjadi JPEG RGB 480×320 dengan nama yang sama tidak mengubah crash. Ketidakcocokan ekstensi `.jpg` dengan konten PNG bukan perbaikan yang cukup.
+17. Perangkat Android 14 menolak pemasangan ulang package target 22 tanpa opsi ADB `--bypass-low-target-sdk-block`; opsi ini hanya melewati kebijakan pemasangan untuk pengujian lokal, bukan memperbaiki kompatibilitas runtime atau menaikkan target SDK.
 
 ## Patch eksperimental yang tidak berhasil
 
@@ -49,18 +52,22 @@ Keduanya bukan perbaikan. Melewati render atau pembebasan memori dapat merusak a
 
 | ID | Tingkat | Temuan | Status |
 |---|---|---|---|
-| HG-ANDROID14-001 | Blocker | Crash native saat startup ketika `DrawLogo` menggambar handle gambar null. | Belum diperbaiki; penyebab handle null belum diketahui. |
+| HG-ANDROID14-001 | Blocker | Crash native saat startup ketika `DrawLogo` menggambar handle gambar null. | Belum diperbaiki; jalur terdekat terukur: ukuran resource 0 menghasilkan handle gagal. Penyebab bridge JNI stale/copy masih hipotesis utama. |
 | HG-ANDROID14-002 | Blocker untuk `targetSdk >= 23` | Linker Android 14 menolak `libgame.so` yang memiliki `DT_TEXTREL`. | Belum diperbaiki; perlu perubahan native yang benar, bukan hanya mengganti target SDK. |
 | HG-MEMORY-001 | Tinggi | Patch no-op logo diikuti abort Scudo `invalid chunk state` pada deallocation. | Akar masalah belum ditentukan; kemungkinan double-free, stale pointer, atau korupsi heap belum dibedakan. |
-| HG-RESOURCE-001 | Tinggi | Handle gambar logo null pada jalur render; penyebabnya belum diketahui. | Crash setelah `nativeInit` kembali terkonfirmasi pada `CSOGL_grpGetImageFrameBuffer`. Mengganti PNG bernama `.jpg` menjadi JPEG tidak menyelesaikan crash. Jalur lookup/dekode, hasil `LoadFile`, dan pointer manager belum terukur; native trampoline saat ini tidak valid. |
+| HG-RESOURCE-001 | Blocker | Ukuran resource yang diteruskan ke `CreateImageEx` bernilai 0; backend mengembalikan `-6`, lalu `DrawLogo` merender handle null. | Terkonfirmasi pada runtime. `ResourceManager::Add` menulis `File::GetLength()` ke size output; getter membaca `File+0x110` yang bernilai 0. Callback Java aset APK melaporkan angka valid, tetapi path native menjadi `@0|0|...`. |
+| HG-RESOURCE-002 | Blocker | Array offset/length dari callback Java tidak terlihat di native pada jalur Android 14. | Java menulis dan melaporkan nilai positif, tetapi native bridge membaca pointer `GetIntArrayElements` yang di-cache dan menghasilkan `@0|0|...`. Hipotesis utama adalah pointer array stale/copy; patch `GetIntArrayRegion` yang diuji belum valid dan menyebabkan crash ART. |
+| HG-RESOURCE-003 | Tinggi | Path eksternal biasa tidak mengisi field length yang dibaca `File::GetLength()`. | Terkonfirmasi secara statis dan runtime: `open()` berhasil untuk `Logo.png`, tetapi `File+0x110` tetap 0. Perlu jalur ukuran berbasis `GetSize()` atau pengisian metadata yang benar; belum dipatch. |
 | HG-ABI-001 | Risiko kompatibilitas | APK hanya menyediakan native 32-bit ARM lama. | Perlu diuji terhadap kebijakan dan dukungan perangkat; belum terbukti sebagai penyebab crash saat ini. |
 
 ## Validasi yang dilakukan
 
 - `apktool` berhasil membangun ulang DEX diagnostik.
 - APK probe ditandatangani dan berhasil dipasang berdampingan dengan APK legacy pada package terpisah melalui ADB. Untuk target 22, pemasangan ulang memerlukan `--bypass-low-target-sdk-block` pada perangkat ini.
-- Instrumentasi Java berhasil memverifikasi permukaan GL dan `nativeInit`; dengan library asli proses kembali dari `nativeInit`, lalu crash di `CSOGL_grpGetImageFrameBuffer` saat `CSOGL_grpDrawImage`.
-- Penggantian konten logo PNG menjadi JPEG di probe tidak mengubah crash. Probe native trampoline tidak valid karena mengubah jalannya startup dan tidak boleh dipakai sebagai bukti lookup aset.
+- Probe terpisah memverifikasi path eksternal dan APK dibuka dengan descriptor valid; callback Java melaporkan offset dan length aset positif.
+- Probe parser merekam input native `@0|0|...`, dan probe `File::GetLength` mengonfirmasi nilai runtime 0; probe `CreateImageEx` mencatat size 0 dan return `-6`.
+- Instrumentasi Java memverifikasi `nativeInit` kembali, lalu crash logo tetap terjadi di `CSOGL_grpGetImageFrameBuffer` melalui `CSOGL_grpDrawImage`.
+- Penggantian konten PNG menjadi JPEG tidak mengubah crash. Probe `GetIntArrayRegion` eksperimental crash di ART dan tidak dipakai sebagai bukti perbaikan.
 - APK asli tetap tidak berubah (SHA-256 diverifikasi kembali). Perangkat uji terdeteksi sebagai Infinix `X6833B` dengan Android 14.
 - SHA-256 APK asli diperiksa kembali dan tetap sama.
 
@@ -68,10 +75,10 @@ Keberhasilan build dan pemasangan hanya membuktikan bahwa paket dapat dibuat dan
 
 ## Langkah lanjutan yang disarankan
 
-1. Buktikan saat runtime nilai `theResourceManager` dan hasil `CS_knlGetResourceID` ketika `startClet` memanggil `LoadImage`; jika manager aktif, rekam nama file, jalur path yang dipilih, dan hasil `File::Open`/dekode.
-2. Verifikasi path aktual, format gambar, dan hasil dekode melalui jalur native yang benar. Jangan menyimpulkan masalahnya hanya dari nama file atau keberadaan aset di APK.
-3. Perbaiki akar masalah atau sediakan aset pengganti yang cocok dengan format yang diharapkan, tanpa melewati lifecycle timer dan memory management.
-4. Setelah perbaikan native terbukti, tangani `DT_TEXTREL` secara terpisah sebelum menaikkan `targetSdk`; uji startup, tampilan nyata (bukan layar hitam), navigasi, dan kestabilan proses pada perangkat.
+1. Verifikasi native array handle dan kebijakan copy ART dengan probe JNI yang benar dan tidak mengubah stack/register; jangan gunakan eksperimen `GetIntArrayRegion` saat ini.
+2. Perbaiki jembatan JNI agar menyalin dua nilai dari `int[]` setelah callback (misalnya lewat `GetIntArrayRegion`, atau akuisisi/release elemen yang benar), lalu pastikan path menjadi `@offset|length|base.apk` dan `File::GetLength()` mengembalikan nilai positif.
+3. Tangani jalur file eksternal terpisah: isi metadata length dari `fstat`/ukuran valid atau gunakan path aset APK; jangan mengandalkan `File+0x110` untuk file biasa yang tidak pernah mengisinya.
+4. Setelah resource valid, uji pembacaan/dekode dan handle gambar tanpa melewati lifecycle timer atau memory management. Tangani `DT_TEXTREL` secara terpisah sebelum menaikkan `targetSdk`; uji tampilan nyata, navigasi, dan kestabilan.
 5. Jika distribusi APK repack diperlukan, tandatangani dengan kunci yang dikendalikan pemilik dan dokumentasikan bahwa signature berbeda dari rilis resmi. APK tersebut tidak dapat memperbarui instalasi bertanda tangan Com2uS tanpa uninstall terlebih dahulu.
 
 ## Batasan
