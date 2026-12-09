@@ -81,6 +81,27 @@ Keberhasilan build dan pemasangan hanya membuktikan bahwa paket dapat dibuat dan
 4. Setelah resource valid, uji pembacaan/dekode dan handle gambar tanpa melewati lifecycle timer atau memory management. Tangani `DT_TEXTREL` secara terpisah sebelum menaikkan `targetSdk`; uji tampilan nyata, navigasi, dan kestabilan.
 5. Jika distribusi APK repack diperlukan, tandatangani dengan kunci yang dikendalikan pemilik dan dokumentasikan bahwa signature berbeda dari rilis resmi. APK tersebut tidak dapat memperbarui instalasi bertanda tangan Com2uS tanpa uninstall terlebih dahulu.
 
+## Roadmap dan estimasi kerja
+
+Estimasi berikut adalah perkiraan **waktu kerja aktif**, bukan jaminan durasi kalender. Rentangnya lebar karena APK native 32-bit ARM tidak disertai source atau simbol debug lengkap, dan setiap patch harus diverifikasi di perangkat agar tidak menimbulkan crash atau kerusakan memori.
+
+| Tahap | Perkiraan | Status / keluaran yang diperlukan |
+|---|---:|---|
+| 1. Diagnosis dan perbaikan bridge JNI offset/length | 1–3 hari | Sedang dikerjakan. Java memberi nilai positif, tetapi native menerima `0`; percobaan `GetIntArrayRegion` sebelumnya crash di ART dan bukan solusi. Tahap ini belum selesai sampai nilai native benar-benar terverifikasi. |
+| 2. Perbaikan panjang file eksternal | 0,5–2 hari | Belum dimulai. Masalah terpisah: `open()` berhasil, tetapi metadata panjang untuk path biasa tidak diisi sehingga `File::GetLength()` bernilai `0`. |
+| 3. Verifikasi pemuatan aset, decode, dan render | 1–3 hari | Menunggu ukuran resource valid; perlu memverifikasi data, hasil decode, dan handle gambar tanpa melewati lifecycle game. |
+| 4. Uji kompatibilitas dan alur permainan di perangkat | 1–3 hari | Belum dapat dinilai tuntas sebelum game melewati startup; cakupan minimal termasuk tampilan, navigasi, dan kestabilan. |
+| 5. Analisis/perbaikan `DT_TEXTREL` untuk target SDK modern | 2–5+ hari | Risiko tinggi dan durasi paling tidak pasti; native library harus diperbaiki dengan benar lalu diuji pada Android 14. Mengubah target SDK saja tidak cukup. |
+| 6. Build final, tanda tangan, dan regresi | 0,5–1 hari | Tahap akhir; belum dimulai. Signature repack akan berbeda dari rilis resmi. |
+
+Perkiraan keseluruhan awal sekitar **1–3 minggu**, dengan kemungkinan lebih lama jika perbaikan native memerlukan rekonstruksi fungsi atau menimbulkan regresi. Progres saat ini masih di tahap 1; belum ada APK yang terbukti berfungsi.
+
+### Mengapa diagnosis JNI memakan waktu
+
+Nilai offset dan panjang sudah teramati positif pada sisi Java, sedangkan parser native menerima string `@0|0|...`. Jadi masalahnya berada pada batas Java–native atau pembentukan string sebelum parser, tetapi mekanisme tepatnya belum dibuktikan. Kode native tampaknya menyimpan pointer hasil `GetIntArrayElements` untuk dibaca setelah callback; pointer stale/copy pada ART merupakan hipotesis, bukan kesimpulan final. Percobaan mengganti cara baca dengan `GetIntArrayRegion` justru crash di ART, sehingga argumen JNI, referensi array, register, dan ABI ARM perlu dipastikan terlebih dahulu sebelum patch berikutnya.
+
+Tahap 2 (panjang file eksternal) bukan penyebab penundaan JNI dan dapat ditangani terpisah setelahnya. Menyelesaikannya terlalu dini tidak akan memperbaiki jalur aset APK yang saat ini gagal di tahap JNI.
+
 ## Batasan
 
 Analisis ini menggunakan APK yang tersedia, hasil inspeksi statis, logcat, dan uji pada satu perangkat. Tidak tersedia source native atau simbol debug lengkap. Temuan yang belum dikonfirmasi diberi label sebagai hipotesis; tidak ada klaim bahwa game telah berhasil diperbaiki.
