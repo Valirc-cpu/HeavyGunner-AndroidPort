@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activeuser_version_code">1</string>
+    <string name="activeuser_service_title">Game Terms and Conditions</string>
+    <string name="activeuser_service_message">"1. All rights, including intellectual property rights, related to Heavy Gunner are owned by Com2us.
+
+2. Any manipulation or alteration of the Heavy Gunner software may result in the take of legal action.
+
+3. Com2us is not responsible for online user-created content or interactions.
+
+4. Com2us is not responsible for any malfunctions or undesirable effects caused by the Heavy Gunner software when it is installed from an unauthorized Application Store or onto a tampered device.
+
+5. Players are required to immediately report bugs and other system errors to Com2us when found. If players are found to report false information to other players, they will be restricted from game service without notice.
+
+6. If device battery is removed or the battery is low, or any other irregular reason to end game session, data may have been lost and cannot be restored.
+
+7. Use of vulgar language and/or defamation, or any other inappropriate behaviour (at the discretion of Com2us) may result in a ban from the network or server.
+
+8. You may experience heavy traffic or latency depending on network conditions.
+
+9. Due to scheduled maintenance, repair inspections, server replacements or other events, service may temporarily be unavailable or you may experience limited access to Com2us Hub or any other online game services.
+
+10. All items, game money, characters, etc. are owned by Com2us. Players are only given access to use software properties.
+
+11. All game items are a portion of the game software program, thus all copyrights are entitled to Com2uS only, and players only have the permission to use software properties. Violation of intellectual property usage may result in punishment according to the copyright laws.
+
+12. It is not possible to refund any consumed cash purchased items and it is not possible to restore lost items after erasing account data. Also, all in-game purchases can only be used until game expires or is out of service.
+
+13. Com2us is not responsible for problems that occur during cash transactions between individual players.
+
+14. It is not possible to restore accounts and/or items, characters, and other data that was deleted.
+
+15. When game is played as Guest Login and has been initialized, your gameplay will be deleted, and it will not be possible to restore lost data. (We advise players to login to Com2uS hub before playing game.)
+
+16. Com2uS is not responsible for any privacy issues regarding careless management of personal accounts, so all players are required not to share personal game account information with other players."</string>
+    <string name="activeuser_privacy_title" />
+    <string name="activeuser_privacy_message" />
+    <string name="activeuser_sms_title" />
+    <string name="activeuser_sms_message" />
+    <string name="activeuser_confirm">Confirm</string>
+    <string name="activeuser_detail">Detail</string>
+    <string name="activeuser_errmsg">You need to check agreement.</string>
+    <string name="activeuser_agreement">I agree</string>
+    <string name="activeuser_disagreement">I disagree</string>
+    <string name="app_name">Heavy Gunner</string>
+    <string name="hello">Hello World!</string>
+</resources>

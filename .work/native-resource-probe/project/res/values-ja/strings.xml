@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wrapper_userinput_confirm">Confirm</string>
+    <string name="wrapper_userinput_cancel">Cancel</string>
+    <string name="wrapper_userinput_textview" />
+    <string name="wrapper_utility_exit_type_hacked_title">Memory Hack Application Detected</string>
+    <string name="wrapper_utility_exit_type_hacked_message">"Shutdown this Application. Run again after memory hack application is 'absolutely' terminated."</string>
+    <string name="wrapper_utility_exit_type_rooted_title">The device is rooted</string>
+    <string name="wrapper_utility_exit_type_rooted_message">root化された状態ではご利用になれませ ん。正式ファームウェア状態で実行するようお願い致します。アプリケーションを終了します。</string>
+    <string name="progress_text">Downloading the resource package...</string>
+    <string name="Enter">Enter</string>
+    <string name="Cancel">Cancel</string>
+    <string name="InfoTel">"Input your phonenumber without '-' symbol"</string>
+    <string name="InfoElse">Touch Enter button to confirm</string>
+    <string name="region_spinner_str">Choose your region</string>
+    <string name="util_context">"Shutdown this Application. Run again after memory hack application is 'absolutely' terminated."</string>
+    <string name="superuser_context">"Shutdown this Application. Run again after 'UnRooting' ."</string>
+    <string name="device_is_rooted_context">root化された状態ではご利用になれませ ん。正式ファームウェア状態で実行するようお願い致します。アプリケーションを終了します。</string>
+    <string name="activeuser_version_code">1</string>
+    <string name="activeuser_service_title">ゲーム利用規約</string>
+    <string name="activeuser_service_message">"1. Heavy Gunnerの全ての権利と知的財産はCom2uSに帰属します。
+
+2. 改変を加えられたソフトウェアの利用や、それを配布する場合、法的対応などの不利益を受ける場合があります。
+
+3. ゲーム内でのユーザーにより発生した内容に関してCom2uSは一切の責任を負いません。
+
+4. 非正常機器や、非正常な方法を通してゲームをダウンロード及び実行する場合、ゲームは正常に作動されない場合があります。
+
+5. システム上のエラー及び不具合を発見した場合、ユーザーは直ちにCom2uSに知らせる義務があります。もし、他のユーザーに伝えたり悪用する場合、事前警告なしに不利益を受ける場合があります。
+
+6. 端末のバッテリーを任意で除去したり、バッテリー不足による終了等、非正常な方法によるゲーム終了時、データに問題が発生する可能性があり、復旧不可能な場合があります。
+
+7. 中傷及び誹謗を含むメッセージを露出したり不適合なID設定をした場合、もしくはゲーム内で非正常的なプレイをした場合、警告なしに修正、削除または遮断するなどの処置が取られる場合があります。
+
+8. ネットワーク状況によりゲーム内のネットワーク連動機能に遅延障害が発生する場合があります。
+
+9. 定期及び臨時メンテナンス、サーバー交替及び故障などの理由によりサービスの提供が暫定的に中止、制限される場合があります。
+
+10. アイテム、ゲームマネー、キャラクターなどゲームと関連した全てのデータはCom2uSの所有となり、ユーザーは使用権のみを持ちます。
+
+11. ゲームアイテムは著作物であるゲームプログラムの一部となり、著作権者であるCom2uSが著作権を持ち、利用者はその使用権を持ちます。
+不法行為時、関連法令によって処罰される場合もあります。
+
+12. 消耗性アイテム及びキャッシュは購入後、返金不可となり、ゲームサービス終了時までの有効となります。
+
+13. 個人間の現金取引によって問題が発生する場合、Com2uSは責任を負いません。
+
+14. アカウント及びキャラクターを削除する場合、データ復旧はできません。
+
+15. ご利用の機器を初期化する場合、ゲストログイン(Guest Login)でプレイしたゲームデータは削除される可能性があり、復旧不可能となります。（Com2uS Hubにログインしてからプレイする事をお勧めいたします）
+
+16. Com2uS Hub及びゲームアカウントは他人と共有しないようにしてください。本人の不注意によって発生したアカウント流出や、不利益につきCom2uSは責任を負いません。"</string>
+    <string name="activeuser_privacy_title" />
+    <string name="activeuser_privacy_message" />
+    <string name="activeuser_sms_title" />
+    <string name="activeuser_sms_message" />
+    <string name="activeuser_confirm">OK</string>
+    <string name="activeuser_detail">詳細</string>
+    <string name="activeuser_errmsg">全ての項目をチェックしてください。</string>
+    <string name="activeuser_agreement">同意</string>
+    <string name="activeuser_disagreement">I disagree</string>
+    <string name="app_name">Heavy Gunner</string>
+    <string name="hello">Hello World!</string>
+</resources>

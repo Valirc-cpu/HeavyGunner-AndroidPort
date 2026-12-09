@@ -1,0 +1,11 @@
+# Keep signing credentials local; do not commit private keys or passwords.
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.pass
+.signing-pass
+.env
+.env.*

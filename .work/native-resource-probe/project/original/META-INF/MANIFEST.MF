@@ -1,0 +1,3378 @@
+Manifest-Version: 1.0
+Created-By: 1.0 (Android)
+
+Name: res/layout/listplaceholder.xml
+SHA1-Digest: jBgMC8K1otTnb9SwnEYkz37QmEw=
+
+Name: res/drawable/facebook_icon.png
+SHA1-Digest: 9jTbeG4b8nJZlZss16UPfagqlUs=
+
+Name: res/raw/hub_flag_37.png
+SHA1-Digest: hdNo7Ns3A/dB5dFW2vv7BtaPpcU=
+
+Name: res/drawable/hub_logo.png
+SHA1-Digest: xrODKIQxlJhURLDZevMY8yvl7SU=
+
+Name: res/anim/grow_from_top.xml
+SHA1-Digest: pC0Wc3CSfrROYRBc+xEcds4juBU=
+
+Name: res/raw/hub_flag_8.png
+SHA1-Digest: VDQhKPrZwmKcJu3RWjmKJmkadQk=
+
+Name: assets/common/game_res_kor/BG_gameover_kor.png
+SHA1-Digest: G00TPujCIVwCUnrOntzllv9rcCA=
+
+Name: res/raw/hub_flag_17.png
+SHA1-Digest: q4Um832TybKymtBJAgYL3BFvsmk=
+
+Name: res/raw/hub_flag_183.png
+SHA1-Digest: M/hP/iD2rdSzOwSIwNGd3Q7FST4=
+
+Name: assets/common/game_res/EMP_Shockwave.jpg
+SHA1-Digest: c4wqY4maNhFhAqsJShckhqrSF7I=
+
+Name: assets/common/game_res_kor/bgm_5
+SHA1-Digest: QEkeW5KFGqQ31L1JZUq6bztjOlg=
+
+Name: assets/common/game_res_kor/bgm_2
+SHA1-Digest: /yzvA22J4s/LK8fZ861H7a0kITo=
+
+Name: res/raw/hub_flag_79.png
+SHA1-Digest: nZKc0v++Uhg3EXDgVYmBKahXcDo=
+
+Name: res/layout/hub_tab_controller.xml
+SHA1-Digest: VJ2626eCK9CZRqHRs4sRej8iDa4=
+
+Name: assets/common/game_res/UI_cockpit_e01.png.jpg
+SHA1-Digest: E03SxWyWArfnbpVnGK0pTpXTpBk=
+
+Name: assets/common/game_res/BG_02Skybox.pmod.jpg
+SHA1-Digest: r0eNSeH5wXA8Z+Ea/D1z+n5/EdU=
+
+Name: res/raw/hub_flag_122.png
+SHA1-Digest: dQ8wPP4t7id5VoRSFUeBE8z3KNw=
+
+Name: res/raw/hub_flag_176.png
+SHA1-Digest: nfztKq5PyfmeMZYCcxSQXsUVZPQ=
+
+Name: res/anim/hub_in_from_left.xml
+SHA1-Digest: 5EYMD5wDVUbO5hugqP2/2V8F40E=
+
+Name: assets/common/game_res/bgm_3_head.jpg
+SHA1-Digest: FmLnLSkRe/fpjyOEfWAHZKNCp8s=
+
+Name: assets/common/game_res/BG_05Thunder_001.png.jpg
+SHA1-Digest: /edQ7quhh0570vSGYhkvPcRu9qA=
+
+Name: res/raw/hub_flag_186.png
+SHA1-Digest: ibApjJXKhERn7Zr3afHqhJAJv4Y=
+
+Name: assets/common/game_res/HMG_Shot.jpg
+SHA1-Digest: wTRELqD7GE+0s38X69TA8ZvPTAQ=
+
+Name: assets/common/game_res_kor/UI_font10.png
+SHA1-Digest: qodRQ38Bq5FZufitGfX9vp1x910=
+
+Name: assets/common/game_res/Chaser_Lock_On.jpg
+SHA1-Digest: pIyERXM7Bz1gaypmaOO7PXcCV/Y=
+
+Name: res/raw/hub_flag_43.png
+SHA1-Digest: gdg/eCc12scqS13EU3J/V7jMxkc=
+
+Name: assets/common/game_res/BG_01Build01_001.pmod.jpg
+SHA1-Digest: ceV5xRG+EwVRRk7KHX6hj7lVgbg=
+
+Name: res/drawable/xml_hub_icon_button_topleft.xml
+SHA1-Digest: r2TTTvduxbdIJ1lsbYnQHfsIgQs=
+
+Name: assets/common/game_res/UI_Accept.jpg
+SHA1-Digest: 1abw5R4Pihy40VySWRIsWKMrwgo=
+
+Name: assets/common/game_res/UI_title_story02_eng.png.jpg
+SHA1-Digest: u5MPfTxtojQeiumcDoD6Wa6yANc=
+
+Name: assets/common/game_res_kor/PLAYER_3Chaser.pliv
+SHA1-Digest: kzHf5ccH91gH4KlcvYpUg6dHyp8=
+
+Name: res/layout/hub_activity_account_edit_gender.xml
+SHA1-Digest: Y656+dXacdv04g00YInQbwvwqpw=
+
+Name: res/layout/tab.xml
+SHA1-Digest: BjBI9bBeXNfwhWBKHPAuRavyhSY=
+
+Name: assets/common/game_res/PLAYER_5EMP_color_001.png.jpg
+SHA1-Digest: HEjIJhWQEzkRh3Os6Y8cJ6IcBhs=
+
+Name: assets/common/game_res/UI_weapon_03_eng.png.jpg
+SHA1-Digest: nnIYShQqw2WmIgnCKwDyGYbIsio=
+
+Name: assets/common/game_res/UI_title_story01_eng.png.jpg
+SHA1-Digest: mBtBumRHtFXLMsuwUqcBSc19PD8=
+
+Name: assets/common/game_res/BG_01BuildFar_001.pmod.jpg
+SHA1-Digest: i3wEXJTgv3ERlsCvQeX3f28RA/w=
+
+Name: assets/common/game_res/ENEMY_boss01_color02.png.jpg
+SHA1-Digest: 7OBVPqi0o0W1Z5MGa7GNoTxmX3I=
+
+Name: assets/common/game_res_kor/BG_02Battery_001.pmod
+SHA1-Digest: fFRQFivb6fFKF69shfrzh+vBYAA=
+
+Name: res/layout/hub_activity_search_friends.xml
+SHA1-Digest: YekiGwW5BRyNQGKIKjwsqeBPPNE=
+
+Name: assets/common/game_res/UI_target01.png.jpg
+SHA1-Digest: BTW3mmp7MrWqbSsjatSK6MO932Y=
+
+Name: assets/common/game_res/BG_01Build01_001.png.jpg
+SHA1-Digest: ZfunQ7AhReOsZ0gE3bpLRWE9kSk=
+
+Name: assets/common/game_res/ENEMY_middle02_color02.png.jpg
+SHA1-Digest: n0HuULCrRCXTalbvEzMR63jA56c=
+
+Name: res/raw/hub_flag_205.png
+SHA1-Digest: HMtvZvDu9FYTZxOjK7WSDlXhqz8=
+
+Name: assets/common/game_res_kor/ENEMY_zako02_colorB02.png
+SHA1-Digest: dNYBozR20mjLHcnc0grahfg9YsE=
+
+Name: res/raw/hub_flag_141.png
+SHA1-Digest: QZIEVDd2gyTF2SzSJR413uHTWaA=
+
+Name: assets/common/game_res/Danger_Alert.jpg
+SHA1-Digest: +pe1yk4QxK5RrHxImkiya/jztuY=
+
+Name: assets/common/game_res/hg_stage.a3d.jpg
+SHA1-Digest: ASwYzebDHAozOSkeZ484SfrOr18=
+
+Name: res/raw/hub_flag_229.png
+SHA1-Digest: 4+ciZmMKcnH4+fkmcRMzV17vbGA=
+
+Name: assets/common/game_res/Reload_Touch.jpg
+SHA1-Digest: UDVHN8Ifbm7lMTH7uSLcCF/1g5I=
+
+Name: assets/common/game_res/BG_03Ground_001.pmod.jpg
+SHA1-Digest: IpsYjRfzdX0C3pyG2npD0E1PYmE=
+
+Name: assets/common/game_res/UI_cutScene05_eng.png.jpg
+SHA1-Digest: VokNnNunWjzxxGrhhehZLZXFxZA=
+
+Name: res/raw/hub_flag_212.png
+SHA1-Digest: JLbMzlpC/HjZbBWdfqYAK44dPjM=
+
+Name: res/raw/hub_flag_238.png
+SHA1-Digest: B0GABPas2fBUt8P39nfCiN6n8jo=
+
+Name: assets/common/game_res/BG_05BigQuartz02_001.pmod.jpg
+SHA1-Digest: m8BNE8OCfNN88DXFqfzehwe+vj0=
+
+Name: assets/common/game_res_kor/UI_title_help01_kor.png
+SHA1-Digest: Sq/7OK88VZK1fzFXTtYtVVmHsSE=
+
+Name: assets/common/game_res_kor/ENEMY_boss01s.pmod
+SHA1-Digest: mj5ovaLkK1Z9RUS/qi6IXmK0ux8=
+
+Name: assets/common/game_res/UI_title_story06_eng.png.jpg
+SHA1-Digest: 499R855qETGY/UybkV2R6r0KayE=
+
+Name: res/raw/hub_flag_83.png
+SHA1-Digest: rqzpgHMSXNwazM/8r8cgWWSEWYU=
+
+Name: assets/common/game_res/ENEMY_zako03.pliv.jpg
+SHA1-Digest: QOjBPUWKm931+TwV7aSUR/YEIUo=
+
+Name: assets/common/game_res_kor/UI_weapon_02_kor.png
+SHA1-Digest: Spor/9N8Cq78my3ZD9B8z+QbBYA=
+
+Name: assets/common/game_res/Explosion_Big.jpg
+SHA1-Digest: b5x/vS8hlVktslRj/M38l4zl8a0=
+
+Name: res/raw/hub_flag_190.png
+SHA1-Digest: 9kEQa9VtP0CVs+BMaRsQJyOrfeE=
+
+Name: assets/common/game_res/ENEMY_boss01m_color01.png.jpg
+SHA1-Digest: yptm+o7twYL57d0Fq5IjNGb5Nso=
+
+Name: res/drawable/xml_segment_left_background_focus.xml
+SHA1-Digest: MufqO4lE4rSDKP7F7xy8CkVc+aI=
+
+Name: assets/common/game_res_kor/ENEMY_boss01s_01.pliv
+SHA1-Digest: kksNU+izLItDT8zK7P5v8vLJULg=
+
+Name: assets/common/game_res/UI_cutScene07.png.jpg
+SHA1-Digest: 5sIkeZajEGRfC0WjCcs8az6E4f0=
+
+Name: assets/common/game_res_kor/EFFECT_8Thunder_bullet.png
+SHA1-Digest: jTcP/jFJ/UxF7XlIXTClAn6hX0k=
+
+Name: assets/common/game_res/PLAYER_2Shower_color_001.png.jpg
+SHA1-Digest: pnknpGzzSgfJnFAdC1Ujy5zdxqk=
+
+Name: res/raw/hub_flag_118.png
+SHA1-Digest: Dx1aE6qoNxBe8bVBPyeSjWMArKE=
+
+Name: assets/common/game_res_kor/bgm_3_body
+SHA1-Digest: 62LAwbZ79OQD3NBMaf2k9IT1JS8=
+
+Name: assets/common/game_res_kor/Thunderbolt_Hit
+SHA1-Digest: Syyvd3xGF8aNyp4cJgKmcFMMf4s=
+
+Name: res/drawable/xml_button_login_background.xml
+SHA1-Digest: QP9K7HTjQi9hpGT9J/e6QUPil5w=
+
+Name: assets/common/game_res_kor/EFFECT_3Chaser_fire.png
+SHA1-Digest: +h/KnOkLJeB79a+MknQ51LIyyQE=
+
+Name: assets/common/game_res/EFFECT_4Missile_fire.png.jpg
+SHA1-Digest: rGFwxXRMDC8znvGh594rNqWT5Vw=
+
+Name: assets/common/game_res_kor/EFFECT_8Thunder_bullet_R.pliv
+SHA1-Digest: r1RgD2NrkB63diU0YSNW/4LQXuM=
+
+Name: assets/common/game_res/ENEMY_zako01_colorC01.png.jpg
+SHA1-Digest: k+cCoQPlKJ6KlZxHaAR7vcRe6A8=
+
+Name: assets/common/game_res_kor/EFFECT_7Shield_field.png
+SHA1-Digest: 5Kro6vs83dNrZRHWTGMyaGahVnM=
+
+Name: assets/common/game_res_kor/BG_05Space_001.png
+SHA1-Digest: DKkn2tStyjL4fhC3Y243U9D7hM8=
+
+Name: assets/common/game_res_kor/Missile_Launcher_Shot_R
+SHA1-Digest: 4klhua4xDBtbQpP0MiSNqVq6I8M=
+
+Name: res/raw/hub_flag_178.png
+SHA1-Digest: xDcc06KCGKOvaq+gKc+eVyyRbWs=
+
+Name: assets/common/game_res_kor/Missile_Launcher_Shot_L
+SHA1-Digest: 958g8ghrknKsaExKSkKimLUfbDg=
+
+Name: res/layout/hub_activity_friends_info_profile_more_friends.xml
+SHA1-Digest: p+7yRKaQ/mZ7qZ5YYioCE4++PqE=
+
+Name: res/drawable/xml_subtitle_background.xml
+SHA1-Digest: dhSJyGK+F6XCWoroSegQmYvYyE0=
+
+Name: assets/common/game_res_kor/EFFECT_hit_02.png
+SHA1-Digest: O8kNtNwl7T05qP2EYLO81qbGfCg=
+
+Name: assets/common/game_res/EFFECT_hit_03.png.jpg
+SHA1-Digest: JX4JaS6Da8iTtThXbAzIWFSRiKw=
+
+Name: res/drawable/xml_list_selector_odd.xml
+SHA1-Digest: d2XSI9vq3v5RCATfDGyyOEBE2vk=
+
+Name: res/raw/hub_flag_70.png
+SHA1-Digest: M+QlGSMa5GGSXJSfAK98JXpSoTQ=
+
+Name: assets/common/game_res/ENEMY_boss01s_01.pliv.jpg
+SHA1-Digest: kksNU+izLItDT8zK7P5v8vLJULg=
+
+Name: res/raw/hub_flag_154.png
+SHA1-Digest: JvRvHwLYyyKQRV1opsh3Tcb43Z0=
+
+Name: res/raw/hub_flag_90.png
+SHA1-Digest: lN4ZVxbYFirZGCsAGA8tCz+v+bs=
+
+Name: res/raw/hub_flag_100.png
+SHA1-Digest: Xad2X+4mTK8x8Ubn3G2OOWbtzIY=
+
+Name: assets/common/game_res/UI_title_help04_eng.png.jpg
+SHA1-Digest: GW5mXCrFF5zQFZm53GSRxz0JfBw=
+
+Name: assets/common/game_res/EFFECT_hit_04.png.jpg
+SHA1-Digest: rsdqxnHboB3VToZXqJXSuU2r544=
+
+Name: assets/common/game_res/Explosion_Small.jpg
+SHA1-Digest: UJZZFfGI9Rspt6gLdur0JqKLLSc=
+
+Name: res/drawable/hub_find_icon_contact.png
+SHA1-Digest: xt7lZGrOCni5QhI9u8t+0sXF/os=
+
+Name: res/layout/hub_main.xml
+SHA1-Digest: 3IgNmPVubFSRIMbaoBeUGkdnJr0=
+
+Name: assets/common/game_res/BG_00title_MainPlayer_001.png.jpg
+SHA1-Digest: f6G2xIGrDLjCuxiRFMPrihsGaWA=
+
+Name: assets/common/game_res_kor/HMG_Stop
+SHA1-Digest: WZdCQAcTJHxr6V517tjMDoZqptw=
+
+Name: assets/common/game_res/LMG_Shot_R.jpg
+SHA1-Digest: Dlgs8Hoq9fp/g3rUEV2k8lVh3hA=
+
+Name: res/anim/hub_status_left_in.xml
+SHA1-Digest: fgKxK3hbbmGaBylg0Uo3F5VhaUQ=
+
+Name: assets/common/game_res_kor/BG_02FarBuild_001.png
+SHA1-Digest: NNv+C9FEbYTIvOV/6DVADR+tdBI=
+
+Name: assets/common/game_res_kor/PLAYER_8Thunder.pmod
+SHA1-Digest: zdMmtY1xau1pa3vFK0WCBIQI8Do=
+
+Name: assets/common/game_res/Thundrbolt_Shot.jpg
+SHA1-Digest: emUusVU/69Dpw2jzLtomAkG7PaQ=
+
+Name: res/drawable/xml_hub_icon_button_bottomleft.xml
+SHA1-Digest: LVHiBdgPS2kpQcSXSkZtnA67Bbw=
+
+Name: res/raw/hub_flag_192.png
+SHA1-Digest: c6iZ2SjDvmbpyhU+kwy7h8tkd9g=
+
+Name: res/drawable/home_game.png
+SHA1-Digest: LhO/B3OrVkVk8UTOVJN2O2pxMwg=
+
+Name: res/drawable/notice_icon.png
+SHA1-Digest: atrkMCUdFkDMcw1TovQrLcqvEXc=
+
+Name: res/raw/hub_flag_134.png
+SHA1-Digest: czH4rJARJcZLmJRKVkpc0hKNrEA=
+
+Name: assets/common/game_res/PLAYER_7Shield_color_001.png.jpg
+SHA1-Digest: ie+WOp3As3XKN696usinvXwvImQ=
+
+Name: assets/common/game_res/ENEMY_middle01.pmod.jpg
+SHA1-Digest: x+Ch1/rG+L7LZV+YTSlfZ+bi9c0=
+
+Name: res/drawable/dashboard.png
+SHA1-Digest: IQA17EiB5IAUTsh7AgyW9iIpXfI=
+
+Name: res/raw/hub_flag_227.png
+SHA1-Digest: JBo+/dmtcyzHN/5n5+ClLko1dKg=
+
+Name: assets/common/game_res_kor/PLAYER_5EMP.pliv
+SHA1-Digest: haBd6RrHwZh2o2Vb/qXIOPIJjZU=
+
+Name: assets/common/game_res/EFFECT_2Shower_fire.png.jpg
+SHA1-Digest: GF89HOsz1MINnOG8Vm5Vg9Uk+j8=
+
+Name: assets/common/game_res/BG_05Ground_001.png.jpg
+SHA1-Digest: upWlN/GgP43kD0mXT37IhVBmCGs=
+
+Name: assets/common/game_res/PLAYER_5EMP.pmod.jpg
+SHA1-Digest: oMIQH6ZNn3ONIETD+lny7H4kwCM=
+
+Name: assets/common/game_res/BG_00title_Ground.pmod.jpg
+SHA1-Digest: aDgX/9IUOAE+k2dZY5YZhAYK8y0=
+
+Name: res/color/hub_xml_segment_shadow.xml
+SHA1-Digest: LRZ9TKGpFYUCft3pIenxWH96Fjo=
+
+Name: res/raw/hub_flag_52.png
+SHA1-Digest: 0ypxPqmbcknLUmg3DhY0MLFh8l8=
+
+Name: assets/common/game_res_kor/BG_05Thunder_001.pliv
+SHA1-Digest: GKfeHTPjfSWeKpVhL8d6vdmEyUc=
+
+Name: res/raw/hub_flag_57.png
+SHA1-Digest: zT1gSjcIqOTYwVfhHKgacYHnm8o=
+
+Name: assets/common/game_res/UI_title_help03_eng.png.jpg
+SHA1-Digest: yvP4Uf0C2sqiFSDGCw/3TKg2sYI=
+
+Name: res/layout/hub_activity_account_edit_bloodtype.xml
+SHA1-Digest: es1Fgnf1ICzytc+O/DmDmGhLhQI=
+
+Name: assets/common/game_res_kor/BG_02Skybox.pmod
+SHA1-Digest: r0eNSeH5wXA8Z+Ea/D1z+n5/EdU=
+
+Name: assets/common/game_res/ENEMY_zako02.pliv.jpg
+SHA1-Digest: eAbCgEMRy+MEtwmHgMMfENDNLUk=
+
+Name: assets/common/game_res/ENEMY_boss01m_02.pliv.jpg
+SHA1-Digest: cmY53aO0JfeQV+80enZr2GnvFyg=
+
+Name: assets/common/game_res/BG_05Ground_001.pmod.jpg
+SHA1-Digest: FO14IFX+qCd0WYGNQIJk2jLmVms=
+
+Name: assets/common/game_res/ENEMY_boss01m_color02.png.jpg
+SHA1-Digest: zLi15SAY1rvSMgE0i+bPghADXrw=
+
+Name: assets/common/game_res_kor/UI_weapon_01_kor.png
+SHA1-Digest: myHaVfHKJ81YtqkuRaOOy2eltB8=
+
+Name: res/layout/hub_header_games.xml
+SHA1-Digest: oZkFeQbTi12n/33aRymhnRGZw4k=
+
+Name: assets/common/game_res_kor/ENEMY_boss01m_color01.png
+SHA1-Digest: yptm+o7twYL57d0Fq5IjNGb5Nso=
+
+Name: assets/common/game_res/BG_02FarBuild_001.png.jpg
+SHA1-Digest: NNv+C9FEbYTIvOV/6DVADR+tdBI=
+
+Name: assets/common/game_res_kor/UI_popup_kor.png
+SHA1-Digest: uL46oyLmcw0YDgAdS3Nk55cSOK0=
+
+Name: assets/common/game_res/ENEMY_middle02.pmod.jpg
+SHA1-Digest: Ap0SCzbqjZmYPNi1VC9rxD/wNd4=
+
+Name: assets/common/game_res_kor/BG_05Ground_001.png
+SHA1-Digest: upWlN/GgP43kD0mXT37IhVBmCGs=
+
+Name: assets/common/game_res/BG_01Ground_001.png.jpg
+SHA1-Digest: Yl6hUNqIXZUy3tW4Ml4NqUSQXR8=
+
+Name: res/drawable/xml_button_red_background.xml
+SHA1-Digest: 9wQSoxv6Nv4eXAflbShV5Fjoeok=
+
+Name: assets/common/game_res_kor/BG_04WarPlanet_mainwall.pmod
+SHA1-Digest: 1xndUMrxktioLyzfv4u3ZuWBx9g=
+
+Name: assets/common/game_res_kor/hg_enemy.a3d
+SHA1-Digest: 854YDZpr3YCmfmWOV0qOW/7Zh5A=
+
+Name: res/layout/hub_activity_account_edit_comment.xml
+SHA1-Digest: CaLjgfLmS16t8+8sPWcjbKKne/k=
+
+Name: res/drawable/man.png
+SHA1-Digest: XoJMpoq7BJUwUc1ZElUuv3RemBU=
+
+Name: res/drawable/xml_btn_blackwidebox.xml
+SHA1-Digest: VymG5vXLE79lAqQAr6qzvg7N7ZI=
+
+Name: assets/common/game_res_kor/LMG_Trigger
+SHA1-Digest: XWOOHW42vzWJq7K1u88frrbaKRY=
+
+Name: assets/common/game_res_kor/Shield_Damage
+SHA1-Digest: 4/Tv3DOAt6r4YIYOR0x46TmgxyM=
+
+Name: assets/common/game_res/gun_fire.pmod.jpg
+SHA1-Digest: IJlSJ0h6N40buzjlqy4PimbCxC8=
+
+Name: assets/common/game_res_kor/Reload
+SHA1-Digest: er2y+YK2A2r7y/S8/BxwBC1x1K0=
+
+Name: assets/common/game_res/EFFECT_4Missile_bullet.pmod.jpg
+SHA1-Digest: D2OvhXRXbUPCR100cEHH2CHS88A=
+
+Name: res/anim/hub_popupwindow_swipe_enter.xml
+SHA1-Digest: wsLCuCp5MRHfE/MUHI2d/TmLBn0=
+
+Name: res/drawable/icon_notice.png
+SHA1-Digest: vG8hMltFOSHObnEsmB97ElMoITs=
+
+Name: assets/common/game_res_kor/ENEMY_zako01_color02.png
+SHA1-Digest: InkSxMVDC5Jgn+R6Mo35APPS+r4=
+
+Name: res/raw/hub_flag_177.png
+SHA1-Digest: wvG1jVIMHeVlmYM034pxleaUQ8U=
+
+Name: assets/common/game_res/UI_title_tip02_eng.png.jpg
+SHA1-Digest: IreG3o07uhFmHOJRrKZ9THgFsxM=
+
+Name: res/drawable/xml_list_selector_even.xml
+SHA1-Digest: G/gswOOPCaDoGJhHmn9F+j4BEic=
+
+Name: res/raw/hub_flag_125.png
+SHA1-Digest: Itpfj1H3YKQRH7m0vYLl3lKKncM=
+
+Name: res/raw/hub_flag_12.png
+SHA1-Digest: 2UC8bz7TkD5LD8aJ32qrmJt1OD0=
+
+Name: assets/common/game_res_kor/ReloadLMG
+SHA1-Digest: YsPlYX66Vui9zZABQE8sxB3FT6M=
+
+Name: res/raw/hub_flag_25.png
+SHA1-Digest: lZzJbA1vYdJ+WGI+HFLikDYwYnA=
+
+Name: assets/common/game_res_kor/ENEMY_zako03_color02.png
+SHA1-Digest: WsR0n6tCB/4qOH2GKmMAwXOSjvw=
+
+Name: assets/common/game_res/PLAYER_7Shield.pmod.jpg
+SHA1-Digest: zU8FFNn5y4XNggMY4wv6J+BFThs=
+
+Name: assets/common/game_res/UI_target02.png.jpg
+SHA1-Digest: QpfZJNcBMS8+Wk2FL4D5pNBIaG4=
+
+Name: assets/common/game_res/UI_font10.png.jpg
+SHA1-Digest: qodRQ38Bq5FZufitGfX9vp1x910=
+
+Name: assets/common/game_res/EFFECT_8Thunder_fire.peft.jpg
+SHA1-Digest: E9IIhx8xJWTSLFc87EYmGKe87C4=
+
+Name: res/raw/hub_flag_88.png
+SHA1-Digest: wbzp17DyrvvljUIwsxuAQYk29Uk=
+
+Name: res/raw/hub_flag_225.png
+SHA1-Digest: QNvrIIq0J42+3puWODfrC+9prE0=
+
+Name: res/drawable-hdpi/ic_launcher.png
+SHA1-Digest: v1rb3s5kx9PQZlnG6Kwa9M5AEXw=
+
+Name: assets/common/game_res_kor/EFFECT_4Missile_explode.png
+SHA1-Digest: nLcOXAMIeAqnj7os7ixH1Burmt0=
+
+Name: assets/common/game_res_kor/EMP_Shockwave
+SHA1-Digest: c4wqY4maNhFhAqsJShckhqrSF7I=
+
+Name: res/drawable/xml_hub_icon_button_topright.xml
+SHA1-Digest: GeRxD3rLDYTcYJDQhT8dnDePx00=
+
+Name: res/raw/hub_flag_174.png
+SHA1-Digest: iaWx2HA4JmdkSr6h7QFm2xztiw4=
+
+Name: res/anim/hub_right_out.xml
+SHA1-Digest: 3lCMF+hRKgahPEXReX5cBxpNWYg=
+
+Name: res/drawable/xml_actionbar_button_background_common.xml
+SHA1-Digest: mEz8uar+SMs5i0Vm37tITXC8udk=
+
+Name: res/layout/hub_activity_friends_ex.xml
+SHA1-Digest: sCDNNfxk0mXXrls/h9SWEfkSMyA=
+
+Name: assets/common/game_res/ENEMY_zako01_colorC02.png.jpg
+SHA1-Digest: rsi/zmdUpSs1/YVVcisVnZTJMyU=
+
+Name: assets/common/game_res_kor/ENEMY_bMissile_color02.png
+SHA1-Digest: gwQKxHxeRk5V2RtsuG3TMn7iBjc=
+
+Name: assets/common/game_res_kor/UI_title_01.png
+SHA1-Digest: fSm+zcKDDThMzRb4hIOSEy3VgMc=
+
+Name: res/drawable/hub_tab_friends.png
+SHA1-Digest: roSoOH0+V+YQjDyhFRm8lIEzSpU=
+
+Name: assets/common/game_res/UI_cockpit_01_eng.png.jpg
+SHA1-Digest: Kpw/D94On7T6ZV9YB3q1p0+1Stc=
+
+Name: assets/common/game_res/BG_03Fire_001.png.jpg
+SHA1-Digest: nw7pPWZANl6kqUqaSuVVHDZPHNQ=
+
+Name: res/drawable/hub_cell_arrow_off.png
+SHA1-Digest: nedjZ+PgwDqBWXgDTYSpicxz0Q8=
+
+Name: res/anim/hub_left_out.xml
+SHA1-Digest: 65/1gM1v3y5obOBfiJFxPeB411Y=
+
+Name: res/raw/hub_flag_203.png
+SHA1-Digest: cHux4c8URO25ofGDWcsxmLaXFnE=
+
+Name: res/drawable/xml_segment_right_background.xml
+SHA1-Digest: lCBF+jIyp8QsKOpIFxemQWU1LSE=
+
+Name: res/raw/hub_flag_213.png
+SHA1-Digest: o+OqzhMCXf7xvYC9wu3540M8EWU=
+
+Name: res/drawable/home_leaderboard.png
+SHA1-Digest: h///QV3ybRHtUcbX1je8CtgUwAk=
+
+Name: res/layout/hub_activity_games_webview.xml
+SHA1-Digest: ns9cy6hKX6x+exDfTPAkO2upSLY=
+
+Name: assets/common/game_res_kor/EFFECT_hit_03.png
+SHA1-Digest: JX4JaS6Da8iTtThXbAzIWFSRiKw=
+
+Name: res/raw/hub_flag_29.png
+SHA1-Digest: 62HNRoV5JZpftey9eHxtU1XDXO8=
+
+Name: assets/common/NoticeImage/imgNotice_News_GroundOut@2x.png
+SHA1-Digest: 86/pwUj4p4aTOt3TseX4aQSCE7o=
+
+Name: res/layout/hub_activity_friends_info_game.xml
+SHA1-Digest: eBJZ2l8x0IHsPe7TVIEKvkIRBw4=
+
+Name: res/drawable/btn_games_on.png
+SHA1-Digest: W3FbM23FWTSevzDA9isSOqkmClU=
+
+Name: assets/common/game_res/PLAYER_5EMP_color_002.png.jpg
+SHA1-Digest: y8gBY3vyK+cFKOaj6Silwb4Xq1Y=
+
+Name: assets/common/game_res/AchievementTitle_eng.txt.jpg
+SHA1-Digest: GgKvrKlxrlKJw5V9HBfCgrWUkfE=
+
+Name: res/raw/hub_flag_138.png
+SHA1-Digest: H2DonN2A7YPw3Co2vZJObFGsX34=
+
+Name: res/raw/policy.txt
+SHA1-Digest: YZXpM0zJWjrqH1SmZKEOOpGmeVc=
+
+Name: res/layout/hub_activity_search_friends_invite.xml
+SHA1-Digest: j2ccsGvMQ5VdbR4S76z6E4exwWA=
+
+Name: assets/common/game_res_kor/Bullet_Hit_Long
+SHA1-Digest: eyFQqACNJqsifeI/hzpyZkzuQ2I=
+
+Name: res/raw/hub_flag_162.png
+SHA1-Digest: cIFL+f2b+j7lRTBqqQCd6dE+8yQ=
+
+Name: res/drawable-xhdpi/ic_launcher.png
+SHA1-Digest: /UhncwIadGvwwRx6bF8oBkVBG7U=
+
+Name: res/raw/hub_flag_240.png
+SHA1-Digest: DkTLAULj5SIrUiX/oqtUSh1X7vA=
+
+Name: assets/common/game_res/Player_Die.jpg
+SHA1-Digest: V6v6esgmtDpYWIWccAHts/QRI8s=
+
+Name: res/drawable/hub_tab_home.png
+SHA1-Digest: QcI57WbHTF+cgQusnHXPfFaF2X0=
+
+Name: res/layout/hub_activity_search_friends_twitter.xml
+SHA1-Digest: lABRPf3HIhkJ8WW0qzj+pMEaapo=
+
+Name: res/raw/hub_flag_226.png
+SHA1-Digest: 7ag9K1C71AIEG8/mpDFch12wBCk=
+
+Name: res/anim/grow_from_bottomleft_to_topright.xml
+SHA1-Digest: CHVzxxSdoAfCPD7SsPGhIeJ2yqs=
+
+Name: assets/common/game_res_kor/ENEMY_middle02_color01.png
+SHA1-Digest: PkNdc/cf4Cx4Nkefqh2hHKsxhbI=
+
+Name: res/drawable/hub_icon_wall.png
+SHA1-Digest: NcQm+T5cfL0TPIsyI22O3qegNkU=
+
+Name: res/layout/hub_activity_account_edit_email.xml
+SHA1-Digest: k+GSNuJRiblN89u8m71hWwzXIOg=
+
+Name: assets/common/game_res/ENEMY_zako02_colorB01.png.jpg
+SHA1-Digest: 8RDGO3WVcyFQ/VFcNRFiQlU2vqA=
+
+Name: res/drawable-ldpi/icon.png
+SHA1-Digest: B3ocWH9uanXqJ574vU+1qcqgTRo=
+
+Name: res/raw/hub_flag_181.png
+SHA1-Digest: 4SZxAJV1410JgIASvsFqQxphC3U=
+
+Name: res/drawable/hublogo.png
+SHA1-Digest: dLeHJpQC0ihPxqGubb7Qdutww3k=
+
+Name: res/raw/hub_flag_150.png
+SHA1-Digest: PK8JWff1u8JN5kMpHOUObH3EH3M=
+
+Name: res/raw/hub_flag_28.png
+SHA1-Digest: PAaHWOYBTb9WnDSUqO0nxlDNXxs=
+
+Name: res/layout/hub_dialog_policy.xml
+SHA1-Digest: 0AqFL+1Csbzc6e92VyWJLLZDZ4o=
+
+Name: res/raw/hub_flag_140.png
+SHA1-Digest: 3i62raMfVLtjI7WgwnN4dx6z3yk=
+
+Name: res/layout/hub_activity_search_friends_device_ex.xml
+SHA1-Digest: wlQ0rtbhu40TJfd9vs38ZRuMIKg=
+
+Name: res/layout/hub_activity_search_friends_device.xml
+SHA1-Digest: mJmD55h2AyrjhzdsT0TwMqq71Is=
+
+Name: assets/common/game_res_kor/EMP_Ready
+SHA1-Digest: otPATWbukvVeWZ4aceOYWdjf2Lc=
+
+Name: assets/common/NoticeImage/imgNotice_News_Out.png
+SHA1-Digest: Rc6kleG7MG4qOROAO/kqdyMzqTk=
+
+Name: res/drawable/state_games_smallbanner_onload.png
+SHA1-Digest: pQT77x8Z69sNPV+XfHpIIY3WbAQ=
+
+Name: res/raw/hub_flag_219.png
+SHA1-Digest: Tl7u8/hAQnvInEgj8rYXgtAPxsA=
+
+Name: assets/common/game_res_kor/ENEMY_zako02_colorB01.png
+SHA1-Digest: 8RDGO3WVcyFQ/VFcNRFiQlU2vqA=
+
+Name: res/raw/hub_flag_36.png
+SHA1-Digest: FPvVJLGkV3hIiRNImSQaNCzIZnI=
+
+Name: assets/common/game_res_kor/EFFECT_4Missile_explode.peft
+SHA1-Digest: Ng2m7ZN4PbOImBUUVnDyD3MpzLA=
+
+Name: res/layout/hub_activity_friends.xml
+SHA1-Digest: BFqdA56dDpoPKdoQOdjNX8uUS0k=
+
+Name: res/raw/hub_flag_191.png
+SHA1-Digest: qR3AepNrUNEwWbVoFK1wnFd+dnQ=
+
+Name: assets/common/game_res_kor/gun_fire.pliv
+SHA1-Digest: pY89hKMz+liaYw22XxdfSaNLMIs=
+
+Name: res/layout/hub_activity_games_desc.xml
+SHA1-Digest: qufzDVNcpO4AaUEpjl76XUgM0oI=
+
+Name: res/anim/hub_in_from_right.xml
+SHA1-Digest: 5EYMD5wDVUbO5hugqP2/2V8F40E=
+
+Name: res/raw/hub_flag_153.png
+SHA1-Digest: lmw4y0xuiTDG22N/cSV6GMcpiws=
+
+Name: res/drawable-mdpi/alert_dialog_icon.png
+SHA1-Digest: F9oU372J/CEicGHuOszme6YbvRs=
+
+Name: assets/common/game_res_kor/UI_cutScene03_kor.png
+SHA1-Digest: MzkzA1DDVaRNd4FbnNTqHFvc3uc=
+
+Name: assets/common/game_res_kor/PLAYER_5EMP_color_002.png
+SHA1-Digest: y8gBY3vyK+cFKOaj6Silwb4Xq1Y=
+
+Name: assets/common/game_res/ENEMY_boss01_color01.png.jpg
+SHA1-Digest: ffFpetQpSnM1+0i72Qg2CkywoyI=
+
+Name: assets/common/game_res_kor/BG_05Gate_001.png
+SHA1-Digest: f834AJGGRLbD3oJmC0ufMTJkuEE=
+
+Name: res/raw/hub_flag_233.png
+SHA1-Digest: 6m3tMi6uSZIsZjThHmnuiRorb7s=
+
+Name: assets/common/game_res/Shower_Stop_L.jpg
+SHA1-Digest: yZyg/cTQFmwsp/LY/rEUzSdhzv0=
+
+Name: assets/common/game_res/UI_cutScene06_eng.png.jpg
+SHA1-Digest: gcAiT/UpM9Ueyou1LraJOaNj3GU=
+
+Name: assets/common/game_res_kor/EFFECT_gun06_smoke01.png
+SHA1-Digest: YDW8zU/tR1i04BMT0MCkaOcQc1w=
+
+Name: assets/common/game_res/BG_02FarBuild_001.pmod.jpg
+SHA1-Digest: up0mV2pWS8PftsNUXA+llXsvDpU=
+
+Name: assets/common/game_res_kor/UI_weapon_03_kor.png
+SHA1-Digest: uPkpL38BGGscRAgl8X3r9xACbO0=
+
+Name: res/anim/hub_up_out_more_slow.xml
+SHA1-Digest: koed6Rv4RY/ToiKiSQyZENkdrE0=
+
+Name: res/raw/hub_flag_78.png
+SHA1-Digest: j5hNOE9IlLNHvMcUqo6ddwA201Q=
+
+Name: res/layout/hub_activity_home.xml
+SHA1-Digest: i7p7U0hqnF0XihjtFseN0p5a5io=
+
+Name: assets/common/game_res/EFFECT_bossLaser_00.png.jpg
+SHA1-Digest: 2L39Wpeon47Fd+e9yptbLWVLcmg=
+
+Name: assets/common/game_res_kor/BG_00title_Ground_001.png
+SHA1-Digest: JxxNtMPQRDWxqcY0ae1eIJN1SWk=
+
+Name: res/raw/hub_flag_41.png
+SHA1-Digest: 7zQZed5/f2nNIKTTB/+UM4+N/jo=
+
+Name: res/raw/hub_flag_31.png
+SHA1-Digest: LLu4clCjUQsCo82fsnOV4Fwn5Z0=
+
+Name: assets/common/game_res/BG_01Build02_001.pmod.jpg
+SHA1-Digest: H7zc2T4vPaxyIVc8qwvQz7jo5vs=
+
+Name: res/raw/hub_flag_170.png
+SHA1-Digest: CKSIDMVOHzqR37bGb05XxnMGvk8=
+
+Name: res/raw/hub_flag_132.png
+SHA1-Digest: HG9nellaHBwU2GgVzHcwKh14lUM=
+
+Name: assets/common/game_res/PLAYER_7Shield.pliv.jpg
+SHA1-Digest: HhmiP5cTLu/6iG7c7Xnd/xgqeXc=
+
+Name: assets/common/game_res_kor/Thundrbolt_Shot
+SHA1-Digest: emUusVU/69Dpw2jzLtomAkG7PaQ=
+
+Name: res/raw/hub_flag_99.png
+SHA1-Digest: OIm1bzWx8Ltmdu1s3Jm6OGcoCIk=
+
+Name: assets/common/game_res_kor/UI_title_tip01_kor.png
+SHA1-Digest: NgTLF4B567gyXdgthPReK3T6Poc=
+
+Name: assets/common/game_res/Missile_Launcher_Shot_R.jpg
+SHA1-Digest: 4klhua4xDBtbQpP0MiSNqVq6I8M=
+
+Name: assets/common/game_res/EFFECT_enemydie02.peft.jpg
+SHA1-Digest: kT3vpwa0kpuiFKlVCWYAXvK2i58=
+
+Name: res/raw/hub_flag_72.png
+SHA1-Digest: KrQNt1/RkBKYy+j0UJwhbOhpDCw=
+
+Name: res/raw/hub_flag_62.png
+SHA1-Digest: hW7Cy9o6F9iTBGSS2PfZAZIUogQ=
+
+Name: res/raw/hub_flag_109.png
+SHA1-Digest: GYhMivemd6/YhhbObXVJOELw+aw=
+
+Name: res/drawable/hub_friend_delete.png
+SHA1-Digest: 2GyXw5E8N4XJjaowAzwCcKLGAYE=
+
+Name: res/raw/hub_flag_124.png
+SHA1-Digest: 4RqUpdHPV8mp6Tif62TmpT6KOwk=
+
+Name: assets/common/game_res/BG_01Skybox_001.png.jpg
+SHA1-Digest: cx60adO3aVtkzqYl4tRkGepv1Nw=
+
+Name: res/raw/hub_flag_133.png
+SHA1-Digest: Ts45orzkXxle/vQ0/VU5A88MQEM=
+
+Name: assets/common/game_res_kor/BG_01Build03_001.pmod
+SHA1-Digest: ZApKobWS9k2BhH5nqWhvWFwBfvE=
+
+Name: assets/common/game_res/Shower_Stop_R.jpg
+SHA1-Digest: TZ5xx87Lk507s6AyRrrOGaPpFXo=
+
+Name: res/raw/hub_flag_221.png
+SHA1-Digest: 65jvHovUdQoTzmI26YGEH9l/pZc=
+
+Name: assets/common/game_res/BG_05Space_001.pmod.jpg
+SHA1-Digest: L4GxOLWM5WEdK7qediVu3bzo2gQ=
+
+Name: assets/common/NoticeImage/imgNotice_Close@2x.png
+SHA1-Digest: t1YFtsdaYnj16oEFUARBc+Hzcr4=
+
+Name: assets/common/game_res_kor/Thunderbolt_Shot_Loops
+SHA1-Digest: JuaV8DWOWI2r5nLJTlPeAUxIEt0=
+
+Name: res/raw/hub_flag_106.png
+SHA1-Digest: ruIObD6/OaSELwv4wCqy4J872s4=
+
+Name: assets/common/game_res/ENEMY_zako03_colorC02.png.jpg
+SHA1-Digest: y8IHit5AE4ZPklNLqXuF+rDt/c8=
+
+Name: assets/common/game_res/PLAYER_5EMP.pliv.jpg
+SHA1-Digest: haBd6RrHwZh2o2Vb/qXIOPIJjZU=
+
+Name: assets/common/game_res/BG_01BuildNear_001.png.jpg
+SHA1-Digest: vcZwNlP/6g3Mj13gYAP4NzBhA2M=
+
+Name: assets/common/game_res_kor/LMG_Shot_L
+SHA1-Digest: x618Uf7p/a7LosVtT+YFXfEFYX8=
+
+Name: assets/common/game_res/UI_cockpit_00_eng.png.jpg
+SHA1-Digest: h3Itiolm8Bku/hgvzT+AnasCKco=
+
+Name: assets/common/game_res_kor/LMG_Shot_R
+SHA1-Digest: Dlgs8Hoq9fp/g3rUEV2k8lVh3hA=
+
+Name: res/anim/hub_push_left_out.xml
+SHA1-Digest: bEAJxEEcpGHhcInp2aHKsvk5t/s=
+
+Name: res/drawable/xml_button_background_common.xml
+SHA1-Digest: p6gJg4l/l6fMETDyJgwFih7BPXE=
+
+Name: assets/common/game_res/UI_Warning.jpg
+SHA1-Digest: n2BAlwg6+TPZzAqxS9O6VKOjUsU=
+
+Name: assets/common/game_res/BG_01Ground_001.pmod.jpg
+SHA1-Digest: UPpvmkPTt8pBbbmkoAU2usZoqEA=
+
+Name: assets/common/game_res_kor/UI_cutScene01_kor.png
+SHA1-Digest: dihhYZ7UJgywC/Hbiqp+6fY6DkM=
+
+Name: res/layout/hub_item_pubavatar_cell.xml
+SHA1-Digest: wd6nr1lyg/LZFsZgmZzzNJekGMA=
+
+Name: assets/common/game_res_kor/UI_target03.png
+SHA1-Digest: jkB2juXz3PnmKsq1UB/QX7+znp4=
+
+Name: res/anim/shrink_from_topleft_to_bottomright.xml
+SHA1-Digest: 3kqWAwRNgKZj4mz7c0vGWMi1//w=
+
+Name: assets/common/game_res_kor/ENEMY_zako02_color02.png
+SHA1-Digest: XlqDIt577467j3XsrFd4p6EgBfI=
+
+Name: res/layout/hub_activity_account_edit_birthday.xml
+SHA1-Digest: AH88j+d7mQhjm+LiRnebQ27FXHE=
+
+Name: assets/common/game_res_kor/EFFECT_bossLaser_00.peft
+SHA1-Digest: ThzRTGWANv8iqNrJp+7bBFJEy2k=
+
+Name: assets/common/game_res/ENEMY_bMissile.pliv.jpg
+SHA1-Digest: xSLPGICAvARqXQKu4IDT6K9LuII=
+
+Name: assets/common/game_res/ENEMY_boss01m.pmod.jpg
+SHA1-Digest: L9WKwnR0nf6lUwJXdz4C4WRWYus=
+
+Name: res/raw/hub_flag_6.png
+SHA1-Digest: L8UjLqNSPYTasPgvXTeC7xb0jIM=
+
+Name: assets/common/game_res_kor/PLAYER_5EMP_color_001.png
+SHA1-Digest: HEjIJhWQEzkRh3Os6Y8cJ6IcBhs=
+
+Name: res/raw/hub_flag_193.png
+SHA1-Digest: 6t5LBMg1yAFycUdtOW60Wtgogqk=
+
+Name: assets/common/game_res/BG_01Skybox_001.pmod.jpg
+SHA1-Digest: p3r95fLMsdAb+3GBKfi57HaCseA=
+
+Name: res/raw/hub_flag_10.png
+SHA1-Digest: zQ2vKKBtXVE28Tk2x5u7XfCb4fY=
+
+Name: assets/common/game_res_kor/BG_01Skybox_001.png
+SHA1-Digest: cx60adO3aVtkzqYl4tRkGepv1Nw=
+
+Name: assets/common/game_res_kor/BG_01Skybox_001.pmod
+SHA1-Digest: p3r95fLMsdAb+3GBKfi57HaCseA=
+
+Name: assets/common/game_res_kor/bgm_1_head
+SHA1-Digest: 8oEDO5LQ7osyjuEyua5VeGjS2Zs=
+
+Name: assets/common/game_res_kor/Missile_Explosion
+SHA1-Digest: ue9kPCuDRKIKpNuCRTdSjR6vuNU=
+
+Name: res/raw/hub_flag_120.png
+SHA1-Digest: P2V+DcIOeJLmB3FM0FtVuIHLg8g=
+
+Name: assets/common/NoticeImage/imgNotice_News_GroundOut.png
+SHA1-Digest: bXrSMPbvlOCcjfJ7027D92oaRag=
+
+Name: assets/common/game_res/UI_target06.png.jpg
+SHA1-Digest: jt7zHRPuIO7H5z7YtNDSjhsx8B0=
+
+Name: assets/common/game_res/Thunderbolt_Hit.jpg
+SHA1-Digest: Syyvd3xGF8aNyp4cJgKmcFMMf4s=
+
+Name: assets/common/NoticeImage/imgNotice_News_Out@2x.png
+SHA1-Digest: LyTqIIAy9bpkIYv2zK1u/WuRqpQ=
+
+Name: res/drawable/woman.png
+SHA1-Digest: zJ3wnxOzDeAa16MHRefB/9l0exk=
+
+Name: res/anim/hub_home_title_change.xml
+SHA1-Digest: 0f5fe0x1E9GwLQ8wr3tDBQPPPpI=
+
+Name: res/anim/hub_main_close.xml
+SHA1-Digest: 2GkZ5PwGjgWdFmeg95FICs9pR9s=
+
+Name: assets/common/game_res_kor/BG_03Ground_001.pmod
+SHA1-Digest: IpsYjRfzdX0C3pyG2npD0E1PYmE=
+
+Name: assets/common/game_res/BG_03Fire_001.pliv.jpg
+SHA1-Digest: WSgc6touiy+jsZ1XeUekoOhkmIY=
+
+Name: res/anim/shrink_from_top.xml
+SHA1-Digest: SxiWXeP1hC6whZHtatGV8tB3iyw=
+
+Name: res/drawable/arrow_left.png
+SHA1-Digest: +6uM4WOu7Kjo4ECwNd8FgbZzqqw=
+
+Name: res/drawable/black.png
+SHA1-Digest: w+oJv8/LNs4i0/GerK2jWfOYTtE=
+
+Name: res/layout/hub_status_bar.xml
+SHA1-Digest: 3XVjRlLU5dOIYQRjUX+nSuHNdug=
+
+Name: res/layout/hub_item_news_cell.xml
+SHA1-Digest: BHbNAH2A5dwkBTM7PMMVRo8PP68=
+
+Name: assets/common/game_res_kor/UI_title_00_kor.png
+SHA1-Digest: N7qPqsYIBHIfqX0Uz/YjXRth4Q0=
+
+Name: assets/common/game_res/PLAYER_4Missile.pmod.jpg
+SHA1-Digest: LaQAbFrxpNG9tveLsitFtv9PDvE=
+
+Name: res/drawable/hub_bloodtype_a.png
+SHA1-Digest: asvgRFrn+DTlahrySgPl5ZCsHiA=
+
+Name: res/drawable/hub_icon_club.png
+SHA1-Digest: W1MyWgrw0yIE8HBqPfB3vPaGsF0=
+
+Name: assets/common/NoticeImage/imgNotice_News_Out_Left@2x.png
+SHA1-Digest: EHRQpIzCPk2fk5NRY0+DmJRKwzc=
+
+Name: assets/common/game_res/UI_cutScene01_eng.png.jpg
+SHA1-Digest: zJbKIuWGElCJO6NXnev8lZgrYS8=
+
+Name: assets/common/game_res/PLAYER_8Thunder_color_001.png.jpg
+SHA1-Digest: uBHD0tOnZIe4ewIPMxDbBmEVNgU=
+
+Name: res/drawable/hub_btn_search_friends_wiil_delete.png
+SHA1-Digest: KTnoefkN0RAfcEaE4hzIQ+1dTwI=
+
+Name: res/raw/hub_flag_71.png
+SHA1-Digest: gDNL1SVeIAqA+ZOflqsp4VzhWAM=
+
+Name: res/drawable/xml_editbutton_background_focus.xml
+SHA1-Digest: 0mYWOgp/bh4Cp7X4MzZwJXSXduQ=
+
+Name: assets/common/game_res_kor/EFFECT_3Chaser_bullet.pmod
+SHA1-Digest: qKBkh5rYVuF2mQ0u7ym5kdSwRMQ=
+
+Name: assets/common/game_res_kor/BG_01Build02_001.pmod
+SHA1-Digest: H7zc2T4vPaxyIVc8qwvQz7jo5vs=
+
+Name: res/drawable/xml_cell_background.xml
+SHA1-Digest: MTWOUfvdH4AxiZFYbDsWm3j5gtw=
+
+Name: res/anim/hub_popupwindow_swipe_exit.xml
+SHA1-Digest: SjZSQUw0KKJXzOO+f8dW6sWy17k=
+
+Name: assets/common/game_res_kor/PLAYER_8Thunder_color_001.png
+SHA1-Digest: uBHD0tOnZIe4ewIPMxDbBmEVNgU=
+
+Name: res/anim/hub_nothing.xml
+SHA1-Digest: 3LdUh6DYYrVudeBkVPMfYxmX6bw=
+
+Name: assets/common/game_res/Bullet_Hit_Long.jpg
+SHA1-Digest: eyFQqACNJqsifeI/hzpyZkzuQ2I=
+
+Name: assets/common/game_res/BG_01BuildFar_001.png.jpg
+SHA1-Digest: okQXTDvRdCq96wfXPAYUdWQL/xE=
+
+Name: res/anim/grow_from_topright_to_bottomleft.xml
+SHA1-Digest: dIHe0rTssgIQSVxmZieYEqXmNkY=
+
+Name: res/drawable-ldpi/close.png
+SHA1-Digest: lg0izCnB1flsd2QqLisbxkcuGyU=
+
+Name: assets/common/game_res/BG_03Fire_001.pmod.jpg
+SHA1-Digest: vZ36FEAwn1LMXOaPutCEWY46DGc=
+
+Name: res/raw/hub_flag_159.png
+SHA1-Digest: ChOXVUxMoDC76kXv19Wn0dDhSLM=
+
+Name: assets/common/game_res_kor/Thunderbolt_Charge
+SHA1-Digest: 9NJqJUFV7qev0r5ZSL43SewJtI0=
+
+Name: res/anim/hub_up_out_slow.xml
+SHA1-Digest: mwM9EAuE+C3ZYKkkESAb5i1QcmA=
+
+Name: assets/common/game_res/Weapon_Attaching.jpg
+SHA1-Digest: UOLlCXKM9S2vLxUfDn6k/0HNI1c=
+
+Name: assets/common/game_res/UI_font20.png.jpg
+SHA1-Digest: Ed+cfUO1/qrS3xiUDteJEsY6h3A=
+
+Name: res/drawable/hub_speech_bubble.9.png
+SHA1-Digest: 9svo8JM7gFKcFNG2+s+X5YxQEPg=
+
+Name: assets/common/game_res/UI_weapon_02_eng.png.jpg
+SHA1-Digest: Spor/9N8Cq78my3ZD9B8z+QbBYA=
+
+Name: res/drawable/hub_gender_woman.png
+SHA1-Digest: v8b6MzsibgW7lI4Fd3/nm60pSok=
+
+Name: res/drawable/will_delete_hub_friend_add.png
+SHA1-Digest: p3lPmGnA/F/Ty3ONpcuJ5C2MDLY=
+
+Name: assets/common/game_res/Enemy_Laser_Charge.jpg
+SHA1-Digest: Ek8hf/22b5dlI0lX0QvVNlWOZfk=
+
+Name: res/raw/hub_flag_26.png
+SHA1-Digest: hal4+uqZk6uuv5au+D5G58IwCVE=
+
+Name: assets/common/game_res/BG_00title_CAM.pcam.jpg
+SHA1-Digest: mAm+YKmdUfGVdfCvWR+IKgMSHB0=
+
+Name: res/anim/hub_open.xml
+SHA1-Digest: 00nG2EFkJKyUxyQfb88Frgw6QI8=
+
+Name: res/drawable/arrow_down.png
+SHA1-Digest: n8dUohIE34/FbnSDKfCvhpDNXq4=
+
+Name: res/raw/hub_flag_0.png
+SHA1-Digest: WjmvZETRTguAguOykAl4/nw7Icw=
+
+Name: assets/common/game_res/EFFECT_bullet.png.jpg
+SHA1-Digest: kiS0zkAUNlanOko0nLZnzwsU7cg=
+
+Name: res/drawable/hub_cell_arrow_on.png
+SHA1-Digest: HhTcM6Nr5Q+2Rhl28HKHFwiEOh0=
+
+Name: assets/common/game_res/EFFECT_enemydie01.peft.jpg
+SHA1-Digest: dXS1oMN06sQwxHlDAOOMJipmw94=
+
+Name: assets/common/game_res/BG_00title_Sky.pmod.jpg
+SHA1-Digest: 9bPrUoja6v2qqE9r7fGBhAiYKPI=
+
+Name: res/raw/hub_flag_144.png
+SHA1-Digest: eea6sCDEgKKZk+FlNzj2hPoFml4=
+
+Name: assets/common/game_res/title_tail.jpg
+SHA1-Digest: Edy3W8XsGCqo8oSdfoQN8RnkKXA=
+
+Name: res/color/hub_xml_segment_text.xml
+SHA1-Digest: NZqccLvQautKozN8dX0moT5SzS8=
+
+Name: res/layout/hub_item_load_more_cell.xml
+SHA1-Digest: WFpVeEx242NfD8N27PHfpwK+JcU=
+
+Name: res/layout/c2dm_dialog.xml
+SHA1-Digest: WM20uTsal5ODCDZaKqkHmML1LdA=
+
+Name: assets/common/game_res_kor/ENEMY_zako01_colorB01.png
+SHA1-Digest: HMoONO9t7QBY6GrW++CnOdMRynI=
+
+Name: res/raw/hub_flag_16.png
+SHA1-Digest: 6xMfCmhwET2bmLp7y0CnB3UgLI8=
+
+Name: res/drawable/xml_edittext_background.xml
+SHA1-Digest: tKqmJji0sIlz2+JUHvMOLPWBWqg=
+
+Name: assets/common/game_res/BG_02SpaceShip_001.pmod.jpg
+SHA1-Digest: gJ147b0kcTBx1r3TMrRo4qAFVQs=
+
+Name: assets/common/game_res_kor/BG_05BigQuartz02_001.pmod
+SHA1-Digest: m8BNE8OCfNN88DXFqfzehwe+vj0=
+
+Name: res/drawable/xml_segment_left_background.xml
+SHA1-Digest: pAD9E+VYa/tmuAKZ29AQMCjzvcY=
+
+Name: res/layout/hub_activity_search_friends_hub.xml
+SHA1-Digest: Kv3QBdNMgCxSEEsh1SdxM/Nqp/M=
+
+Name: assets/common/game_res_kor/EFFECT_4Missile_fire.png
+SHA1-Digest: rGFwxXRMDC8znvGh594rNqWT5Vw=
+
+Name: res/raw/hub_flag_59.png
+SHA1-Digest: vFjSadQV9wRqzGxuzlwVwd94lBo=
+
+Name: assets/common/game_res/Shield_Regeneration.jpg
+SHA1-Digest: 7TCmrOyPcoTyVnvFfT8B3aD357A=
+
+Name: res/raw/hub_flag_200.png
+SHA1-Digest: 0iOTYuvC/7gSA7n6cWM1kySKgQE=
+
+Name: res/raw/hub_flag_63.png
+SHA1-Digest: dG4lqj8DLakHymZ+2LblQ1BFmoY=
+
+Name: assets/common/game_res_kor/bgm_4_body
+SHA1-Digest: 95z7XCpGi2hXMlPIKbaznW5mW8c=
+
+Name: res/anim/rail.xml
+SHA1-Digest: Ti9YWHVu/vL4ZnOmECTqL3Bqh8Y=
+
+Name: assets/common/game_res/UI_title_story04_eng.png.jpg
+SHA1-Digest: aJFiV4tLsQtAKns4b9uCkVsuocQ=
+
+Name: assets/common/game_res_kor/Chaser_Lock_On
+SHA1-Digest: pIyERXM7Bz1gaypmaOO7PXcCV/Y=
+
+Name: assets/common/game_res_kor/UI_cockpit_00_kor.png
+SHA1-Digest: bmmBoAf2LZSc9ijtyXqO+Aggt0M=
+
+Name: res/drawable/xml_button_red_background_common.xml
+SHA1-Digest: ceLkXFhrTsjZM38RHaIrruS4BpM=
+
+Name: assets/common/game_res/ENEMY_zako03_color02.png.jpg
+SHA1-Digest: WsR0n6tCB/4qOH2GKmMAwXOSjvw=
+
+Name: res/drawable/xml_editbutton_background.xml
+SHA1-Digest: NdE3BJPF2T05fSprXA4NGjpN39I=
+
+Name: assets/common/game_res_kor/EFFECT_enemydie01.peft
+SHA1-Digest: dXS1oMN06sQwxHlDAOOMJipmw94=
+
+Name: res/drawable/hub_bloodtype_b.png
+SHA1-Digest: P7gLiPoh0zwPXqI1PCVWT47fQo4=
+
+Name: res/raw/hub_flag_76.png
+SHA1-Digest: kqTIZnK3zkpCOFkgfF0S0poXVQo=
+
+Name: res/drawable/home_earth.png
+SHA1-Digest: hFfS4IBsRrOKCSiFJlq67HOzD14=
+
+Name: res/raw/hub_flag_112.png
+SHA1-Digest: QwWb1bwbxvgjr3q0rzJmjaQci64=
+
+Name: assets/common/game_res/EFFECT_playerHit_shield.png.jpg
+SHA1-Digest: cRkEtlcPSNc4KTSs079LeYOWNrY=
+
+Name: assets/common/game_res_kor/Logo.png
+SHA1-Digest: O4lpB0XZ3oz/wcFMRysQ4Dj6idw=
+
+Name: res/raw/hub_flag_121.png
+SHA1-Digest: kzdx4uo6eGUT0xBNjI6TCau9r80=
+
+Name: assets/common/game_res/UI_title_tip01_eng.png.jpg
+SHA1-Digest: 8qnBzZH6kTTMF0JJSswpN4DwzUA=
+
+Name: res/drawable/hub_tab_games.png
+SHA1-Digest: 2i5VwYDdpFC4q3q6ZQCqUEDBvVM=
+
+Name: assets/common/game_res_kor/UI_title_story06_kor.png
+SHA1-Digest: ng4csrsXNFwGzIX7EHoL+z3Tea4=
+
+Name: res/raw/hub_flag_136.png
+SHA1-Digest: SKoPRYrIUS3ROnGv61MlxP6PS80=
+
+Name: assets/common/game_res_kor/UI_cockpit_e02.png
+SHA1-Digest: zwKIPoi4BkGbZHkhi0JStazFnos=
+
+Name: res/drawable/back_button_on.9.png
+SHA1-Digest: rwLmuzDq3GYgqrC9XmaRgvKMHBE=
+
+Name: assets/common/game_res/BG_05BigQuartz_001.png.jpg
+SHA1-Digest: ZxZkSSwib1xs37v39NjuSeqSBXI=
+
+Name: assets/common/NoticeImage/imgNotice_News_GroundIn@2x.png
+SHA1-Digest: BV0JDj5oKLmuzt1Ors+BmV0hodY=
+
+Name: res/drawable/arrow_right.png
+SHA1-Digest: NQvhMU6uFLZxViJusLg/FqpgIaM=
+
+Name: res/raw/hub_flag_60.png
+SHA1-Digest: qfJe6j35XdfLPvXYZnmTocFwsDM=
+
+Name: assets/common/game_res_kor/UI_loading_kor.png
+SHA1-Digest: qPbyaIHShNTkzHWcMGzZ8E/PVnM=
+
+Name: res/raw/hub_flag_93.png
+SHA1-Digest: SQY57GWCNuvAc3vOWH4x6GWcXgw=
+
+Name: assets/common/game_res/BG_05Gate_001.pmod.jpg
+SHA1-Digest: Oi0otSL0kMJp4Q0J1WECQI122go=
+
+Name: assets/common/game_res_kor/AchievementTitle_kor.txt
+SHA1-Digest: gX2/D+ZsGBiiHJQDoe8gUp1dkKc=
+
+Name: res/raw/hub_flag_74.png
+SHA1-Digest: ScM6ont2Q+bqcjueNLGuupFkrc4=
+
+Name: assets/common/game_res/EFFECT_8Thunder_bullet_L.pliv.jpg
+SHA1-Digest: r1RgD2NrkB63diU0YSNW/4LQXuM=
+
+Name: assets/common/game_res_kor/EFFECT_gun06_smoke01.peft
+SHA1-Digest: +0DbxUIutnWdcV27jFp8nW/7KcQ=
+
+Name: res/raw/hub_flag_69.png
+SHA1-Digest: sOUz977M3zUghMxX2P+GIAKiR8A=
+
+Name: res/raw/hub_flag_103.png
+SHA1-Digest: ZdtrXjPwrwqcVYQXJmQJtNhZvRo=
+
+Name: assets/common/game_res_kor/PLAYER_1LMG.pmod
+SHA1-Digest: JMgVFeHrNWS0PEOpEJNVhPm89pM=
+
+Name: assets/common/game_res/BG_02Ground.png.jpg
+SHA1-Digest: SjCSKDXtUevV7qjjrHINWd6ucwM=
+
+Name: res/drawable-ldpi/facebook_icon.png
+SHA1-Digest: lPHIYoqZ+2OpY0LPumyDkUdNdoc=
+
+Name: res/raw/hub_flag_146.png
+SHA1-Digest: CM5AF1HJYbkNaYbEZmzFiRiHK4M=
+
+Name: assets/common/game_res_kor/UI_font20.png
+SHA1-Digest: Ed+cfUO1/qrS3xiUDteJEsY6h3A=
+
+Name: res/raw/hub_flag_209.png
+SHA1-Digest: wDLcwp9DqwHeIUNlsPJBk0BIiZI=
+
+Name: assets/common/game_res/ENEMY_middle01_color02.png.jpg
+SHA1-Digest: S8nJFXFSVZB2QM1wG0x++nyKh+A=
+
+Name: res/raw/hub_flag_243.png
+SHA1-Digest: UyeIgaIyWOp9rbwhkqaMnZVd4H8=
+
+Name: assets/common/game_res_kor/PLAYER_4Missile_color_001.png
+SHA1-Digest: VREiKYWbT/Tks6t9U9msiX1CzeY=
+
+Name: res/raw/hub_flag_66.png
+SHA1-Digest: qcj6PJ8vVvfcBFkIHuVP2RBIKi8=
+
+Name: assets/common/game_res_kor/UI_title_tip02_kor.png
+SHA1-Digest: AXo9JjTFbLL34N0ukpmEfuaqrkA=
+
+Name: res/raw/hub_flag_171.png
+SHA1-Digest: uvKiOMAt7ggkFyuWMP0mbbasERY=
+
+Name: assets/common/game_res_kor/UI_cockpit_01_kor.png
+SHA1-Digest: lMacOQKJqfm4df9z23VTOlo4cAE=
+
+Name: assets/common/game_res_kor/UI_title_story04_kor.png
+SHA1-Digest: Kt+yo4Zbm17zwgAVlkRk61OdG8A=
+
+Name: res/raw/hub_flag_2.png
+SHA1-Digest: rcVDqUaRc/pw2kdEwp5Ja2Lurts=
+
+Name: res/raw/hub_flag_196.png
+SHA1-Digest: lw8WzUkth2sRkfsCRdA2CwzW0YU=
+
+Name: res/layout/hub_activity_friends_info_profile.xml
+SHA1-Digest: +QnonKKH3agr9gmYrUNBchapSrE=
+
+Name: res/anim/hub_bounce_right.xml
+SHA1-Digest: 0BXjcO8Ql/srnac0OX0gCaquIxg=
+
+Name: res/layout/hub_activity_account_edit_region.xml
+SHA1-Digest: FYp4ElruECHELccLPfEEF5RyuGc=
+
+Name: assets/common/game_res/EFFECT_1LMG_bullet.png.jpg
+SHA1-Digest: qLvjmgBCRPgNgy245718ajmLYaM=
+
+Name: assets/common/game_res_kor/EFFECT_8Thunder_fire.png
+SHA1-Digest: 9Sqb9t0yXDVqwELVszg+ZriyF8Y=
+
+Name: res/drawable/back_hub_friend_delete.png
+SHA1-Digest: VF421+bODBN2EZzLQbetYo+iO9Y=
+
+Name: res/raw/hub_flag_39.png
+SHA1-Digest: wjdk8TfLdiqkl3v9m3qfEc2W54A=
+
+Name: assets/common/game_res/PLAYER_4Missile.pliv.jpg
+SHA1-Digest: CYuAaKSM68P1N7NArP4HjCFizng=
+
+Name: assets/common/game_res/PLAYER_1LMG.pmod.jpg
+SHA1-Digest: JMgVFeHrNWS0PEOpEJNVhPm89pM=
+
+Name: res/raw/hub_flag_130.png
+SHA1-Digest: OljiDsbPZk8HxqfQt5maJ7e+yIM=
+
+Name: assets/common/game_res_kor/Shower_Shot_R
+SHA1-Digest: qWzoKG5mOLO4zW8u7YFmo8HvJq4=
+
+Name: res/drawable-mdpi/defaultskin_left.png
+SHA1-Digest: EJiq5urI9T00YOwOweXJlJN/4JA=
+
+Name: assets/common/game_res_kor/EFFECT_2Shower_smoke.peft
+SHA1-Digest: fxTkE9/MYaMq7uJn99eAM/2MarM=
+
+Name: assets/common/game_res/BG_02Battery_001.png.jpg
+SHA1-Digest: Q99J3KbphIfu1bpMeiNZTEfjEJc=
+
+Name: assets/common/game_res_kor/PLAYER_3Chaser.pmod
+SHA1-Digest: pK0SvUSryJcxQnO0ftdVD5O1Ou0=
+
+Name: res/raw/hub_flag_119.png
+SHA1-Digest: ED8L0jq/Ez/0v9QaKLUFXMvTa6A=
+
+Name: lib/armeabi/libgame.so
+SHA1-Digest: dHhPUJDpvlHj7zEmhOn0ZNx4j3o=
+
+Name: assets/common/game_res_kor/BG_03Skybox_001.pmod
+SHA1-Digest: i6jChzTKVs8g1mQ2DYParTcdFsQ=
+
+Name: assets/common/game_res_kor/Shower_Shot_L
+SHA1-Digest: GxqC7y1z+pAz9PVbP9xeRjNleSE=
+
+Name: res/anim/shrink_from_topright_to_bottomleft.xml
+SHA1-Digest: 8K44X7cOlojjUr+4Srad1H8+wLA=
+
+Name: assets/common/game_res_kor/ENEMY_zako01.pliv
+SHA1-Digest: NEZ7bmg/fo9nH4t5Df32q1GgJpM=
+
+Name: res/drawable/xml_notice_background.xml
+SHA1-Digest: 0sX7X8AyDrxUJQkKrv49ZfRTofQ=
+
+Name: res/raw/hub_flag_117.png
+SHA1-Digest: SRKO/xjxxLgArwZTTKRYWwcF4vo=
+
+Name: assets/common/game_res_kor/UI_cutScene06_kor.png
+SHA1-Digest: V2Nr8ec+rfwqfipSCBWB1E6B0fM=
+
+Name: assets/common/game_res/EFFECT_flashbang.png.jpg
+SHA1-Digest: 3eXT4uDWlkzDMy82nzzrdbNnt+0=
+
+Name: res/drawable-hdpi/ic_action_search.png
+SHA1-Digest: rOWnNxWCWKwkicf+FpYGMg1fX2Y=
+
+Name: res/raw/hub_flag_235.png
+SHA1-Digest: 90OOGqitplXTXMncFHoEwqb1Xzo=
+
+Name: assets/common/game_res_kor/gun_fire.png
+SHA1-Digest: +RSEjJ2NYy/JJerK10REw2NeNKg=
+
+Name: assets/common/game_res/ENEMY_zako01.pmod.jpg
+SHA1-Digest: Q1d/0+xCAJaA2SKQu1Cpq8ryTsw=
+
+Name: res/drawable/dotsseparator.png
+SHA1-Digest: l+U90MOMtHk/EQknmV5A9+5mU6I=
+
+Name: assets/common/game_res_kor/PLAYER_6HMG.pliv
+SHA1-Digest: iN+IQVDhBv/jVSEy1L6CRC+UD6k=
+
+Name: assets/common/game_res_kor/LMG_Stop_L
+SHA1-Digest: 2cuqJg+5P5XoK+d8rQE6AviQHHQ=
+
+Name: res/raw/hub_flag_143.png
+SHA1-Digest: lUc8cxJ9+/VIGkOSgdJfsbm8Dmg=
+
+Name: res/anim/grow_from_topleft_to_bottomright.xml
+SHA1-Digest: lCSLMzZH5ncn7HblSp592ZyO6yI=
+
+Name: assets/common/game_res/EFFECT_4Missile_fire.peft.jpg
+SHA1-Digest: +c91G1tdGYV7rEZTKwDwTXHy2IY=
+
+Name: assets/common/game_res_kor/BG_04WarPlanet_001.pmod
+SHA1-Digest: UDi1vbMYypFv5Dbdd5thWArrXEw=
+
+Name: assets/common/game_res_kor/BG_04WarPlanet_001.png
+SHA1-Digest: if216sUe7EhOPMaXT8WQ5daxRtE=
+
+Name: assets/common/game_res/UI_loading_eng.png.jpg
+SHA1-Digest: F6w/OOgsI9blqy3bv1PenmFsJO4=
+
+Name: res/drawable/xml_actionbar_button_background.xml
+SHA1-Digest: gbPqsBC+lJPLHVLz06RRYQ/Sh9Y=
+
+Name: assets/common/game_res/EFFECT_4Missile_explode.peft.jpg
+SHA1-Digest: Ng2m7ZN4PbOImBUUVnDyD3MpzLA=
+
+Name: assets/common/game_res/ENEMY_boss01.pmod.jpg
+SHA1-Digest: G0Cae2kI4DoCX2zb3xLNFUUFHuY=
+
+Name: res/raw/hub_flag_81.png
+SHA1-Digest: mUpiVEtBtmtcBOw4J6cLMimYJ/A=
+
+Name: res/raw/hub_flag_110.png
+SHA1-Digest: IKW1b3gGX87lTBlwS139CUJKnyI=
+
+Name: assets/common/game_res_kor/UI_cutScene07.png
+SHA1-Digest: 5sIkeZajEGRfC0WjCcs8az6E4f0=
+
+Name: res/raw/hub_flag_87.png
+SHA1-Digest: ZcYvbibDpNFrh1jd7vJ3j0NdIKs=
+
+Name: assets/common/game_res/EFFECT_gun06_smoke01.png.jpg
+SHA1-Digest: YDW8zU/tR1i04BMT0MCkaOcQc1w=
+
+Name: res/anim/grow_from_bottomright_to_topleft.xml
+SHA1-Digest: DNcoG4bpLeNTuNlUDK641OZQ3Mw=
+
+Name: assets/common/game_res_kor/ENEMY_zako03.pmod
+SHA1-Digest: ITBqFkyC1dC0BC6hlcWccKEmdtQ=
+
+Name: assets/common/game_res/BG_05BigQuartz01_001.pmod.jpg
+SHA1-Digest: MFpYSu33d0VdE39cBEdD9GGiKzY=
+
+Name: res/drawable/hub_icon_button_topleft.9.png
+SHA1-Digest: al0pW2nUg91kX/NMurA+Zy+xl+o=
+
+Name: assets/common/ActiveUserImage/activeuser_confirm_button.png
+SHA1-Digest: oeIZZGy5xG75mm8njrFqJhTW+vQ=
+
+Name: assets/common/game_res_kor/UI_cockpit_02_kor.png
+SHA1-Digest: xbkvqXv8pmzs8CPSt6uj83n3Zxs=
+
+Name: assets/common/game_res_kor/hg_enemy_pattern.a3d
+SHA1-Digest: vYMcpZPQ8G22chRuGrTOVJ0nLOo=
+
+Name: res/raw/hub_flag_65.png
+SHA1-Digest: 36q7PkMp3UnyQi+Bp6mf86E2aaI=
+
+Name: assets/common/game_res/BG_04WarPlanet_001.pliv.jpg
+SHA1-Digest: Dp3CLM5K7ZPOEuUGPqpqeoo+vMg=
+
+Name: assets/common/game_res_kor/ENEMY_middle01.pmod
+SHA1-Digest: x+Ch1/rG+L7LZV+YTSlfZ+bi9c0=
+
+Name: res/drawable/xml_hub_toast_custom_background.xml
+SHA1-Digest: P8+0D7t07BJLYXTk2rFjYJySf7M=
+
+Name: assets/common/game_res_kor/PLAYER_4Missile.pmod
+SHA1-Digest: LaQAbFrxpNG9tveLsitFtv9PDvE=
+
+Name: assets/common/ActiveUserImage/activeuser_close_button.png
+SHA1-Digest: MUtQ3rVxWKv737K4LL7D9F4WQfM=
+
+Name: res/raw/hub_flag_22.png
+SHA1-Digest: BNPlvhSqu2hzUmiBwhMDXnsAou0=
+
+Name: assets/common/game_res_kor/BG_05Space_001.pmod
+SHA1-Digest: L4GxOLWM5WEdK7qediVu3bzo2gQ=
+
+Name: assets/common/game_res_kor/LMG_Stop_R
+SHA1-Digest: pAJit2m6ZAn0ctj94iF2xjBakB8=
+
+Name: assets/common/game_res/UI_agreement_eng.png.jpg
+SHA1-Digest: AwjvZq9juHyG+vTTlj3K8+gQhAc=
+
+Name: res/raw/hub_flag_160.png
+SHA1-Digest: 72Pbw3mH9LREAKNmRSRHiOR4OIs=
+
+Name: assets/common/game_res_kor/ENEMY_zako01_colorC02.png
+SHA1-Digest: rsi/zmdUpSs1/YVVcisVnZTJMyU=
+
+Name: assets/common/game_res/UI_weapon_01_eng.png.jpg
+SHA1-Digest: 56ex4Db+/3fJ3uPA/HgDI8dItK4=
+
+Name: assets/common/game_res/ENEMY_boss01l_02.pliv.jpg
+SHA1-Digest: Q8L8+Ir1XsQzK3xjHWMyZekx7zk=
+
+Name: assets/common/game_res/Shower_Shot_R.jpg
+SHA1-Digest: qWzoKG5mOLO4zW8u7YFmo8HvJq4=
+
+Name: assets/common/game_res/bgm_4_body.jpg
+SHA1-Digest: 95z7XCpGi2hXMlPIKbaznW5mW8c=
+
+Name: assets/common/game_res/ENEMY_zako02_color02.png.jpg
+SHA1-Digest: XlqDIt577467j3XsrFd4p6EgBfI=
+
+Name: assets/common/game_res_kor/Bullet_Hit_Single
+SHA1-Digest: 8DUdHRvKXgxv5TovMybrCf1M1H4=
+
+Name: assets/common/game_res_kor/ENEMY_zako02.pliv
+SHA1-Digest: eAbCgEMRy+MEtwmHgMMfENDNLUk=
+
+Name: assets/common/game_res_kor/PLAYER_7Shield.pmod
+SHA1-Digest: zU8FFNn5y4XNggMY4wv6J+BFThs=
+
+Name: assets/common/game_res/Logo.png.jpg
+SHA1-Digest: O4lpB0XZ3oz/wcFMRysQ4Dj6idw=
+
+Name: res/drawable/hub_bloodtype_u.png
+SHA1-Digest: 02WHF7h9TX88/RFLb9ONleZGJNA=
+
+Name: res/raw/hub_flag_19.png
+SHA1-Digest: 1sqHR8lihqRee2/j1R1YKScPSe8=
+
+Name: res/layout/hub_item_friend_request_to_you_cell.xml
+SHA1-Digest: BkEkVLqmmNeBkrxcQ4c9f8i/h0M=
+
+Name: res/layout/hub_activity_search_friends_facebook_list_item.xml
+SHA1-Digest: ztt9ncEPwqQ1c1VLNcmn6+XZnoQ=
+
+Name: res/raw/hub_flag_105.png
+SHA1-Digest: JGL49RK9qUSXsF5i9FMg/BoNyGo=
+
+Name: assets/common/game_res/BG_02SpaceShip_001.png.jpg
+SHA1-Digest: Gmc2AFg1998J3++A7DtCSIIf4Pw=
+
+Name: assets/common/game_res/ENEMY_zako01_color02.png.jpg
+SHA1-Digest: InkSxMVDC5Jgn+R6Mo35APPS+r4=
+
+Name: res/layout/main.xml
+SHA1-Digest: ngL5yi1AtFh53yUZ8EaNKCXUJIk=
+
+Name: assets/common/game_res_kor/ENEMY_zako03_color01.png
+SHA1-Digest: BNA2kJOAuoOSYmFxIZU9Admjvfc=
+
+Name: assets/common/game_res_kor/PLAYER_6HMG_color_001.png
+SHA1-Digest: lfn7cT8+pl/E9wbE7MtXMkR5uH4=
+
+Name: assets/common/game_res/Menuover.jpg
+SHA1-Digest: oM5GT4tzwlgPzMk/W6pD9MNPOYE=
+
+Name: res/layout/hub_dialog_post_social.xml
+SHA1-Digest: gxt8lL+jSdRzPLvYkgSAu5dyQlM=
+
+Name: assets/common/game_res_kor/BG_05Thunder_001.pmod
+SHA1-Digest: Be/kJZOhSxF1SxvairprIiZVx9g=
+
+Name: assets/common/game_res_kor/BG_03Fire_001.pliv
+SHA1-Digest: WSgc6touiy+jsZ1XeUekoOhkmIY=
+
+Name: assets/common/game_res_kor/ENEMY_boss01_color02.png
+SHA1-Digest: 7OBVPqi0o0W1Z5MGa7GNoTxmX3I=
+
+Name: res/raw/hub_flag_156.png
+SHA1-Digest: c9cRxo6bBpdUFVFUtDbHjuzWg4g=
+
+Name: res/raw/hub_flag_168.png
+SHA1-Digest: 50Xdgxz9VvfvaymT8dklU5rnnr8=
+
+Name: res/raw/hub_flag_115.png
+SHA1-Digest: ENoTRdqYc+SCASEvRE5UI99w838=
+
+Name: res/layout/hub_activity_my_info_edit.xml
+SHA1-Digest: +LChywlbq24DcEYr2COIr6PBIN4=
+
+Name: res/raw/hub_flag_195.png
+SHA1-Digest: acTVlaRFl4mKYDxCfaaqBZiEj9I=
+
+Name: res/drawable/hub_gender_man.png
+SHA1-Digest: D+5eCFESRvAHLTS0KIvp5CzkwDM=
+
+Name: assets/common/game_res/UI_title_00_eng.png.jpg
+SHA1-Digest: AISwOcVsfuXBFvUEXP/H6UPfP3A=
+
+Name: assets/common/game_res_kor/ENEMY_middle02.pmod
+SHA1-Digest: Ap0SCzbqjZmYPNi1VC9rxD/wNd4=
+
+Name: res/drawable/xml_segment_center_background_common.xml
+SHA1-Digest: +UvpNqpnSC/6YGB/N20R0ll0hTA=
+
+Name: res/drawable/hub_tab_press.png
+SHA1-Digest: ZX+C3B96FEL12mBgTS7nrImiK1U=
+
+Name: assets/common/game_res/UI_title_credit01_eng.png.jpg
+SHA1-Digest: etZYObq/xLZXK+8duoD9H/TRdho=
+
+Name: res/raw/hub_flag_45.png
+SHA1-Digest: ixLSecE+BCQtOEgruQ8WGEYbp4c=
+
+Name: assets/common/game_res_kor/EFFECT_hit.peft
+SHA1-Digest: d8i++PGdPDDZNsUEiLTvs1Llswo=
+
+Name: res/drawable/will_delete_hub_friend_delete.png
+SHA1-Digest: MOVuQNxGl4ZLKR6vbt7XojFFACI=
+
+Name: res/drawable/xml_segment_left_background_common.xml
+SHA1-Digest: CM4YhJeck9e6M3IZ3ZZ1O1Amskw=
+
+Name: assets/common/game_res/ENEMY_bMissile_color02.png.jpg
+SHA1-Digest: gwQKxHxeRk5V2RtsuG3TMn7iBjc=
+
+Name: assets/common/game_res/EFFECT_7Shield_field.png.jpg
+SHA1-Digest: 5Kro6vs83dNrZRHWTGMyaGahVnM=
+
+Name: assets/common/game_res/ENEMY_bMissile.pmod.jpg
+SHA1-Digest: VW2ETYtndguASgrOdOtjDb3Qfh4=
+
+Name: res/anim/shrink_from_bottomright_to_topleft.xml
+SHA1-Digest: BKyPu3muldxhtddFWEHVzuDHmnc=
+
+Name: assets/common/game_res_kor/EFFECT_4Missile_bullet.pmod
+SHA1-Digest: D2OvhXRXbUPCR100cEHH2CHS88A=
+
+Name: assets/common/game_res/EFFECT_4Missile_bullet.png.jpg
+SHA1-Digest: 3HaalSwlKikOZsxzkWqXB7bUfT0=
+
+Name: res/layout/hub_item_friend_request_to_me_cell.xml
+SHA1-Digest: 0/d/rfk3uM712PsRpvODh2BqPnw=
+
+Name: assets/common/game_res_kor/ENEMY_bMissile.pmod
+SHA1-Digest: VW2ETYtndguASgrOdOtjDb3Qfh4=
+
+Name: res/anim/hub_right_in.xml
+SHA1-Digest: p1UV+CLxQ35My/puaaPdB/tghsE=
+
+Name: res/drawable-mdpi/ic_launcher.png
+SHA1-Digest: 31TrQ0rcmePr0HcWtvw2hJhCThg=
+
+Name: res/raw/hub_flag_53.png
+SHA1-Digest: wx0fyjv9SCEhGRWjU1GBg//z0TY=
+
+Name: assets/common/game_res_kor/BG_01Build02_001.png
+SHA1-Digest: 3wqMkrnR27bjw49hQYlPYrOhLgE=
+
+Name: assets/common/game_res/EFFECT_hit.peft.jpg
+SHA1-Digest: d8i++PGdPDDZNsUEiLTvs1Llswo=
+
+Name: res/layout/hub_item_country_flag.xml
+SHA1-Digest: KwuvMOmQzh8b/NCieXJRqWrQHlY=
+
+Name: assets/common/game_res/bgm_3_body.jpg
+SHA1-Digest: 62LAwbZ79OQD3NBMaf2k9IT1JS8=
+
+Name: assets/common/game_res_kor/Menuover
+SHA1-Digest: oM5GT4tzwlgPzMk/W6pD9MNPOYE=
+
+Name: res/raw/hub_flag_214.png
+SHA1-Digest: 22ZijtJaJnKsblc6TkyJp8akImk=
+
+Name: assets/common/game_res_kor/HMG_Shot
+SHA1-Digest: wTRELqD7GE+0s38X69TA8ZvPTAQ=
+
+Name: res/raw/hub_flag_189.png
+SHA1-Digest: Cj/bYZ8ESE82p5XDgs8Nxuw7z6E=
+
+Name: assets/common/game_res/bgm_1_body.jpg
+SHA1-Digest: iezwv+h50jQz4074AHPAZwgUSC0=
+
+Name: assets/common/game_res/Message_Beep.jpg
+SHA1-Digest: x1QSn91Gt0JpwZOSpNwzjklaAWU=
+
+Name: assets/common/game_res_kor/Enemy_Laser_Shot
+SHA1-Digest: nTtlxJSDd4idp6gWTqSE/5pGf5s=
+
+Name: assets/common/game_res/ENEMY_zako02.pmod.jpg
+SHA1-Digest: LTtBuRRTT2+xlCkSoJdSHx5hOqs=
+
+Name: assets/common/game_res/BG_03Skybox_001.png.jpg
+SHA1-Digest: zWAhshLQ2PpU+DSgNrDprylYiho=
+
+Name: res/raw/hub_flag_216.png
+SHA1-Digest: N5b6qoVVOdX8DfH/sCcGTQGPw30=
+
+Name: assets/common/game_res_kor/Enemy_Laser_Charge
+SHA1-Digest: Ek8hf/22b5dlI0lX0QvVNlWOZfk=
+
+Name: assets/common/game_res/ENEMY_boss01s_02.pliv.jpg
+SHA1-Digest: Lm1VQhqhATE1pDLK/YNU2h7Zla0=
+
+Name: assets/common/game_res_kor/bgm_1_body
+SHA1-Digest: iezwv+h50jQz4074AHPAZwgUSC0=
+
+Name: res/drawable/hub_bloodtype_ab.png
+SHA1-Digest: XFdXiS8+sgOfLm+UZgV67lxgTnA=
+
+Name: res/raw/hub_flag_32.png
+SHA1-Digest: e8KxNgjFV3QczIiaTR7JgqmL3+w=
+
+Name: res/raw/hub_flag_97.png
+SHA1-Digest: Nq0+bT4YiGsB4SzarmdnxCbjNq4=
+
+Name: res/raw/hub_flag_47.png
+SHA1-Digest: F1b/x8mLMBDePFDoVi0BA0bomY4=
+
+Name: assets/common/NoticeImage/imgNotice_News_In_Left@2x.png
+SHA1-Digest: rFdbPdB5ycawxL0+Qmu2qgDCHvw=
+
+Name: assets/common/game_res_kor/EFFECT_bossLaser_00.png
+SHA1-Digest: 2L39Wpeon47Fd+e9yptbLWVLcmg=
+
+Name: res/drawable/hub_status_off.png
+SHA1-Digest: iKUnt3UqpKeOFc3ESax33+NkwCs=
+
+Name: res/drawable/xml_white_radius_border.xml
+SHA1-Digest: oZ2XxaOVoX0HXiAky8tDRsqcJgo=
+
+Name: assets/common/game_res/EFFECT_2Shower_smoke.png.jpg
+SHA1-Digest: wkfsaKCY/NQiXMgldKfP1o3H6gM=
+
+Name: res/layout/hub_item_friend_cell.xml
+SHA1-Digest: qNfBb2XFJZpkzWdY9XG75QBURmE=
+
+Name: assets/common/game_res_kor/BG_01BuildNear_001.pmod
+SHA1-Digest: LcIWBmoy2O+Z9fgbNF+G9m4dqNU=
+
+Name: res/drawable/hub_icon_pagerview.png
+SHA1-Digest: qSw49cj7v1ntnLJAXw3z34HGvk0=
+
+Name: res/raw/hub_flag_151.png
+SHA1-Digest: AxIqTiD76+kqKLoiql1Ti9yKOOk=
+
+Name: assets/common/game_res_kor/PLAYER_5EMP.pmod
+SHA1-Digest: oMIQH6ZNn3ONIETD+lny7H4kwCM=
+
+Name: assets/common/game_res_kor/UI_target02.png
+SHA1-Digest: QpfZJNcBMS8+Wk2FL4D5pNBIaG4=
+
+Name: res/drawable/common_right_arrow.png
+SHA1-Digest: 7aM9OuppzNhdnwQMF4htM2BarPc=
+
+Name: assets/common/game_res_kor/Player_Die
+SHA1-Digest: V6v6esgmtDpYWIWccAHts/QRI8s=
+
+Name: res/raw/hub_flag_67.png
+SHA1-Digest: Jv2So9mbQ5yrVkpRwFJ2OQiTHu0=
+
+Name: res/raw/hub_flag_158.png
+SHA1-Digest: /yJbwUfN8nueGegllvSgzl/MOl8=
+
+Name: assets/common/game_res/AchievementDescription_eng.txt.jpg
+SHA1-Digest: l+ssR9ChSQHF0bWa4IWFth2ASOk=
+
+Name: assets/common/game_res_kor/UI_title_story03_kor.png
+SHA1-Digest: yTUXG3K8r4rg7oJuZU6VsFfr2qo=
+
+Name: assets/common/game_res/EFFECT_3Chaser_fire.peft.jpg
+SHA1-Digest: 3VEVlHwiPp3QyeQ1eqZZhST6gsw=
+
+Name: assets/common/game_res_kor/PLAYER_8Thunder.pliv
+SHA1-Digest: CpCHaxBQEAZ4Pj36fDcH3vzAlBI=
+
+Name: res/raw/hub_flag_86.png
+SHA1-Digest: XFsT0F8JLGiG5w1pUO/AN4wDOzo=
+
+Name: res/layout/hub_activity_account_edit_pubavatar.xml
+SHA1-Digest: IILpxzm8coxzrZCpIro2LJpmo94=
+
+Name: res/raw/hub_flag_173.png
+SHA1-Digest: QqwrMD7sbpVFCSNpr6PR39Vl8k8=
+
+Name: assets/common/game_res_kor/EFFECT_2Shower_smoke.png
+SHA1-Digest: wkfsaKCY/NQiXMgldKfP1o3H6gM=
+
+Name: res/drawable/bannerarrowright.png
+SHA1-Digest: orUJFse0p0MtVSmXOrPng+Gf+vg=
+
+Name: assets/common/game_res_kor/EFFECT_2Shower_fire.png
+SHA1-Digest: GF89HOsz1MINnOG8Vm5Vg9Uk+j8=
+
+Name: res/anim/hub_out_to_right.xml
+SHA1-Digest: Vh0q+p4/sj/Qu+56Re+8yRO/Lws=
+
+Name: assets/common/game_res/ENEMY_zako03_colorB02.png.jpg
+SHA1-Digest: Kg8/KX16uE0REmJRQDYAEUzNiw4=
+
+Name: assets/common/game_res_kor/BG_01Ground_001.pmod
+SHA1-Digest: UPpvmkPTt8pBbbmkoAU2usZoqEA=
+
+Name: res/raw/hub_flag_175.png
+SHA1-Digest: GRQPHEWZ26CKOs9PUM6vz94DWiU=
+
+Name: assets/common/game_res/BG_00title_Light.pmod.jpg
+SHA1-Digest: +wR5tDwnggXXDbhQEL8dN8qkd8o=
+
+Name: res/drawable/save_button_off.9.png
+SHA1-Digest: JiPB7w3ZDjYR8D2sonBT0tefZnA=
+
+Name: assets/common/game_res/EFFECT_5EMP_field01.png.jpg
+SHA1-Digest: plQlFYdiN0WHlAM4sx0gE6lifqk=
+
+Name: assets/common/game_res/UI_target04.png.jpg
+SHA1-Digest: K2+nfZyV48QtBWoCZYgbMbQ6jMc=
+
+Name: res/drawable/save_button_on.9.png
+SHA1-Digest: y9gP5cgORpf/Sd3LJ/RDvYo6t68=
+
+Name: res/raw/hub_flag_5.png
+SHA1-Digest: aW690/CO8gnF1s6ZdK1qKWotOCs=
+
+Name: res/raw/hub_flag_208.png
+SHA1-Digest: 6pkAQ2RUA8KuCVyxU4dJ2vro+c8=
+
+Name: assets/common/NoticeImage/imgNotice_News_CeilingIn@2x.png
+SHA1-Digest: rtGyx+czdld115qCncOGIXWlEmE=
+
+Name: assets/common/game_res_kor/ENEMY_boss01m_color02.png
+SHA1-Digest: zLi15SAY1rvSMgE0i+bPghADXrw=
+
+Name: res/drawable/xml_cell_background_common.xml
+SHA1-Digest: WzPRyCCWrWQcYO87wsPbgouL25I=
+
+Name: assets/common/game_res_kor/ENEMY_zako01_colorB02.png
+SHA1-Digest: Bc/66z6MMDGSuntg2cxGbnBqtHw=
+
+Name: assets/common/game_res_kor/UI_cutScene08.png
+SHA1-Digest: oE7mTrE1swa/+IDHhcvMaPZTp0s=
+
+Name: res/drawable/blackbutton.png
+SHA1-Digest: +lyTaQK+sHQA2AEg9PSzhSbYfBM=
+
+Name: res/raw/hub_flag_207.png
+SHA1-Digest: XEhGOatYXRXyUIy/SIUn8zG4grM=
+
+Name: assets/common/game_res_kor/PLAYER_1LMG_color_001.png
+SHA1-Digest: d9/h0rsKNzmrTUERv8AtqrYI9N8=
+
+Name: res/anim/hub_up_out.xml
+SHA1-Digest: gNxNy6aJdmHBeot+JPmaIjXPrVs=
+
+Name: res/raw/hub_flag_237.png
+SHA1-Digest: PhJ26uqu3DPvgky8IbjP60Tz9cs=
+
+Name: assets/common/game_res_kor/Chaser_Shot_L
+SHA1-Digest: +5fdgKCAQDh1wbiXy6GaxyH/h8I=
+
+Name: assets/common/game_res_kor/EFFECT_4Missile_bullet.pliv
+SHA1-Digest: 13+72MvXqpZF0Fn6zPDHt6arg04=
+
+Name: assets/common/game_res_kor/Chaser_Shot_R
+SHA1-Digest: Fi3EVCVv420KrC7vaatX3i1cxbQ=
+
+Name: res/raw/hub_flag_61.png
+SHA1-Digest: WzGuOoSmP5JfXNFaJh+dDx8GlNs=
+
+Name: res/raw/hub_flag_77.png
+SHA1-Digest: qE10Tv2RTTCaSHrJBawiFZYCFZ8=
+
+Name: res/raw/hub_flag_202.png
+SHA1-Digest: XHzt+QtZ2/xubpYGDrE8uT1wrwY=
+
+Name: assets/common/game_res_kor/EFFECT_hit_01.png
+SHA1-Digest: FeA7lOUBhyg49+0NHIjQ9q+B2F8=
+
+Name: res/anim/hub_alpha_in.xml
+SHA1-Digest: dROQoPTiqAMopFMyC+ZLC/qrFlw=
+
+Name: res/drawable/hub_status_on.png
+SHA1-Digest: +mNWMduNV0n2pHEF0dSjwo3I3po=
+
+Name: res/drawable/xml_editbutton_background_common.xml
+SHA1-Digest: nkcWQcLR+OuTW+xL3Yd6I7q5dHE=
+
+Name: assets/common/game_res_kor/BG_02SpaceShip_001.png
+SHA1-Digest: Gmc2AFg1998J3++A7DtCSIIf4Pw=
+
+Name: assets/common/game_res_kor/PLAYER_7Shield.pliv
+SHA1-Digest: HhmiP5cTLu/6iG7c7Xnd/xgqeXc=
+
+Name: assets/common/game_res/PLAYER_2Shower.pmod.jpg
+SHA1-Digest: Z7hJkUpT4dT62pVy32C6svvg7sw=
+
+Name: res/layout/hub_activity_find_friends.xml
+SHA1-Digest: rV0lQ7c3b7eUM7YtqtwuhFWsVes=
+
+Name: res/anim/disappear.xml
+SHA1-Digest: sUv9JmuE/r3ngQCSLDL349ewRjc=
+
+Name: res/drawable/hub_btn_search_friends.png
+SHA1-Digest: 9EfBDcB4pzu41SMZpMTtTaCVeNk=
+
+Name: res/raw/hub_flag_166.png
+SHA1-Digest: 8jyHK6oZcO068I4qjFT0Gra8JS0=
+
+Name: assets/common/game_res/gun_fire.pliv.jpg
+SHA1-Digest: pY89hKMz+liaYw22XxdfSaNLMIs=
+
+Name: assets/common/game_res/BG_02Ground.pmod.jpg
+SHA1-Digest: dS0hXMQgKO8Xb29IDqLMoil8fVw=
+
+Name: assets/common/game_res_kor/EFFECT_3Chaser_fire.peft
+SHA1-Digest: 3VEVlHwiPp3QyeQ1eqZZhST6gsw=
+
+Name: res/raw/hub_flag_224.png
+SHA1-Digest: WGLhuMtqcoXxB7/sF/rUcRvxJrU=
+
+Name: res/raw/hub_flag_111.png
+SHA1-Digest: 8U07gWIlq0K8BbfAMWvzHE/MUQQ=
+
+Name: assets/common/game_res/ENEMY_boss01m_01.pliv.jpg
+SHA1-Digest: PrupUs11MqqGWum5UVtomuPBXR0=
+
+Name: res/drawable/hub_gender_u.png
+SHA1-Digest: qI+JuFJB5hnh4FJgIR9Nh6LgGcE=
+
+Name: assets/common/game_res/BG_01Build03_001.png.jpg
+SHA1-Digest: qgcuqQgpAfSunfVVH+O/6YQ9M6M=
+
+Name: assets/common/game_res_kor/BG_02Ground.pmod
+SHA1-Digest: dS0hXMQgKO8Xb29IDqLMoil8fVw=
+
+Name: res/drawable/btn_close_off.png
+SHA1-Digest: 1jl+VQ+JmPwUCxg+exUjSzMkDXY=
+
+Name: res/raw/hub_flag_107.png
+SHA1-Digest: LVY7TYzl1nLeTnoBT+AmbWiXAwg=
+
+Name: assets/common/game_res/EFFECT_4Missile_bullet.pliv.jpg
+SHA1-Digest: 13+72MvXqpZF0Fn6zPDHt6arg04=
+
+Name: res/drawable/hub_icon_button_topright.9.png
+SHA1-Digest: DlN0tpGhO9djyELEe2pQBzrjvEU=
+
+Name: assets/common/game_res_kor/BG_00title_Light.pmod
+SHA1-Digest: +wR5tDwnggXXDbhQEL8dN8qkd8o=
+
+Name: assets/common/game_res/UI_title_credit_eng.png.jpg
+SHA1-Digest: VCOzx2V/uPgnnRlqPlsDdGwg96c=
+
+Name: res/raw/hub_flag_95.png
+SHA1-Digest: yGRO9e5iaE3lFyV8QefAX06BzHQ=
+
+Name: res/raw/hub_flag_34.png
+SHA1-Digest: VW/In4d6bgS/tcSgd7tcu/kRpnw=
+
+Name: assets/common/game_res/gun_fire.png.jpg
+SHA1-Digest: +RSEjJ2NYy/JJerK10REw2NeNKg=
+
+Name: assets/common/game_res/UI_popup_eng.png.jpg
+SHA1-Digest: wvQfU17uddXX/cb1hQt/X1OFx8s=
+
+Name: assets/common/game_res/UI_cutScene04_eng.png.jpg
+SHA1-Digest: rSme6NI4FFDcLS26D9lwTb0N33g=
+
+Name: res/layout/hub_activity_friends_info_profile_more_games.xml
+SHA1-Digest: QDW42edInN9p93CDU+z/QqyjXKA=
+
+Name: assets/common/game_res_kor/EFFECT_8Thunder_bullet_R.pmod
+SHA1-Digest: PbOdXLjXoChOyLcDfM0ENtZAens=
+
+Name: assets/common/game_res_kor/ENEMY_zako02.pmod
+SHA1-Digest: LTtBuRRTT2+xlCkSoJdSHx5hOqs=
+
+Name: res/raw/hub_flag_222.png
+SHA1-Digest: WZISStD2z8MzBWs/VwjOKSpNaRY=
+
+Name: assets/common/game_res_kor/UI_cutScene05_kor.png
+SHA1-Digest: HrMPSZwczatKdPTDGqOU1Hw6wlo=
+
+Name: res/drawable-xhdpi/ic_action_search.png
+SHA1-Digest: WzSVDDIHZpn0cFeuxgKRJete4TU=
+
+Name: res/raw/hub_flag_33.png
+SHA1-Digest: ty0+fFSE1pulEk+lInkJWy/OFnc=
+
+Name: res/raw/hub_flag_157.png
+SHA1-Digest: fffDzcRJSjRiRL3Y0mQvWzvRtwE=
+
+Name: res/layout/hub_activity_my_info.xml
+SHA1-Digest: JANh2RCIwbnKF/pPamDuQt7hec0=
+
+Name: res/raw/hub_flag_82.png
+SHA1-Digest: dWjlzl/zVB1rruqH95jPgVqJ/fM=
+
+Name: res/raw/hub_flag_241.png
+SHA1-Digest: kj/M3X7Nne/pDiUO8Y/eln1UAns=
+
+Name: assets/common/game_res_kor/BG_01Ground_001.png
+SHA1-Digest: Yl6hUNqIXZUy3tW4Ml4NqUSQXR8=
+
+Name: res/drawable/xml_segment_right_background_common.xml
+SHA1-Digest: OZf/QTFwuCCtzYDs7RsOe5nWNjg=
+
+Name: assets/common/game_res/UI_title_story03_eng.png.jpg
+SHA1-Digest: pDbiQtuL4ZrOArQ+pQBfWVXfDkE=
+
+Name: assets/common/game_res_kor/Engine_Start
+SHA1-Digest: dUIBLhPGzebkqBnVm2JKN9rHNhk=
+
+Name: assets/common/game_res_kor/Shower_Cooling_L
+SHA1-Digest: fT4Ula3BhiO9xTKLj53CuM22VKQ=
+
+Name: res/raw/hub_flag_15.png
+SHA1-Digest: 7ToRwueguPu0xxCreg+PBnmReYI=
+
+Name: assets/common/game_res_kor/BG_02SpaceShip_001.pmod
+SHA1-Digest: gJ147b0kcTBx1r3TMrRo4qAFVQs=
+
+Name: assets/common/game_res/UI_cutScene08.png.jpg
+SHA1-Digest: oE7mTrE1swa/+IDHhcvMaPZTp0s=
+
+Name: res/raw/hub_flag_145.png
+SHA1-Digest: JNAobbk+MQjSCeGajhSnJ//g9qk=
+
+Name: res/raw/hub_flag_155.png
+SHA1-Digest: /MiWjIY78nwEDz9UAas2Z79ivQo=
+
+Name: res/drawable-hdpi/close.png
+SHA1-Digest: P3HE/cN1DH97qEFhaWUqiBLjuUY=
+
+Name: assets/common/game_res_kor/BG_00title_Ground.pmod
+SHA1-Digest: aDgX/9IUOAE+k2dZY5YZhAYK8y0=
+
+Name: assets/common/game_res/BG_02Skybox_001.png.jpg
+SHA1-Digest: Ssfm9+ALvOrK340hAHry1wZV6bU=
+
+Name: assets/common/game_res_kor/Shower_Cooling_R
+SHA1-Digest: TM0zU1sp7/6qxrAynGauh7vGCp8=
+
+Name: assets/common/game_res/EFFECT_8Thunder_bullet_R.pliv.jpg
+SHA1-Digest: r1RgD2NrkB63diU0YSNW/4LQXuM=
+
+Name: res/drawable/hub_btn_mail_send.png
+SHA1-Digest: 2fmjskvKv+Xngs/UUUHyM/+VRyo=
+
+Name: res/drawable/hub_icon_setting.png
+SHA1-Digest: c8LwvxPAk4l2r+4gUqeTUN7PpQE=
+
+Name: assets/common/game_res/ENEMY_zako02_colorC02.png.jpg
+SHA1-Digest: 3vPwltEMYavM6O/Ayq//m4vBQK4=
+
+Name: res/raw/hub_flag_152.png
+SHA1-Digest: IO23JjLllPDQPrF5Zo+++WsgMXI=
+
+Name: res/raw/hub_flag_127.png
+SHA1-Digest: WVoycXuDc0KPIDoRLQWNlHRav7w=
+
+Name: assets/common/game_res/Chaser_Shot_R.jpg
+SHA1-Digest: Fi3EVCVv420KrC7vaatX3i1cxbQ=
+
+Name: assets/common/game_res/BG_05Thunder_001.pliv.jpg
+SHA1-Digest: GKfeHTPjfSWeKpVhL8d6vdmEyUc=
+
+Name: res/drawable/btn_home_off.png
+SHA1-Digest: cLzxjV/NhaHpIsYcOsPWySwR454=
+
+Name: res/anim/hub_status_left_out.xml
+SHA1-Digest: n7DcFvd3ycNXaXLybRujkdtNvPg=
+
+Name: assets/common/game_res/PLAYER_1LMG_color_001.png.jpg
+SHA1-Digest: d9/h0rsKNzmrTUERv8AtqrYI9N8=
+
+Name: assets/common/game_res_kor/ENEMY_boss01m_01.pliv
+SHA1-Digest: PrupUs11MqqGWum5UVtomuPBXR0=
+
+Name: res/drawable/hub_icon_button_bottomleft_on.png
+SHA1-Digest: yo4nt1Rs260VQKpsOspMwX9sZ7M=
+
+Name: assets/common/game_res_kor/Message_Beep
+SHA1-Digest: x1QSn91Gt0JpwZOSpNwzjklaAWU=
+
+Name: assets/common/game_res_kor/ENEMY_boss01m.pmod
+SHA1-Digest: L9WKwnR0nf6lUwJXdz4C4WRWYus=
+
+Name: res/drawable/hub_icon_button_topleft_on.png
+SHA1-Digest: VYDguObnlbdyduoFbFkWk2wabw8=
+
+Name: res/raw/hub_flag_126.png
+SHA1-Digest: vlyj2vUMJDbE741ohKO2O+ueTEk=
+
+Name: res/anim/hub_left_in.xml
+SHA1-Digest: jPoNUOkAYrPS2B/tjmLBQW8DbKE=
+
+Name: res/drawable-hdpi/icon.png
+SHA1-Digest: B3ocWH9uanXqJ574vU+1qcqgTRo=
+
+Name: res/raw/hub_flag_163.png
+SHA1-Digest: Ko6DMZX+8x1Th3rmOTL+um3CzaA=
+
+Name: assets/common/NoticeImage/imgNotice_News_In@2x.png
+SHA1-Digest: 0ilCAy0jakYwGiLGukvTBXf5pFs=
+
+Name: assets/common/game_res_kor/BG_01BuildFar_001.pmod
+SHA1-Digest: i3wEXJTgv3ERlsCvQeX3f28RA/w=
+
+Name: res/layout/tabs_fragment.xml
+SHA1-Digest: ejvwSgRVkq9u4aJ7zZYsKiK34jM=
+
+Name: res/layout/list_item.xml
+SHA1-Digest: NDiF4XU09R1DHuWYw3nKdVZnrIY=
+
+Name: res/drawable-mdpi/defaultskin_bottom.png
+SHA1-Digest: TgeAuaeQ+bxhXU2KZkTWAo+5Otk=
+
+Name: res/raw/hub_flag_187.png
+SHA1-Digest: BT6kNAo8LhnjauxZ4zYBglRGhEM=
+
+Name: res/raw/hub_flag_223.png
+SHA1-Digest: wHxC4IUSZjmYibMSNGBKf51JxbI=
+
+Name: assets/common/game_res_kor/EFFECT_8Thunder_bullet_L.pmod
+SHA1-Digest: vXcJOb98Xn2eWYLv50mwsRmMb0Y=
+
+Name: assets/common/game_res_kor/bgm_3_head
+SHA1-Digest: FmLnLSkRe/fpjyOEfWAHZKNCp8s=
+
+Name: assets/common/game_res/EFFECT_8Thunder_fire.png.jpg
+SHA1-Digest: 9Sqb9t0yXDVqwELVszg+ZriyF8Y=
+
+Name: assets/common/game_res_kor/PLAYER_2Shower.pmod
+SHA1-Digest: Z7hJkUpT4dT62pVy32C6svvg7sw=
+
+Name: res/drawable-hdpi/facebook_icon.png
+SHA1-Digest: V2LEVKYg2PFb0nYYOBnKjQliS/s=
+
+Name: res/raw/hub_flag_131.png
+SHA1-Digest: eonujF7lrMv3piL7lGJ55obIwUI=
+
+Name: assets/common/game_res_kor/PLAYER_1LMG.pliv
+SHA1-Digest: lZJXiFmSzD8krBuJ3ORsc3TyyZs=
+
+Name: assets/common/game_res_kor/EFFECT_5EMP_field01.png
+SHA1-Digest: plQlFYdiN0WHlAM4sx0gE6lifqk=
+
+Name: assets/common/game_res/bgm_5.jpg
+SHA1-Digest: QEkeW5KFGqQ31L1JZUq6bztjOlg=
+
+Name: res/layout/hub_item_moregames_cell.xml
+SHA1-Digest: wzgBoHSq6j+qbTjVwTOnnaGr3fk=
+
+Name: assets/common/game_res/ENEMY_zako01_colorB01.png.jpg
+SHA1-Digest: HMoONO9t7QBY6GrW++CnOdMRynI=
+
+Name: assets/common/game_res/BG_01Build04_001.pmod.jpg
+SHA1-Digest: 7N7FLZY/Knokmie7A2AmNc7EgO8=
+
+Name: assets/common/game_res/BG_01Build04_001.png.jpg
+SHA1-Digest: GPW33MCo2P/RVehZo63bO5308nc=
+
+Name: assets/common/game_res/LMG_Stop_L.jpg
+SHA1-Digest: 2cuqJg+5P5XoK+d8rQE6AviQHHQ=
+
+Name: assets/common/game_res/Shower_Shot_L.jpg
+SHA1-Digest: GxqC7y1z+pAz9PVbP9xeRjNleSE=
+
+Name: assets/common/game_res_kor/PLAYER_3Chaser_color_001.png
+SHA1-Digest: jcKVAbMJ161DkiwGMBrYybtpiGA=
+
+Name: assets/common/game_res_kor/EFFECT_flashbang.png
+SHA1-Digest: 3eXT4uDWlkzDMy82nzzrdbNnt+0=
+
+Name: res/drawable/back_hub_btn_search_friends.png
+SHA1-Digest: BIQO45yEGQhWorU+bstP5EWBGzs=
+
+Name: assets/common/game_res/ENEMY_zako02_color01.png.jpg
+SHA1-Digest: X9ZJkKYx3FW4SbqMIOMk8R/GmXU=
+
+Name: assets/common/game_res_kor/BG_05Gate_001.pliv
+SHA1-Digest: jvLkUwf3jRoQfPS3e2r+HfoE0TU=
+
+Name: res/drawable/state_games_bigbanner_onload.png
+SHA1-Digest: H5jdJNnY7WggJfeiK7KmzGw73IE=
+
+Name: assets/common/game_res_kor/ENEMY_zako02_colorC01.png
+SHA1-Digest: rUwy4UaU9M76gz0yEamOwdrJCtU=
+
+Name: assets/common/game_res/Body_Damage.jpg
+SHA1-Digest: pbPBkGd9WVQlGKMmJhjNT970Afs=
+
+Name: res/anim/pump_top.xml
+SHA1-Digest: +/T3Cghiqi5IZoYCaeY7+NsDYZY=
+
+Name: res/raw/hub_flag_220.png
+SHA1-Digest: t1ZNiTCvjdQ7IIsb2hesr1kZw2Q=
+
+Name: res/drawable/xml_moregames_item_background.xml
+SHA1-Digest: XXtQldi+aFe612vx0s/q94abvEE=
+
+Name: res/drawable/hub_dot_of_end.png
+SHA1-Digest: iKUnt3UqpKeOFc3ESax33+NkwCs=
+
+Name: assets/common/game_res_kor/BG_05BigQuartz_001.png
+SHA1-Digest: ZxZkSSwib1xs37v39NjuSeqSBXI=
+
+Name: res/anim/shrink_from_bottom.xml
+SHA1-Digest: 3Yt4n3LWRgeAbMM7F4QkSf5keWo=
+
+Name: assets/common/game_res_kor/UI_cutScene02_kor.png
+SHA1-Digest: 4GUqLeRK6z/Nz35rbskl9s4L3sU=
+
+Name: assets/common/game_res_kor/ENEMY_middle01_color01.png
+SHA1-Digest: Nw/snjYg5hWP0T7CFegpBBWJgLU=
+
+Name: AndroidManifest.xml
+SHA1-Digest: g8GFTmHESYj1Dk2bxeYLbMLCmiE=
+
+Name: res/raw/hub_flag_24.png
+SHA1-Digest: aHlJUv3fxWbqZnUmK7Z3VMPLuOg=
+
+Name: assets/common/game_res/ReloadLMG.jpg
+SHA1-Digest: YsPlYX66Vui9zZABQE8sxB3FT6M=
+
+Name: assets/common/game_res/ENEMY_zako02_colorB02.png.jpg
+SHA1-Digest: dNYBozR20mjLHcnc0grahfg9YsE=
+
+Name: res/raw/hub_flag_199.png
+SHA1-Digest: IyWf8z+Zjh+gcbPKyXX9Ge2dBgM=
+
+Name: assets/common/game_res_kor/ENEMY_boss01l_01.pliv
+SHA1-Digest: Kjupuo7i5XB+090naZjJcvDzDmE=
+
+Name: assets/common/game_res/EFFECT_gun06_smoke01.peft.jpg
+SHA1-Digest: +0DbxUIutnWdcV27jFp8nW/7KcQ=
+
+Name: res/anim/hub_bounce_left.xml
+SHA1-Digest: cMY8I0dy6GI8seAY2wTtv/CdxuE=
+
+Name: assets/common/game_res/EFFECT_5EMP_field02.png.jpg
+SHA1-Digest: emvvvJNJaOjvAlHHNdBB4q11wS0=
+
+Name: res/drawable/xml_button_background_focus.xml
+SHA1-Digest: JCLgreonq4J3EqRv3Um7dLUYiBg=
+
+Name: assets/common/NoticeImage/imgNotice_News_In.png
+SHA1-Digest: zX33CnjH9bpdumjf7/zxqjeY7f0=
+
+Name: res/layout/hub_activity_search_friends_facebook.xml
+SHA1-Digest: fxFbihiRQVHZ4jReCwAzhwtaKrE=
+
+Name: assets/common/game_res_kor/BG_02Ground.png
+SHA1-Digest: SjCSKDXtUevV7qjjrHINWd6ucwM=
+
+Name: res/drawable/hub_friend_add.png
+SHA1-Digest: FbisYhKEN+9ONKhA2IBqH6sGygk=
+
+Name: res/drawable/close.png
+SHA1-Digest: Nwlm5aDJGXbo6eG5hVvbrq4/cVk=
+
+Name: res/raw/hub_flag_242.png
+SHA1-Digest: ChOXVUxMoDC76kXv19Wn0dDhSLM=
+
+Name: assets/common/game_res_kor/ENEMY_zako03_colorB02.png
+SHA1-Digest: Kg8/KX16uE0REmJRQDYAEUzNiw4=
+
+Name: assets/common/game_res/EFFECT_bossLaser_00.peft.jpg
+SHA1-Digest: ThzRTGWANv8iqNrJp+7bBFJEy2k=
+
+Name: assets/common/game_res_kor/PLAYER_2Shower.pliv
+SHA1-Digest: gPZ5yO1b/dgExeLR9DXLd8DvqN8=
+
+Name: assets/common/NoticeImage/imgNotice_News_In_Left.png
+SHA1-Digest: AtUk3CWE37k6cTSgySvAP3n59yU=
+
+Name: assets/common/game_res/EFFECT_enemydie01.png.jpg
+SHA1-Digest: mSE5Csm+CZbWdB12rL5+TauGbBs=
+
+Name: classes.dex
+SHA1-Digest: 0sLDtQG7ZrxR1yPvQUVsjzlf41Y=
+
+Name: assets/common/game_res/ENEMY_zako03_color01.png.jpg
+SHA1-Digest: BNA2kJOAuoOSYmFxIZU9Admjvfc=
+
+Name: assets/common/game_res/Thunderbolt_Shot_Loops.jpg
+SHA1-Digest: JuaV8DWOWI2r5nLJTlPeAUxIEt0=
+
+Name: res/anim/hub_down_out.xml
+SHA1-Digest: m3c/oieEDelTQcgvYVRT97+P1Kw=
+
+Name: assets/common/game_res_kor/BG_05Thunder_001.png
+SHA1-Digest: /edQ7quhh0570vSGYhkvPcRu9qA=
+
+Name: res/drawable/xml_button_red_background_focus.xml
+SHA1-Digest: YUA3t8aIHkqG0qOXnbaHRpXkoRo=
+
+Name: res/raw/hub_flag_236.png
+SHA1-Digest: ZqynUbYEOnp3M/ORAOeNo6ptjOg=
+
+Name: assets/common/game_res/EFFECT_4Missile_explode.png.jpg
+SHA1-Digest: nLcOXAMIeAqnj7os7ixH1Burmt0=
+
+Name: assets/common/game_res/ENEMY_zako03_colorB01.png.jpg
+SHA1-Digest: VmjNBSCU/vStFCBskB/Z1jFSPvc=
+
+Name: assets/common/game_res/PLAYER_8Thunder.pmod.jpg
+SHA1-Digest: zdMmtY1xau1pa3vFK0WCBIQI8Do=
+
+Name: res/layout/hub_activity_join_additional.xml
+SHA1-Digest: b3xUtKSJXvkgMN019N7i6PWGIa0=
+
+Name: res/raw/hub_flag_218.png
+SHA1-Digest: hGa7hGTS0P1chw1gLA/ZV98XKCY=
+
+Name: res/raw/hub_flag_139.png
+SHA1-Digest: V5MGxKqa0zBKXTuqKXOn60hkBUs=
+
+Name: assets/common/game_res/PLAYER_4Missile_color_001.png.jpg
+SHA1-Digest: VREiKYWbT/Tks6t9U9msiX1CzeY=
+
+Name: res/drawable-mdpi/ic_action_search.png
+SHA1-Digest: XjltJdEB3tvakTn9CN7KwdaNT68=
+
+Name: res/drawable/hub_icon_button_bottomright.9.png
+SHA1-Digest: 0z4RSM5ornIlzfP/O435EkhNZmM=
+
+Name: res/raw/hub_flag_228.png
+SHA1-Digest: 4+ciZmMKcnH4+fkmcRMzV17vbGA=
+
+Name: assets/common/game_res_kor/gun_fire.pmod
+SHA1-Digest: IJlSJ0h6N40buzjlqy4PimbCxC8=
+
+Name: assets/common/game_res_kor/ENEMY_boss01.pmod
+SHA1-Digest: G0Cae2kI4DoCX2zb3xLNFUUFHuY=
+
+Name: assets/common/game_res/Bullet_Hit_Single.jpg
+SHA1-Digest: 8DUdHRvKXgxv5TovMybrCf1M1H4=
+
+Name: res/raw/hub_flag_55.png
+SHA1-Digest: R1Q2j3/NL1nFUfw3eWctzY1mfjw=
+
+Name: assets/common/game_res/UI_title_help02_eng.png.jpg
+SHA1-Digest: jXkcHfeUhkCuEeevi4yx0afCWBU=
+
+Name: res/raw/hub_flag_11.png
+SHA1-Digest: xDmz40rkklXPpyc98miCJLGxWxs=
+
+Name: res/raw/hub_flag_231.png
+SHA1-Digest: BtMITXGh4JOY41eskkDlCmQ36M0=
+
+Name: res/raw/hub_flag_30.png
+SHA1-Digest: itsbGHFG9tnGhW3ej5Bg3SW0XeQ=
+
+Name: assets/common/game_res/Reload.jpg
+SHA1-Digest: er2y+YK2A2r7y/S8/BxwBC1x1K0=
+
+Name: assets/common/game_res_kor/Shield_Regeneration
+SHA1-Digest: 7TCmrOyPcoTyVnvFfT8B3aD357A=
+
+Name: assets/common/game_res_kor/Explosion_Small
+SHA1-Digest: UJZZFfGI9Rspt6gLdur0JqKLLSc=
+
+Name: assets/common/game_res_kor/EFFECT_1LMG_bullet.png
+SHA1-Digest: qLvjmgBCRPgNgy245718ajmLYaM=
+
+Name: assets/common/game_res/bgm_1_head.jpg
+SHA1-Digest: 8oEDO5LQ7osyjuEyua5VeGjS2Zs=
+
+Name: assets/common/game_res/UI_cockpit_e02.png.jpg
+SHA1-Digest: zwKIPoi4BkGbZHkhi0JStazFnos=
+
+Name: res/raw/hub_flag_50.png
+SHA1-Digest: Uz87uL1qUn8OZxaITHtNQUkS2TA=
+
+Name: res/raw/hub_flag_68.png
+SHA1-Digest: igsKpOov9Sqs/RshH9jYQAJ33u8=
+
+Name: res/drawable/hub_cell_arrow.png
+SHA1-Digest: dlBpn8LSaOVQL2wXPzsjGS5uTYQ=
+
+Name: assets/common/game_res/EFFECT_2Shower_bullet.png.jpg
+SHA1-Digest: umKOdEPbTaifAc4BGHa4CLUqxVA=
+
+Name: assets/common/game_res_kor/UI_target06.png
+SHA1-Digest: jt7zHRPuIO7H5z7YtNDSjhsx8B0=
+
+Name: res/layout/hub_activity_friends_info_profile_ex.xml
+SHA1-Digest: +lOvim4lryFSyULVKA6YgB2+358=
+
+Name: res/layout/hub_activity_join.xml
+SHA1-Digest: qLB+ERaNO4pDL1yLoR5EIAY0xOo=
+
+Name: res/drawable/hub_find_icon_hub.png
+SHA1-Digest: 4BS3nc4wR5BYC5xhdGZZrYWozG8=
+
+Name: assets/common/game_res_kor/BG_01Build01_001.pmod
+SHA1-Digest: ceV5xRG+EwVRRk7KHX6hj7lVgbg=
+
+Name: res/anim/hub_down_in.xml
+SHA1-Digest: qa+d4AD/lOeUMladObJzcnTgXXo=
+
+Name: res/raw/hub_flag_172.png
+SHA1-Digest: nCtsQUNe7aetH0Ds04qFpqnnxfw=
+
+Name: assets/common/game_res/Thunderbolt_Charge.jpg
+SHA1-Digest: 9NJqJUFV7qev0r5ZSL43SewJtI0=
+
+Name: res/raw/hub_flag_46.png
+SHA1-Digest: /ScDCayx+pT/lrqLlPfVzqNc06I=
+
+Name: res/raw/hub_flag_179.png
+SHA1-Digest: ftbqUd12F/LnSJEvwaXhXluB5eI=
+
+Name: assets/common/game_res_kor/BG_00title_Sky_001.png
+SHA1-Digest: Wg7BWwDUSF3OFVS8uZNOFMfUXUI=
+
+Name: res/drawable-mdpi/defaultskin_top.png
+SHA1-Digest: TgeAuaeQ+bxhXU2KZkTWAo+5Otk=
+
+Name: res/drawable/xml_hub_dot_of_end.xml
+SHA1-Digest: 54vIoJuMM7FehPAxW5tNh4Bb4Ok=
+
+Name: assets/common/game_res/PLAYER_3Chaser.pmod.jpg
+SHA1-Digest: pK0SvUSryJcxQnO0ftdVD5O1Ou0=
+
+Name: res/raw/hub_flag_40.png
+SHA1-Digest: eDcc9M7Tp25p7oRqnYxFAxYKYN4=
+
+Name: assets/common/game_res/UI_title_tip04_eng.png.jpg
+SHA1-Digest: eJGsdM7I+WG5PGYtYTFIMRpmcsU=
+
+Name: res/raw/hub_flag_114.png
+SHA1-Digest: CgJW2U6rKS6ek/S96fpc8FShdN8=
+
+Name: res/raw/hub_flag_234.png
+SHA1-Digest: CGmne1TL3wBqOvV43xKXoghqSAk=
+
+Name: res/drawable/xml_navigation_background.xml
+SHA1-Digest: UWjI1NgCHm/SPuxZsds8ZXAdx4A=
+
+Name: res/drawable/xml_hub_cell_arrow.xml
+SHA1-Digest: v7uFbL0eh7wBcf9fi+wpAMxr9B4=
+
+Name: res/drawable/xml_segment_center_background.xml
+SHA1-Digest: r1QijHeMGB9gaNSqBEDGAkGk+BY=
+
+Name: assets/common/game_res/PLAYER_6HMG.pmod.jpg
+SHA1-Digest: 62COCmmwXQ+IDQ5qFvyY9lU3e1o=
+
+Name: lib/armeabi/libnativeinterface.so
+SHA1-Digest: THC145r8cfxg4+cK7Uu6iAfSTig=
+
+Name: assets/common/game_res_kor/Weapon_Attaching
+SHA1-Digest: UOLlCXKM9S2vLxUfDn6k/0HNI1c=
+
+Name: res/raw/hub_flag_92.png
+SHA1-Digest: V/GqOZTH0Rd5XD4TeDrwIS1KQlQ=
+
+Name: assets/common/game_res/BG_05Space_001.png.jpg
+SHA1-Digest: DKkn2tStyjL4fhC3Y243U9D7hM8=
+
+Name: res/raw/hub_flag_123.png
+SHA1-Digest: pmefK3e+Z5MpZcUeM6v3xFbSWN8=
+
+Name: assets/common/game_res_kor/EFFECT_enemydie01.png
+SHA1-Digest: mSE5Csm+CZbWdB12rL5+TauGbBs=
+
+Name: res/drawable/down_arrow.png
+SHA1-Digest: C0OgBmTI7wdu8Fn39/G5S2YnyAI=
+
+Name: res/layout/hub_activity_account_edit_password.xml
+SHA1-Digest: d4pP0zcQALZhirM1omeyoWYKv7I=
+
+Name: assets/common/game_res/EFFECT_3Chaser_fire.png.jpg
+SHA1-Digest: +h/KnOkLJeB79a+MknQ51LIyyQE=
+
+Name: assets/common/game_res_kor/BG_01BuildNear_001.png
+SHA1-Digest: vcZwNlP/6g3Mj13gYAP4NzBhA2M=
+
+Name: assets/common/game_res/Missile_Explosion.jpg
+SHA1-Digest: ue9kPCuDRKIKpNuCRTdSjR6vuNU=
+
+Name: assets/common/game_res/PLAYER_3Chaser_color_001.png.jpg
+SHA1-Digest: jcKVAbMJ161DkiwGMBrYybtpiGA=
+
+Name: assets/common/game_res/PLAYER_2Shower.pliv.jpg
+SHA1-Digest: gPZ5yO1b/dgExeLR9DXLd8DvqN8=
+
+Name: assets/common/game_res_kor/UI_title_credit02_kor.png
+SHA1-Digest: rtM828uVO61eyYSGE1bV8MjoF4U=
+
+Name: assets/common/game_res_kor/UI_title_story02_kor.png
+SHA1-Digest: JTXLJABzmeGkPqrM0cSiTU2lWhU=
+
+Name: res/layout/hub_activity_common_webview.xml
+SHA1-Digest: j2X/Rj6V14/KgQKB4ixKd8eAoL8=
+
+Name: res/raw/hub_flag_148.png
+SHA1-Digest: b+OkYxpRWOS2TnmVTnefWsBuaJA=
+
+Name: assets/common/game_res_kor/ENEMY_boss01s_02.pliv
+SHA1-Digest: Lm1VQhqhATE1pDLK/YNU2h7Zla0=
+
+Name: res/anim/hub_main_open.xml
+SHA1-Digest: 2GkZ5PwGjgWdFmeg95FICs9pR9s=
+
+Name: assets/common/game_res/EMP_Ready.jpg
+SHA1-Digest: otPATWbukvVeWZ4aceOYWdjf2Lc=
+
+Name: assets/common/game_res_kor/UI_target01.png
+SHA1-Digest: BTW3mmp7MrWqbSsjatSK6MO932Y=
+
+Name: res/layout/hub_activity_games.xml
+SHA1-Digest: 2jP366dA313SAMgVxN8CRx8YeHw=
+
+Name: assets/common/game_res/PLAYER_6HMG_color_001.png.jpg
+SHA1-Digest: lfn7cT8+pl/E9wbE7MtXMkR5uH4=
+
+Name: res/raw/hub_flag_13.png
+SHA1-Digest: QNGAvHcUPqbAQo2cg9nhA0NFig8=
+
+Name: assets/common/game_res_kor/PLAYER_7Shield_color_001.png
+SHA1-Digest: ie+WOp3As3XKN696usinvXwvImQ=
+
+Name: assets/common/game_res/PLAYER_8Thunder.pliv.jpg
+SHA1-Digest: CpCHaxBQEAZ4Pj36fDcH3vzAlBI=
+
+Name: assets/common/game_res_kor/ENEMY_zako03_colorC02.png
+SHA1-Digest: y8IHit5AE4ZPklNLqXuF+rDt/c8=
+
+Name: res/raw/hub_flag_38.png
+SHA1-Digest: uXs3oZ3n2KecZ2WBIqn8zmtpkMk=
+
+Name: assets/common/game_res/LMG_Shot_L.jpg
+SHA1-Digest: x618Uf7p/a7LosVtT+YFXfEFYX8=
+
+Name: res/drawable/xml_cell_background_focus.xml
+SHA1-Digest: 6NntOuZo/YUuuJFnS23YSqXHDK8=
+
+Name: assets/common/game_res_kor/AchievementDescription_kor.txt
+SHA1-Digest: UOo9iPdjYViiuaYeCKY9P7pokI8=
+
+Name: assets/common/game_res/ENEMY_zako01.pliv.jpg
+SHA1-Digest: NEZ7bmg/fo9nH4t5Df32q1GgJpM=
+
+Name: res/raw/hub_flag_101.png
+SHA1-Digest: 4yP6Ly9BelYkIgpI9HOmwjJqpes=
+
+Name: res/raw/hub_flag_85.png
+SHA1-Digest: GDVibI6yb6f680hRZwPwNLVYza8=
+
+Name: res/raw/hub_flag_91.png
+SHA1-Digest: W1OTxGhImvVhrA0LNY2uhrSWl8g=
+
+Name: assets/common/game_res_kor/BG_00title_Sky.pmod
+SHA1-Digest: 9bPrUoja6v2qqE9r7fGBhAiYKPI=
+
+Name: res/raw/hub_flag_44.png
+SHA1-Digest: caqw3J9klQJptDySJ+7ajO6TX6Y=
+
+Name: assets/common/game_res_kor/BG_01BuildFar_001.png
+SHA1-Digest: okQXTDvRdCq96wfXPAYUdWQL/xE=
+
+Name: assets/common/game_res_kor/ENEMY_boss01m_02.pliv
+SHA1-Digest: cmY53aO0JfeQV+80enZr2GnvFyg=
+
+Name: assets/common/game_res/UI_cutScene02_eng.png.jpg
+SHA1-Digest: jlrfoQbtip3iltegc2XnQO3ssvI=
+
+Name: res/drawable/xml_button_save.xml
+SHA1-Digest: 9EJt8+axtqtFBSXak/yoIVzEQ4U=
+
+Name: assets/common/game_res/LMG_Stop_R.jpg
+SHA1-Digest: pAJit2m6ZAn0ctj94iF2xjBakB8=
+
+Name: assets/common/game_res_kor/UI_target04.png
+SHA1-Digest: K2+nfZyV48QtBWoCZYgbMbQ6jMc=
+
+Name: res/drawable/xml_actionbar_button_background_focus.xml
+SHA1-Digest: fQHjHdHL+lhz6YHUpzd11GFrNBA=
+
+Name: res/drawable/xml_button_login_background_focus.xml
+SHA1-Digest: pwZAp5kcjr990HZR8pAX2pVQ8EU=
+
+Name: assets/common/game_res_kor/Body_Damage
+SHA1-Digest: pbPBkGd9WVQlGKMmJhjNT970Afs=
+
+Name: res/color/hub_xml_btn_text.xml
+SHA1-Digest: LRZ9TKGpFYUCft3pIenxWH96Fjo=
+
+Name: res/drawable/com2ushub_logo.png
+SHA1-Digest: 97vEzFzYPJE8Y5PUETWw91vnFB8=
+
+Name: res/drawable/xml_button_login_background_common.xml
+SHA1-Digest: ep+yW1PYOORAus9Jd9dVg7oPJs0=
+
+Name: assets/common/game_res/EFFECT_8Thunder_bullet.png.jpg
+SHA1-Digest: jTcP/jFJ/UxF7XlIXTClAn6hX0k=
+
+Name: lib/armeabi/libARMPlugin.so
+SHA1-Digest: QXQWVejbLITrgRupYoQeEkUlvAY=
+
+Name: assets/common/game_res_kor/BG_02Battery_001.png
+SHA1-Digest: Q99J3KbphIfu1bpMeiNZTEfjEJc=
+
+Name: res/anim/hub_down_in_slow.xml
+SHA1-Digest: v6WrJvjVHTwEQ0tK1hb+amcGX+I=
+
+Name: res/drawable/arrow_up.png
+SHA1-Digest: M/2/X+NkM8LLhGJ3+bXyQMf625g=
+
+Name: assets/common/game_res_kor/BG_05Gate_001.pmod
+SHA1-Digest: Oi0otSL0kMJp4Q0J1WECQI122go=
+
+Name: assets/common/game_res_kor/BG_00title_Player_01.pmod
+SHA1-Digest: MyqvMxKNXXIzeC9POwg/0d3w2FA=
+
+Name: assets/common/game_res/BG_00title_Ground_001.png.jpg
+SHA1-Digest: JxxNtMPQRDWxqcY0ae1eIJN1SWk=
+
+Name: assets/common/game_res_kor/BG_01Build03_001.png
+SHA1-Digest: qgcuqQgpAfSunfVVH+O/6YQ9M6M=
+
+Name: res/anim/grow_from_bottom.xml
+SHA1-Digest: rjKvtp+DO1+KyykADA8BO1eMUyA=
+
+Name: res/raw/hub_flag_42.png
+SHA1-Digest: DV+8gUILUAV4USaNxSv/RA2AZVs=
+
+Name: res/raw/hub_flag_164.png
+SHA1-Digest: AXNCnyjgGTi/x7dv4CGCKK6kmdU=
+
+Name: res/anim/hub_up_in.xml
+SHA1-Digest: xAsTQbXlBifFu+d+dIoOu++mwlE=
+
+Name: assets/common/game_res_kor/UI_title_story01_kor.png
+SHA1-Digest: idwvwhZlx2zFNtERxYDlvm2VV4o=
+
+Name: res/raw/hub_flag_49.png
+SHA1-Digest: j3FZYScjuRIUnAmhhIFydIefavM=
+
+Name: assets/common/game_res/hg_boss_pattern.a3d.jpg
+SHA1-Digest: SA70b8PLcFnIL3PWZpzRBke64sc=
+
+Name: assets/common/game_res/EFFECT_7Shield_field.peft.jpg
+SHA1-Digest: 8pItqD24WlLG0Cw973JVd/DUytw=
+
+Name: res/raw/hub_flag_89.png
+SHA1-Digest: Y2xtSnH2zHtM+/JBu+bM17oAVWQ=
+
+Name: res/drawable/xml_button_background.xml
+SHA1-Digest: 393b5E5BnzExihpAWsf6PFR3oOs=
+
+Name: res/raw/hub_flag_230.png
+SHA1-Digest: R/GRk3MvivWyP12+vMSlNVSGaPg=
+
+Name: assets/common/game_res_kor/ENEMY_zako03_colorB01.png
+SHA1-Digest: VmjNBSCU/vStFCBskB/Z1jFSPvc=
+
+Name: res/drawable/xml_hub_icon_button_bottomright.xml
+SHA1-Digest: 7EI8T3Ow8VLaMNtAk5ePqMeToMU=
+
+Name: res/raw/hub_flag_161.png
+SHA1-Digest: lfYursX3IMnonPHl/gyidJZKOgE=
+
+Name: assets/common/game_res_kor/EFFECT_4Missile_fire.peft
+SHA1-Digest: +c91G1tdGYV7rEZTKwDwTXHy2IY=
+
+Name: assets/common/game_res_kor/ENEMY_zako01_colorC01.png
+SHA1-Digest: k+cCoQPlKJ6KlZxHaAR7vcRe6A8=
+
+Name: assets/common/game_res_kor/hg_boss_pattern.a3d
+SHA1-Digest: SA70b8PLcFnIL3PWZpzRBke64sc=
+
+Name: assets/common/game_res/PLAYER_1LMG.pliv.jpg
+SHA1-Digest: lZJXiFmSzD8krBuJ3ORsc3TyyZs=
+
+Name: assets/common/game_res/hg_enemy_pattern.a3d.jpg
+SHA1-Digest: vYMcpZPQ8G22chRuGrTOVJ0nLOo=
+
+Name: assets/common/game_res/UI_title_tip03_eng.png.jpg
+SHA1-Digest: dV002Ev3c00Fk6OasFRvWysdGn8=
+
+Name: res/raw/hub_flag_210.png
+SHA1-Digest: icucxGAFEKD1s9Wgix3cKsUGBwM=
+
+Name: assets/common/game_res/PLAYER_3Chaser.pliv.jpg
+SHA1-Digest: kzHf5ccH91gH4KlcvYpUg6dHyp8=
+
+Name: res/layout/hub_activity_account_edit_username.xml
+SHA1-Digest: fsh1Z69zc7j+gsSyC38NQMMIo7M=
+
+Name: assets/common/game_res_kor/UI_title_story05_kor.png
+SHA1-Digest: U5eNsVZ9bfH9L3D7yi9swdlk7DI=
+
+Name: res/drawable-mdpi/close.png
+SHA1-Digest: 0IaTuYpHdwNgyn8PrCfM4P1LSUM=
+
+Name: assets/common/game_res/Shower_Cooling_R.jpg
+SHA1-Digest: TM0zU1sp7/6qxrAynGauh7vGCp8=
+
+Name: assets/common/game_res_kor/UI_target08.png
+SHA1-Digest: dvYqJIyCGEgDFNoT+PqF4OPCJgc=
+
+Name: res/raw/hub_flag_232.png
+SHA1-Digest: EP1sCfOm7MRWrftPt5cnKNDVVK8=
+
+Name: res/anim/hub_alpha_out.xml
+SHA1-Digest: Hqnjz7A8xJ/TYRWzFCPNOwOjSGw=
+
+Name: assets/common/game_res_kor/UI_agreement_kor.png
+SHA1-Digest: hR/Kb/irLCW3bg10aIupBnFR3YI=
+
+Name: assets/common/game_res/BG_01BuildNear_001.pmod.jpg
+SHA1-Digest: LcIWBmoy2O+Z9fgbNF+G9m4dqNU=
+
+Name: assets/common/game_res_kor/ENEMY_zako01.pmod
+SHA1-Digest: Q1d/0+xCAJaA2SKQu1Cpq8ryTsw=
+
+Name: res/drawable/hub_icon_swipe.png
+SHA1-Digest: fN4fvZlD2xgyAcAippj8lHJZg/A=
+
+Name: assets/common/game_res/Engine_Start.jpg
+SHA1-Digest: dUIBLhPGzebkqBnVm2JKN9rHNhk=
+
+Name: assets/common/game_res/BG_01Build03_001.pmod.jpg
+SHA1-Digest: ZApKobWS9k2BhH5nqWhvWFwBfvE=
+
+Name: assets/common/game_res/ENEMY_boss01l.pmod.jpg
+SHA1-Digest: PK6kg4S72iBkhTwjQf168yLXm+Y=
+
+Name: assets/common/game_res/BG_04WarPlanet_movewall.pmod.jpg
+SHA1-Digest: DjuSUkJI7HOXWlqGx40qmoGWgZM=
+
+Name: res/raw/hub_flag_23.png
+SHA1-Digest: Oa9TOqhLkqUib2nXs3vSPkIhDcE=
+
+Name: assets/common/game_res_kor/BG_00title_CAM.pcam
+SHA1-Digest: mAm+YKmdUfGVdfCvWR+IKgMSHB0=
+
+Name: assets/common/NoticeImage/imgNotice_News_GroundIn.png
+SHA1-Digest: dBPbBZQeEni+ohhOD4eN7lq48qs=
+
+Name: assets/common/game_res/ENEMY_boss01s.pmod.jpg
+SHA1-Digest: mj5ovaLkK1Z9RUS/qi6IXmK0ux8=
+
+Name: assets/common/game_res/ENEMY_zako01_color01.png.jpg
+SHA1-Digest: daou36YzCKX+SL4C8lM5f2IZOOo=
+
+Name: assets/common/game_res/EFFECT_2Shower_smoke.peft.jpg
+SHA1-Digest: fxTkE9/MYaMq7uJn99eAM/2MarM=
+
+Name: res/raw/hub_flag_80.png
+SHA1-Digest: fXFLq0nCvAekePDK6sBWEUkiDpw=
+
+Name: assets/common/game_res/BG_02Battery_001.pmod.jpg
+SHA1-Digest: fFRQFivb6fFKF69shfrzh+vBYAA=
+
+Name: res/layout/hub_activity_login.xml
+SHA1-Digest: irZ/gjvDh7l9Ive5e1LRLIdfLjQ=
+
+Name: assets/common/game_res/ENEMY_zako03_colorC01.png.jpg
+SHA1-Digest: NsEfNP7DTIgl9yYJgySQYy0BtEU=
+
+Name: res/drawable/back_hub_friend_add.png
+SHA1-Digest: 7DBlI1kjltM3ySvpPNCznRC+ZbI=
+
+Name: res/drawable/btn_close_on.png
+SHA1-Digest: 0jOzq5TeyVGUGprLhx45hy1FPkI=
+
+Name: assets/common/game_res/Missile_Launcher_Shot_L.jpg
+SHA1-Digest: 958g8ghrknKsaExKSkKimLUfbDg=
+
+Name: assets/common/game_res/EFFECT_hit_02.png.jpg
+SHA1-Digest: O8kNtNwl7T05qP2EYLO81qbGfCg=
+
+Name: assets/common/game_res_kor/EFFECT_bullet.png
+SHA1-Digest: kiS0zkAUNlanOko0nLZnzwsU7cg=
+
+Name: assets/common/game_res_kor/title_tail
+SHA1-Digest: Edy3W8XsGCqo8oSdfoQN8RnkKXA=
+
+Name: res/drawable/title_hublogo.png
+SHA1-Digest: qulpt4nf9ymcFkX5etF66H6gc4o=
+
+Name: assets/common/game_res_kor/BG_02FarBuild_001.pmod
+SHA1-Digest: up0mV2pWS8PftsNUXA+llXsvDpU=
+
+Name: assets/common/game_res/UI_target08.png.jpg
+SHA1-Digest: dvYqJIyCGEgDFNoT+PqF4OPCJgc=
+
+Name: res/raw/hub_flag_1.png
+SHA1-Digest: yrN/7v8iE4RmjfGrD+Q8mKgErAI=
+
+Name: res/drawable/xml_white_rounded_box.xml
+SHA1-Digest: MgUiZHARW0Cyy50nra1f4WzqlBQ=
+
+Name: assets/common/game_res_kor/UI_title_tip04_kor.png
+SHA1-Digest: sPurb38ixFUM+pMi7lzPjCj0Z7A=
+
+Name: res/raw/hub_flag_94.png
+SHA1-Digest: QNGAvHcUPqbAQo2cg9nhA0NFig8=
+
+Name: assets/common/game_res/HMG_Stop.jpg
+SHA1-Digest: WZdCQAcTJHxr6V517tjMDoZqptw=
+
+Name: assets/common/game_res/hg_enemy.a3d.jpg
+SHA1-Digest: 854YDZpr3YCmfmWOV0qOW/7Zh5A=
+
+Name: res/drawable-mdpi/icon.png
+SHA1-Digest: B3ocWH9uanXqJ574vU+1qcqgTRo=
+
+Name: res/raw/hub_flag_73.png
+SHA1-Digest: kAa4+31uoAY/rr3ihkyn2R5bUPc=
+
+Name: res/drawable/hub_bloodtype_o.png
+SHA1-Digest: ym1oX7gmmRRc+2dZvCHpQjYC7fk=
+
+Name: res/drawable/hub_find_icon_facebook.png
+SHA1-Digest: cN0Tp1jhPFz6iGy++VblK8WqKyc=
+
+Name: assets/common/game_res_kor/UI_cockpit_e01.png
+SHA1-Digest: E03SxWyWArfnbpVnGK0pTpXTpBk=
+
+Name: res/drawable/xml_segment_right_background_focus.xml
+SHA1-Digest: je608cpFHtD3VO1qrZ8d/CjOJ4g=
+
+Name: assets/common/game_res/ENEMY_zako03.pmod.jpg
+SHA1-Digest: ITBqFkyC1dC0BC6hlcWccKEmdtQ=
+
+Name: assets/common/game_res/BG_05Thunder_001.pmod.jpg
+SHA1-Digest: Be/kJZOhSxF1SxvairprIiZVx9g=
+
+Name: assets/common/game_res_kor/BG_01Build04_001.pmod
+SHA1-Digest: 7N7FLZY/Knokmie7A2AmNc7EgO8=
+
+Name: assets/common/game_res/UI_Cancel.jpg
+SHA1-Digest: u0nDQ1PTBse8KjhyiQRU78OIA+I=
+
+Name: res/raw/hub_flag_51.png
+SHA1-Digest: il+TbuJgDFlw+XAs2Nr0CGhskSE=
+
+Name: assets/common/game_res/Shield_Damage.jpg
+SHA1-Digest: 4/Tv3DOAt6r4YIYOR0x46TmgxyM=
+
+Name: assets/common/game_res_kor/ENEMY_middle02_color02.png
+SHA1-Digest: n0HuULCrRCXTalbvEzMR63jA56c=
+
+Name: assets/common/game_res_kor/EFFECT_8Thunder_fire.peft
+SHA1-Digest: E9IIhx8xJWTSLFc87EYmGKe87C4=
+
+Name: res/raw/hub_flag_188.png
+SHA1-Digest: 2Knys0REbNvxN9D4tnPgOIh3VM0=
+
+Name: assets/common/game_res/BG_05Gate_001.pliv.jpg
+SHA1-Digest: jvLkUwf3jRoQfPS3e2r+HfoE0TU=
+
+Name: assets/common/game_res_kor/EFFECT_enemydie02.peft
+SHA1-Digest: kT3vpwa0kpuiFKlVCWYAXvK2i58=
+
+Name: res/drawable/hub_icon_button_bottomright_on.png
+SHA1-Digest: bQX3nUQKr0LZl+e3fZejlPAdl1E=
+
+Name: res/raw/hub_flag_215.png
+SHA1-Digest: CGBBVmWpoW4YBVxQzxwmZ9etGK4=
+
+Name: assets/common/game_res/PLAYER_6HMG.pliv.jpg
+SHA1-Digest: iN+IQVDhBv/jVSEy1L6CRC+UD6k=
+
+Name: res/raw/hub_flag_167.png
+SHA1-Digest: RBMCMzvp+Iby1FGYUc34QWmDsfQ=
+
+Name: res/drawable/back_button_off.9.png
+SHA1-Digest: Q1BTUSOBz3n50ji1cH++AuNHCYA=
+
+Name: res/drawable/hub_icon_button_topright_on.png
+SHA1-Digest: UAifBlxBFqvHKuKoh0puqVwYxo8=
+
+Name: assets/common/game_res_kor/ENEMY_zako03_colorC01.png
+SHA1-Digest: NsEfNP7DTIgl9yYJgySQYy0BtEU=
+
+Name: res/anim/hub_close.xml
+SHA1-Digest: R2D0aX+o+vL2GAwFPrvVs7S8hH0=
+
+Name: res/drawable/btn_games_off.png
+SHA1-Digest: 6QvjzVI9+9lhclKl0+R/vMHZr3g=
+
+Name: assets/common/game_res/UI_title_help01_eng.png.jpg
+SHA1-Digest: XtSnv1RQ82QjW58FtrUnh99bvAU=
+
+Name: assets/common/game_res/BG_03Ground_001.png.jpg
+SHA1-Digest: iqGXNW/UU+y/KWhOTgf2IEJeFOY=
+
+Name: res/raw/hub_flag_3.png
+SHA1-Digest: HPrObf7oeg3aI4J/7ODKHD26FaQ=
+
+Name: res/raw/hub_flag_197.png
+SHA1-Digest: /JpKb99jEKE+unovd1qqrNPUo80=
+
+Name: assets/common/game_res_kor/EFFECT_2Shower_bullet.png
+SHA1-Digest: umKOdEPbTaifAc4BGHa4CLUqxVA=
+
+Name: assets/common/game_res_kor/EFFECT_4Missile_bullet.png
+SHA1-Digest: 3HaalSwlKikOZsxzkWqXB7bUfT0=
+
+Name: res/drawable/state_games_gameicon_onload.png
+SHA1-Digest: Lhznjd7eTaSeylpwLiDBsdsAosc=
+
+Name: assets/common/game_res/UI_title_01.png.jpg
+SHA1-Digest: fSm+zcKDDThMzRb4hIOSEy3VgMc=
+
+Name: res/raw/hub_flag_244.png
+SHA1-Digest: Qp/T2zo0pStMZJuXpKMxh35vdRw=
+
+Name: assets/common/game_res_kor/Reload_Touch
+SHA1-Digest: UDVHN8Ifbm7lMTH7uSLcCF/1g5I=
+
+Name: assets/common/NoticeImage/imgNotice_News_CeilingIn.png
+SHA1-Digest: hgA6cE5aEGCBXaaWDYhrSZCHULg=
+
+Name: res/drawable/btn_close.png
+SHA1-Digest: 0jOzq5TeyVGUGprLhx45hy1FPkI=
+
+Name: res/anim/shrink_from_bottomleft_to_topright.xml
+SHA1-Digest: KCv996bw/pfsVW5amOkSfkluRBg=
+
+Name: res/raw/hub_flag_58.png
+SHA1-Digest: +tiBVMZyhaCCP36OrfLlYWPh70E=
+
+Name: res/raw/hub_flag_4.png
+SHA1-Digest: SyIiBX+dlMTa3wWlWvNleOxJNxQ=
+
+Name: res/raw/hub_flag_137.png
+SHA1-Digest: BqPE9s/SIvqYnNiKLXzNNYf82fs=
+
+Name: res/raw/hub_flag_129.png
+SHA1-Digest: SNODVIAOELLn9BbfBpfFZq1Z6i4=
+
+Name: assets/common/game_res_kor/ENEMY_bMissile_color01.png
+SHA1-Digest: fQXZso7mR4zeSxqTuQjK0zsvnoo=
+
+Name: assets/common/game_res_kor/BG_02Skybox_001.png
+SHA1-Digest: Ssfm9+ALvOrK340hAHry1wZV6bU=
+
+Name: res/anim/hub_push_left_in.xml
+SHA1-Digest: JqipDlGGgbq4vd05hW0MSMg3ooo=
+
+Name: res/drawable/hub_friend_check.png
+SHA1-Digest: sYSCPHGwJU0mj2JP1xvJPfHkAhw=
+
+Name: assets/common/game_res_kor/EFFECT_7Shield_field.peft
+SHA1-Digest: 8pItqD24WlLG0Cw973JVd/DUytw=
+
+Name: assets/common/game_res_kor/BG_04WarPlanet_movewall.pmod
+SHA1-Digest: DjuSUkJI7HOXWlqGx40qmoGWgZM=
+
+Name: res/raw/hub_flag_198.png
+SHA1-Digest: tg9Yhuup8T43wkrrP0vKYbzI2z0=
+
+Name: res/anim/hub_out_to_left.xml
+SHA1-Digest: 5EYMD5wDVUbO5hugqP2/2V8F40E=
+
+Name: assets/common/game_res_kor/ENEMY_middle01_color02.png
+SHA1-Digest: S8nJFXFSVZB2QM1wG0x++nyKh+A=
+
+Name: res/raw/hub_flag_7.png
+SHA1-Digest: FcLv5D3RjM6N0EebluK8N/OBi00=
+
+Name: assets/common/game_res/ENEMY_zako01_colorB02.png.jpg
+SHA1-Digest: Bc/66z6MMDGSuntg2cxGbnBqtHw=
+
+Name: res/drawable/xml_edittext_background_common.xml
+SHA1-Digest: MlIaET01LwU5eEJ2ySwHvujxUic=
+
+Name: assets/common/game_res_kor/Danger_Alert
+SHA1-Digest: +pe1yk4QxK5RrHxImkiya/jztuY=
+
+Name: assets/common/game_res_kor/MissionComplete
+SHA1-Digest: Blzowe3KyjzwEtOLYR8xmknpexo=
+
+Name: assets/common/game_res_kor/hg_stage.a3d
+SHA1-Digest: ASwYzebDHAozOSkeZ484SfrOr18=
+
+Name: res/raw/hub_flag_135.png
+SHA1-Digest: l9MyuXwc+Yf7EUYrBjyFGd63HWM=
+
+Name: res/raw/hub_flag_184.png
+SHA1-Digest: m4RZJJl2Bhqoowuxl9JXbYgcIvk=
+
+Name: assets/common/game_res_kor/ENEMY_boss01_color01.png
+SHA1-Digest: ffFpetQpSnM1+0i72Qg2CkywoyI=
+
+Name: assets/common/NoticeImage/imgNotice_News_CeilingOut@2x.png
+SHA1-Digest: VyFDQuh27TKi0yu3INk0VSRMweo=
+
+Name: res/raw/hub_flag_180.png
+SHA1-Digest: RZvoiDModmXUwcN6JEGb+49zSDw=
+
+Name: res/raw/hub_flag_239.png
+SHA1-Digest: ChOXVUxMoDC76kXv19Wn0dDhSLM=
+
+Name: res/drawable/btn_back.9.png
+SHA1-Digest: LbdzPaVLyQFK3jn7+fG4+lCTmok=
+
+Name: res/layout/hub_custom_view_myinfo.xml
+SHA1-Digest: 4jEfufhEMRNRkJ+7RbCtiTNzsok=
+
+Name: assets/common/game_res_kor/ENEMY_zako01_color01.png
+SHA1-Digest: daou36YzCKX+SL4C8lM5f2IZOOo=
+
+Name: res/layout/hub_item_list_more_data.xml
+SHA1-Digest: 9BXUhp3fCaNyabsA7EbRJsSngO0=
+
+Name: assets/common/game_res/Chaser_Shot_L.jpg
+SHA1-Digest: +5fdgKCAQDh1wbiXy6GaxyH/h8I=
+
+Name: res/raw/hub_flag_9.png
+SHA1-Digest: 38PxnRLhZRo5nlpZ5jNKSBKxRfA=
+
+Name: assets/common/game_res/EFFECT_playerHit.png.jpg
+SHA1-Digest: Rw9de7NqFUx/4i0MKOJQyxN0pCI=
+
+Name: res/drawable/hub_icon_for_logout.png
+SHA1-Digest: YW7o6Zc7NcZKCGG78HW2/rmqjZs=
+
+Name: res/raw/hub_flag_169.png
+SHA1-Digest: 6odtj6mMZvNNYy528OSs+KFul1Y=
+
+Name: res/raw/hub_flag_206.png
+SHA1-Digest: DVZxaJ4XGX8yV5k0Euv81mSLmQg=
+
+Name: assets/common/game_res_kor/Explosion_Big
+SHA1-Digest: b5x/vS8hlVktslRj/M38l4zl8a0=
+
+Name: res/layout/hub_activity_my_info_ex.xml
+SHA1-Digest: bWg+MDc7wlxok/TpUUfXGlwwIeU=
+
+Name: res/layout/hub_activity_friends_other.xml
+SHA1-Digest: fTANJZQa54eqhPv9bmbIS21ng9M=
+
+Name: assets/common/game_res_kor/BG_03Fire_001.png
+SHA1-Digest: nw7pPWZANl6kqUqaSuVVHDZPHNQ=
+
+Name: res/drawable/xml_button_back.xml
+SHA1-Digest: CestZub7YumTd/SLAyZyzlFfXnY=
+
+Name: assets/common/game_res/EFFECT_hit_01.png.jpg
+SHA1-Digest: FeA7lOUBhyg49+0NHIjQ9q+B2F8=
+
+Name: res/anim/hub_down_in_more_slow.xml
+SHA1-Digest: PEWcq28sN/CI671eFitdtDKCJkQ=
+
+Name: res/drawable/xml_btn_close_x.xml
+SHA1-Digest: 9k9FBsde9YdWyyEjsGJHjLcZ1Nw=
+
+Name: res/raw/hub_flag_27.png
+SHA1-Digest: tcDAzXgwoLcKG59UUlapFLIxqzU=
+
+Name: lib/armeabi/libc2scommon.so
+SHA1-Digest: jmPeVTKneyL6NTgLJE2gM0JrcHQ=
+
+Name: assets/common/game_res/BG_04WarPlanet_001.pmod.jpg
+SHA1-Digest: UDi1vbMYypFv5Dbdd5thWArrXEw=
+
+Name: assets/common/game_res/EFFECT_3Chaser_bullet.pmod.jpg
+SHA1-Digest: qKBkh5rYVuF2mQ0u7ym5kdSwRMQ=
+
+Name: res/drawable/btn_clear.png
+SHA1-Digest: IIR6P142cux7KkRobXQZD3sFmLs=
+
+Name: assets/common/game_res/BG_05Gate_001.png.jpg
+SHA1-Digest: f834AJGGRLbD3oJmC0ufMTJkuEE=
+
+Name: assets/common/game_res_kor/Shower_Stop_L
+SHA1-Digest: yZyg/cTQFmwsp/LY/rEUzSdhzv0=
+
+Name: assets/common/game_res_kor/ENEMY_zako02_colorC02.png
+SHA1-Digest: 3vPwltEMYavM6O/Ayq//m4vBQK4=
+
+Name: res/drawable-mdpi/defaultskin_right.png
+SHA1-Digest: EJiq5urI9T00YOwOweXJlJN/4JA=
+
+Name: res/layout/hub_item_find_friends_cell.xml
+SHA1-Digest: P68QPnEqEDGaCh63c/JdpcixvjY=
+
+Name: assets/common/game_res/UI_title_story05_eng.png.jpg
+SHA1-Digest: yghpQtetgzjegxH+6s58LIfxZi8=
+
+Name: assets/common/game_res_kor/UI_title_credit01_kor.png
+SHA1-Digest: lF212yf5JBP5fhjgPhWhQjsMVZU=
+
+Name: assets/common/game_res/UI_cockpit_02_eng.png.jpg
+SHA1-Digest: fMvqyl5G9FMBDVFT07T2P1GfjmA=
+
+Name: res/raw/hub_flag_113.png
+SHA1-Digest: ett/pOYVke/YFY98cIRR0NmzGj0=
+
+Name: assets/common/game_res_kor/Shower_Stop_R
+SHA1-Digest: TZ5xx87Lk507s6AyRrrOGaPpFXo=
+
+Name: res/drawable/bannerarrowleft.png
+SHA1-Digest: Q6GYbZX2FY4tzSQCnYzfpJYHkgE=
+
+Name: assets/common/game_res_kor/UI_cutScene04_kor.png
+SHA1-Digest: XZJWS2mU6/b1cztRhMreSryzVyo=
+
+Name: assets/common/game_res_kor/UI_title_tip03_kor.png
+SHA1-Digest: TCaXLlQJcC3I4/IgZXF2/0TSjGs=
+
+Name: assets/common/game_res/BG_00title_Player_01.pmod.jpg
+SHA1-Digest: MyqvMxKNXXIzeC9POwg/0d3w2FA=
+
+Name: res/raw/hub_flag_185.png
+SHA1-Digest: PzWa+TLegOTJ3Mr77//syVPeXho=
+
+Name: assets/common/game_res/ENEMY_bMissile_color01.png.jpg
+SHA1-Digest: fQXZso7mR4zeSxqTuQjK0zsvnoo=
+
+Name: assets/common/game_res_kor/BG_03Ground_001.png
+SHA1-Digest: iqGXNW/UU+y/KWhOTgf2IEJeFOY=
+
+Name: assets/common/game_res_kor/UI_title_help03_kor.png
+SHA1-Digest: 0WYz+f1fXQkWr78L9VH4J3qC1oI=
+
+Name: res/raw/hub_flag_56.png
+SHA1-Digest: Cz0rP0wCO2rabSUYoo3qof2AMSI=
+
+Name: res/raw/hub_flag_245.png
+SHA1-Digest: lOGuryPmimKKI0Z/UBt1TfnNBuQ=
+
+Name: assets/common/game_res/MissionComplete.jpg
+SHA1-Digest: Blzowe3KyjzwEtOLYR8xmknpexo=
+
+Name: resources.arsc
+SHA1-Digest: hbtru4h+aTBf+sAs9GXwcn4zEZQ=
+
+Name: assets/common/game_res_kor/BG_03Fire_001.pmod
+SHA1-Digest: vZ36FEAwn1LMXOaPutCEWY46DGc=
+
+Name: res/raw/hub_flag_35.png
+SHA1-Digest: sP4oxpkiqTozeXLF6s6qAb4ad+w=
+
+Name: assets/common/game_res_kor/BG_05Ground_001.pmod
+SHA1-Digest: FO14IFX+qCd0WYGNQIJk2jLmVms=
+
+Name: res/layout/hub_activity_account_edit_auth.xml
+SHA1-Digest: HHUkV630ZKOhzLoD78LDEs3Ottw=
+
+Name: res/raw/hub_flag_149.png
+SHA1-Digest: Af0if058lCmRafUVmbPqpDfwHlQ=
+
+Name: res/drawable/home_people.png
+SHA1-Digest: dlNPH0IE51CWzKNUqXmbJiJI4x8=
+
+Name: res/layout/hub_activity_friends_game.xml
+SHA1-Digest: GjdDvqJV9fUoNKUAMgsZSe1EWxQ=
+
+Name: assets/common/game_res_kor/ENEMY_zako02_color01.png
+SHA1-Digest: X9ZJkKYx3FW4SbqMIOMk8R/GmXU=
+
+Name: res/raw/hub_flag_84.png
+SHA1-Digest: IwJaijke8wCAEMIR8wBIMs8PRIA=
+
+Name: assets/common/game_res/BG_03Skybox_001.pmod.jpg
+SHA1-Digest: i6jChzTKVs8g1mQ2DYParTcdFsQ=
+
+Name: res/raw/hub_flag_21.png
+SHA1-Digest: Up83YRLt0jB0DjzMlbVIbJkTGbA=
+
+Name: assets/common/game_res_kor/EFFECT_hit_04.png
+SHA1-Digest: rsdqxnHboB3VToZXqJXSuU2r544=
+
+Name: assets/common/game_res/UI_cutScene03_eng.png.jpg
+SHA1-Digest: 6GkxpZTa3qixaTwYcGZFcNhSdIs=
+
+Name: assets/common/game_res/ENEMY_boss01l_01.pliv.jpg
+SHA1-Digest: Kjupuo7i5XB+090naZjJcvDzDmE=
+
+Name: res/raw/hub_flag_98.png
+SHA1-Digest: fMJzcMhXh5V5P/bTBOuqQt6F0Z4=
+
+Name: assets/common/game_res/BG_gameover_eng.png.jpg
+SHA1-Digest: BmaciwhnxN8OlSw7jZ2zAH+Z4l8=
+
+Name: res/raw/hub_flag_128.png
+SHA1-Digest: AWE+tejEKkrNdVRr0vSbWTE7pHA=
+
+Name: assets/common/game_res/UI_target03.png.jpg
+SHA1-Digest: jkB2juXz3PnmKsq1UB/QX7+znp4=
+
+Name: assets/common/NoticeImage/imgNotice_News_Out_Left.png
+SHA1-Digest: vK/pJatFzCMCnaYX6cI69gs7T3Q=
+
+Name: res/raw/hub_flag_108.png
+SHA1-Digest: /uZs539s9AwPfCqcaKHMQtLWZ7o=
+
+Name: res/raw/hub_flag_182.png
+SHA1-Digest: tt4o96xWDQJzC4kls38QZkpSs/E=
+
+Name: assets/common/game_res_kor/EFFECT_playerHit_shield.png
+SHA1-Digest: cRkEtlcPSNc4KTSs079LeYOWNrY=
+
+Name: assets/common/game_res_kor/BG_05BigQuartz01_001.pmod
+SHA1-Digest: MFpYSu33d0VdE39cBEdD9GGiKzY=
+
+Name: assets/common/game_res_kor/UI_Accept
+SHA1-Digest: 1abw5R4Pihy40VySWRIsWKMrwgo=
+
+Name: res/drawable/xml_gray_radius_border.xml
+SHA1-Digest: oQbQJdhkk/7nd7n1uFxwJBdL2Fc=
+
+Name: res/raw/hub_flag_64.png
+SHA1-Digest: fPvvsYmTuf92ipjiMnM+c/KTVTo=
+
+Name: res/raw/hub_flag_20.png
+SHA1-Digest: Nj86BofQPJ5wFFvkrwHatbAXKRU=
+
+Name: res/anim/hub_list_alpha_in.xml
+SHA1-Digest: RcN+E5hUZbS/+RojaaYnrn6dFdU=
+
+Name: assets/common/game_res/ENEMY_middle01_color01.png.jpg
+SHA1-Digest: Nw/snjYg5hWP0T7CFegpBBWJgLU=
+
+Name: assets/common/game_res_kor/UI_Warning
+SHA1-Digest: n2BAlwg6+TPZzAqxS9O6VKOjUsU=
+
+Name: res/raw/hub_flag_211.png
+SHA1-Digest: dbvTUtMThC6FhaQ57r48KQo9UNw=
+
+Name: assets/common/game_res/ENEMY_zako02_colorC01.png.jpg
+SHA1-Digest: rUwy4UaU9M76gz0yEamOwdrJCtU=
+
+Name: assets/common/game_res_kor/UI_title_credit_kor.png
+SHA1-Digest: PGbinkCeo8vV/sTE2WeRIneJDyQ=
+
+Name: res/raw/hub_flag_147.png
+SHA1-Digest: Bhuo9kjNJLVALlm8E+Nx0jHK1o0=
+
+Name: assets/common/NoticeImage/imgNotice_Close.png
+SHA1-Digest: J9j8P0de9u7vhGYqWeN6RJM1tBY=
+
+Name: res/anim/pump_bottom.xml
+SHA1-Digest: evh50/Dmni6ydDWlb/GEi8pesxw=
+
+Name: assets/common/game_res/BG_01Build02_001.png.jpg
+SHA1-Digest: 3wqMkrnR27bjw49hQYlPYrOhLgE=
+
+Name: assets/common/game_res/Shower_Cooling_L.jpg
+SHA1-Digest: fT4Ula3BhiO9xTKLj53CuM22VKQ=
+
+Name: assets/common/game_res/EFFECT_8Thunder_bullet_L.pmod.jpg
+SHA1-Digest: vXcJOb98Xn2eWYLv50mwsRmMb0Y=
+
+Name: assets/common/game_res_kor/ENEMY_boss01l_02.pliv
+SHA1-Digest: Q8L8+Ir1XsQzK3xjHWMyZekx7zk=
+
+Name: res/drawable/common_dots.png
+SHA1-Digest: l+U90MOMtHk/EQknmV5A9+5mU6I=
+
+Name: assets/common/game_res/UI_title_credit02_eng.png.jpg
+SHA1-Digest: +J/Jwk4uNpBT6NGhKd3WRhZT3+8=
+
+Name: res/drawable/hub_icon_button_bottomleft.9.png
+SHA1-Digest: BOfU1IppzQvGhWuZ5JGV+LbgABE=
+
+Name: assets/common/game_res/bgm_2.jpg
+SHA1-Digest: /yzvA22J4s/LK8fZ861H7a0kITo=
+
+Name: res/layout/c2dm_toast.xml
+SHA1-Digest: yO+E9vT1Q1aP/5Z14cQm8Qvm+F0=
+
+Name: assets/common/game_res_kor/PLAYER_4Missile.pliv
+SHA1-Digest: CYuAaKSM68P1N7NArP4HjCFizng=
+
+Name: res/drawable/hub_find_icon_mail.png
+SHA1-Digest: u+pdlRrE31yALKCa+Z2qAf2IAH8=
+
+Name: res/drawable/xml_segment_center_background_focus.xml
+SHA1-Digest: HBxTdU4aPMaKYeMp6T190vhQ7Ro=
+
+Name: res/layout/hub_activity_image_viewer.xml
+SHA1-Digest: gJuWkMHkLaLpSUzChgAOIxv+BGA=
+
+Name: res/raw/hub_flag_96.png
+SHA1-Digest: S6laceIk6Hi09schlOfhTygyWfY=
+
+Name: assets/common/game_res/BG_04WarPlanet_001.png.jpg
+SHA1-Digest: if216sUe7EhOPMaXT8WQ5daxRtE=
+
+Name: assets/common/NoticeImage/imgNotice_News_CeilingOut.png
+SHA1-Digest: Bpy2rkyKk/jE1r6RoyU5mBB75DE=
+
+Name: res/raw/hub_flag_75.png
+SHA1-Digest: zDx1b8lIw+EMciS/Vi4n2K9kr7g=
+
+Name: res/raw/hub_flag_201.png
+SHA1-Digest: IV0Tzp8i7SiR94tX/cfwes07yvg=
+
+Name: assets/common/game_res_kor/ENEMY_zako03.pliv
+SHA1-Digest: QOjBPUWKm931+TwV7aSUR/YEIUo=
+
+Name: assets/common/game_res_kor/BG_03Skybox_001.png
+SHA1-Digest: zWAhshLQ2PpU+DSgNrDprylYiho=
+
+Name: assets/common/game_res/BG_04WarPlanet_mainwall.pmod.jpg
+SHA1-Digest: 1xndUMrxktioLyzfv4u3ZuWBx9g=
+
+Name: res/raw/hub_flag_14.png
+SHA1-Digest: iwVOjnpCYVbaRUBY0L5cXDHKhxE=
+
+Name: res/raw/hub_flag_217.png
+SHA1-Digest: h900nSmeBmBhGrJGoYQ9zpKEsPg=
+
+Name: assets/common/game_res/EFFECT_8Thunder_bullet_R.pmod.jpg
+SHA1-Digest: PbOdXLjXoChOyLcDfM0ENtZAens=
+
+Name: assets/common/game_res_kor/BG_01Build04_001.png
+SHA1-Digest: GPW33MCo2P/RVehZo63bO5308nc=
+
+Name: assets/common/ActiveUserImage/activeuser_logo.png
+SHA1-Digest: 6PggK8fFu2j2JsekeAl6LnkRqaM=
+
+Name: assets/common/game_res_kor/EFFECT_8Thunder_bullet_L.pliv
+SHA1-Digest: r1RgD2NrkB63diU0YSNW/4LQXuM=
+
+Name: res/layout/hub_dialog_join_complete.xml
+SHA1-Digest: A9/g3SvDPIGYf7Yt0WzWbLtrVp4=
+
+Name: res/raw/hub_flag_204.png
+SHA1-Digest: 4KJZWFOj5NtI6iiUSgJuW/POhCk=
+
+Name: assets/common/game_res_kor/BG_01Build01_001.png
+SHA1-Digest: ZfunQ7AhReOsZ0gE3bpLRWE9kSk=
+
+Name: assets/common/game_res_kor/PLAYER_2Shower_color_001.png
+SHA1-Digest: pnknpGzzSgfJnFAdC1Ujy5zdxqk=
+
+Name: assets/common/game_res_kor/ENEMY_bMissile.pliv
+SHA1-Digest: xSLPGICAvARqXQKu4IDT6K9LuII=
+
+Name: assets/common/game_res/ENEMY_middle02_color01.png.jpg
+SHA1-Digest: PkNdc/cf4Cx4Nkefqh2hHKsxhbI=
+
+Name: res/layout/hub_activity_account_edit_phone.xml
+SHA1-Digest: oM22+jPdtgbHv6X6EF8dRMpK+Ks=
+
+Name: assets/common/game_res_kor/UI_Cancel
+SHA1-Digest: u0nDQ1PTBse8KjhyiQRU78OIA+I=
+
+Name: res/raw/hub_flag_142.png
+SHA1-Digest: 87xMjkktB0zuNogC03y4ixGVSRg=
+
+Name: res/raw/hub_flag_194.png
+SHA1-Digest: nR6PvYoIBFkBwGZDpeY/3lJguOs=
+
+Name: assets/common/game_res_kor/EFFECT_playerHit.png
+SHA1-Digest: Rw9de7NqFUx/4i0MKOJQyxN0pCI=
+
+Name: res/raw/hub_flag_104.png
+SHA1-Digest: cJk7A3QtELadlEFt+kgu8CZ6cGk=
+
+Name: assets/common/game_res_kor/BG_00title_MainPlayer_001.png
+SHA1-Digest: f6G2xIGrDLjCuxiRFMPrihsGaWA=
+
+Name: assets/common/game_res/BG_00title_Sky_001.png.jpg
+SHA1-Digest: Wg7BWwDUSF3OFVS8uZNOFMfUXUI=
+
+Name: assets/common/game_res_kor/EFFECT_5EMP_field02.png
+SHA1-Digest: emvvvJNJaOjvAlHHNdBB4q11wS0=
+
+Name: res/drawable/btn_home_on.png
+SHA1-Digest: KoEIiXODeJsrRDDNI+VvV5KVtRw=
+
+Name: assets/common/game_res_kor/PLAYER_6HMG.pmod
+SHA1-Digest: 62COCmmwXQ+IDQ5qFvyY9lU3e1o=
+
+Name: res/raw/hub_flag_18.png
+SHA1-Digest: Hqca0+qOy25xbUbZAL9rUKXH4FM=
+
+Name: assets/common/game_res/Enemy_Laser_Shot.jpg
+SHA1-Digest: nTtlxJSDd4idp6gWTqSE/5pGf5s=
+
+Name: res/raw/hub_flag_102.png
+SHA1-Digest: qEv79VPvvah1Kv4IfVCtI9/dlyI=
+
+Name: res/raw/hub_flag_116.png
+SHA1-Digest: /XmEdhLoXvJXuJZnqRNfiqnp+Sg=
+
+Name: assets/common/game_res_kor/UI_title_help04_kor.png
+SHA1-Digest: aJ961xJEEX4XSMW6HBKWraPS/HU=
+
+Name: res/raw/hub_flag_165.png
+SHA1-Digest: 1dhwNAi9R0ol7ck9jUMByyb6io8=
+
+Name: res/drawable/xml_tab_box.xml
+SHA1-Digest: N7LSQKMmKy74TDClcyVQkqPYsCQ=
+
+Name: res/drawable/xml_edittext_background_focus.xml
+SHA1-Digest: KZWNV65OUS29ZuJXXYZ4ZkJ9P6Y=
+
+Name: res/raw/hub_flag_54.png
+SHA1-Digest: Z4M67itbquIxngSR0HpzG08zS+k=
+
+Name: assets/common/game_res_kor/ENEMY_boss01l.pmod
+SHA1-Digest: PK6kg4S72iBkhTwjQf168yLXm+Y=
+
+Name: res/raw/hub_flag_48.png
+SHA1-Digest: LNM4uls7gO4VCfCoLRi5b9Xd3FA=
+
+Name: assets/common/game_res_kor/UI_title_help02_kor.png
+SHA1-Digest: mh83n/ZU9NAio7E1r/kVbrAkMmE=
+
+Name: assets/common/game_res_kor/BG_04WarPlanet_001.pliv
+SHA1-Digest: Dp3CLM5K7ZPOEuUGPqpqeoo+vMg=
+

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/HubStyleCommon"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:paddingTop="72.379974dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/avartar_myinfo_cells" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" />
+                <RelativeLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:background="@drawable/xml_cell_background" android:clickable="true" android:layout_width="match_parent" android:layout_height="58.0dp" android:onClick="clickEditPublicAvatar">
+                    <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_public" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="10.559998dp" android:src="@drawable/state_games_gameicon_onload" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                    <RelativeLayout android:orientation="vertical" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="10.559998dp" android:layout_toLeftOf="@id/imageView1" android:layout_toRightOf="@id/iv_public">
+                        <TextView android:textSize="17.0dp" android:typeface="sans" android:textColor="@color/HubPureWhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dp" android:text="@string/HUB_MYINFO_TEXT_PUBLIC_AVATAR" android:singleLine="true" android:layout_alignParentTop="true" />
+                        <TextView android:textSize="9.0dp" android:typeface="sans" android:textColor="@color/HubGray" android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="9.0dp" android:text="@string/HUB_MYINFO_TEXT_PUBLIC_AVATAR_DESC" android:singleLine="true" android:layout_alignParentBottom="true" />
+                    </RelativeLayout>
+                </RelativeLayout>
+                <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" />
+                <RelativeLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:background="@drawable/xml_cell_background" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:onClick="clickEditComment">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="11.0dp" android:layout_marginTop="5.0dp" android:layout_marginRight="33.0dp" android:layout_marginBottom="7.0dp" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+                        <TextView android:textSize="11.0dp" android:typeface="sans" android:textColor="#6a6a6a" android:id="@id/tv_comment" android:background="@drawable/hub_speech_bubble" android:paddingLeft="12.0dp" android:paddingTop="12.0dp" android:paddingRight="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="5.0dp" android:text="" android:singleLine="false" />
+                    </LinearLayout>
+                </RelativeLayout>
+            </LinearLayout>
+            <View android:background="#ffffff" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+            <LinearLayout android:gravity="center_vertical" android:background="@drawable/xml_subtitle_background" android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="21.0dp">
+                <TextView android:textSize="12.0dp" android:typeface="sans" android:textStyle="bold" android:textColor="#000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/HUB_MYINFO_EDIT_STATUS_BAR_1" android:shadowColor="#ffffff" android:shadowDx="0.0" android:shadowDy="2.0" android:shadowRadius="1.0" />
+            </LinearLayout>
+            <View android:background="#ffffff" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" />
+                <RelativeLayout android:background="@drawable/xml_cell_background" android:layout_width="match_parent" android:layout_height="49.0dp">
+                    <TextView android:id="@id/cellName" android:text="@string/HUB_MYINFO_TEXT_ACCOUNTNAME" style="@style/HubStyleMyInfoCellSubject" />
+                    <ImageView android:id="@id/cellDot" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/common_dots" android:layout_alignRight="@id/cellName" />
+                    <TextView android:id="@id/editText_username" android:layout_toRightOf="@id/cellDot" style="@style/HubStyleMyInfoCellDesc" />
+                </RelativeLayout>
+                <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" />
+                <RelativeLayout android:background="@drawable/xml_cell_background" android:clickable="true" android:layout_width="match_parent" android:layout_height="49.0dp" android:onClick="clickEditEmail">
+                    <TextView android:id="@id/cellName" android:text="@string/HUB_MYINFO_TEXT_EMAIL" style="@style/HubStyleMyInfoCellSubject" />
+                    <ImageView android:id="@id/cellDot" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/common_dots" android:layout_alignRight="@id/cellName" />
+                    <TextView android:id="@id/editText_email" android:layout_toRightOf="@id/cellDot" style="@style/HubStyleMyInfoCellDesc" />
+                </RelativeLayout>
+                <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" />
+                <RelativeLayout android:background="@drawable/xml_cell_background" android:clickable="true" android:layout_width="match_parent" android:layout_height="49.0dp" android:onClick="clickEditPhone">
+                    <TextView android:id="@id/cellName" android:text="@string/HUB_MYINFO_TEXT_PHONE" style="@style/HubStyleMyInfoCellSubject" />
+                    <ImageView android:id="@id/cellDot" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/common_dots" android:layout_alignRight="@id/cellName" />
+                    <TextView android:id="@id/editText_phonenumber" android:layout_toRightOf="@id/cellDot" style="@style/HubStyleMyInfoCellDesc" />
+                </RelativeLayout>
+                <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" />
+                <RelativeLayout android:background="@drawable/xml_cell_background" android:clickable="true" android:layout_width="match_parent" android:layout_height="49.0dp" android:onClick="clickEditRegion">
+                    <TextView android:id="@id/cellName" android:text="@string/HUB_MYINFO_TEXT_RESION" style="@style/HubStyleMyInfoCellSubject" />
+                    <ImageView android:id="@id/cellDot" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/common_dots" android:layout_alignRight="@id/cellName" />
+                    <ImageView android:id="@id/nationImage" android:layout_width="30.0dp" android:layout_height="20.0dp" android:layout_marginLeft="20.0dp" android:src="@drawable/black" android:scaleType="centerInside" android:layout_toRightOf="@id/cellDot" android:layout_centerInParent="true" />
+                    <TextView android:id="@id/editText_region" android:layout_toRightOf="@id/nationImage" style="@style/HubStyleMyInfoCellDesc" />
+                </RelativeLayout>
+                <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" />
+                <RelativeLayout android:background="@drawable/xml_cell_background" android:clickable="true" android:layout_width="match_parent" android:layout_height="49.0dp" android:onClick="clickEditBirthday">
+                    <TextView android:id="@id/cellName" android:text="@string/HUB_MYINFO_TEXT_BIRTHDAY" style="@style/HubStyleMyInfoCellSubject" />
+                    <ImageView android:id="@id/cellDot" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/common_dots" android:layout_alignRight="@id/cellName" />
+                    <TextView android:id="@id/editText_birthday" android:layout_toRightOf="@id/cellDot" style="@style/HubStyleMyInfoCellDesc" />
+                </RelativeLayout>
+                <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" />
+                <RelativeLayout android:background="@drawable/xml_cell_background" android:clickable="true" android:layout_width="match_parent" android:layout_height="49.0dp" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:onClick="clickEditPassword">
+                    <TextView android:id="@id/cellName" android:text="@string/HUB_MYINFO_TEXT_PASSWORD" style="@style/HubStyleMyInfoCellSubject" />
+                    <ImageView android:id="@id/cellDot" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/common_dots" android:layout_alignRight="@id/cellName" />
+                    <TextView android:id="@id/editText_password" android:text="00000000" android:layout_toRightOf="@id/cellDot" android:inputType="textPassword" style="@style/HubStyleMyInfoCellDesc" />
+                </RelativeLayout>
+                <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" />
+                <RelativeLayout android:id="@id/hub_myinfo_cell_gender" android:background="@drawable/xml_cell_background" android:clickable="true" android:layout_width="match_parent" android:layout_height="49.0dp" android:onClick="clickEditGender">
+                    <TextView android:id="@id/cellName" android:text="@string/HUB_MYINFO_TEXT_GENDER" style="@style/HubStyleMyInfoCellSubject" />
+                    <ImageView android:id="@id/cellDot" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/common_dots" android:layout_alignRight="@id/cellName" />
+                    <TextView android:id="@id/editText_gender" android:layout_toRightOf="@id/cellDot" style="@style/HubStyleMyInfoCellDesc" />
+                </RelativeLayout>
+                <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" />
+                <RelativeLayout android:background="@drawable/xml_cell_background" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="49.0dp" android:onClick="clickEditBloodtype">
+                    <TextView android:id="@id/cellName" android:text="@string/HUB_MYINFO_TEXT_BLOODTYPE" style="@style/HubStyleMyInfoCellSubject" />
+                    <ImageView android:id="@id/cellDot" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/common_dots" android:layout_alignRight="@id/cellName" />
+                    <TextView android:id="@id/editText_bloodtype" android:layout_toRightOf="@id/cellDot" style="@style/HubStyleMyInfoCellDesc" />
+                </RelativeLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/auth_myinfo_cells" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <RelativeLayout android:background="@drawable/xml_cell_background" android:clickable="true" android:layout_width="match_parent" android:layout_height="49.0dp" android:onClick="clickEditAuth">
+                        <TextView android:id="@id/cellName" android:text="@string/HUB_MYINFO_TEXT_AUTH" style="@style/HubStyleMyInfoCellSubject" />
+                        <ImageView android:id="@id/cellDot" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/common_dots" android:layout_alignRight="@id/cellName" />
+                        <TextView android:id="@id/editText_auth" android:layout_toRightOf="@id/cellDot" style="@style/HubStyleMyInfoCellDesc" />
+                    </RelativeLayout>
+                </LinearLayout>
+                <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:id="@id/hub_status_bar" layout="@layout/hub_status_bar" />
+        <RelativeLayout android:gravity="center_vertical" style="@style/HubStyleNavigationBar">
+            <TextView android:id="@id/navigationTitle" android:text="" style="@style/HubStyleNavigationBarTitleNew" />
+        </RelativeLayout>
+        <View android:background="#232323" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+        <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+    </LinearLayout>
+</FrameLayout>

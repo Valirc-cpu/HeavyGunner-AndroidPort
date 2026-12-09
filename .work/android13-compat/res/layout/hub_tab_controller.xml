@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TabHost android:id="@id/hubTabHost" android:background="#1f1f1f" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+        <RelativeLayout android:background="@color/HubPureBlack" android:layout_width="match_parent" android:layout_height="26.399994dp">
+            <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:layout_width="wrap_content" android:layout_height="13.0dp" android:layout_marginLeft="5.939972dp" android:src="@drawable/hub_logo" android:scaleType="fitStart" android:adjustViewBounds="true" />
+            </LinearLayout>
+            <LinearLayout android:gravity="right" android:background="@color/HubClear" android:clickable="true" android:layout_width="50.0dp" android:layout_height="match_parent" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:onClick="clickBtnHubClose">
+                <Button android:layout_gravity="right|center" android:id="@id/hubExitBtn" android:background="@drawable/xml_btn_close_x" android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginRight="7.919983dp" android:onClick="clickBtnHubClose" />
+            </LinearLayout>
+        </RelativeLayout>
+        <View android:background="#b9080d" android:layout_width="match_parent" android:layout_height="1.3199768dp" />
+        <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+        <FrameLayout android:id="@android:id/tabcontent" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+        <FrameLayout android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="46.0dp">
+            <LinearLayout android:layout_gravity="center_horizontal" android:background="@drawable/xml_tab_box" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="46.0dp" android:layout_marginLeft="13.0dp" android:layout_marginTop="0.0dp" android:layout_marginRight="13.0dp" android:layout_marginBottom="0.0dp">
+                <TabWidget android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@android:id/tabs" android:layout_width="match_parent" android:layout_height="46.0dp" android:layout_weight="0.0" />
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="13.0dp" android:layout_marginRight="13.0dp">
+                <ImageView android:id="@id/hub_effect_for_tab_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hub_tab_press" android:layout_weight="1.0" />
+                <ImageView android:id="@id/hub_effect_for_tab_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hub_tab_press" android:layout_weight="1.0" />
+                <ImageView android:id="@id/hub_effect_for_tab_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hub_tab_press" android:layout_weight="1.0" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+</TabHost>

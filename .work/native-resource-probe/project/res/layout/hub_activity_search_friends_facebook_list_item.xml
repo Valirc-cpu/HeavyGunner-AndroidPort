@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/fb_item_cell" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/fb_item_realCell" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="52.0dp">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/fb_item_icon" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="10.559998dp" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="10.559998dp" android:layout_toLeftOf="@id/fb_item_hub_item_buttons" android:layout_toRightOf="@id/fb_item_icon">
+            <TextView android:textSize="15.0dp" android:typeface="sans" android:textColor="@color/HubCellText" android:id="@id/fb_item_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="" android:singleLine="true" android:layout_alignParentTop="true" />
+            <TextView android:textSize="12.0dp" android:typeface="sans" android:textColor="@color/HubComment" android:layout_gravity="bottom" android:id="@id/fb_item_publisher" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:text="" android:singleLine="true" android:layout_alignParentBottom="true" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/fb_item_hub_item_buttons" android:focusable="false" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="10.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <com.com2us.hub.api.ui.ViewChanger android:id="@id/fb_item_btns_flipper" android:layout_width="wrap_content" android:layout_height="match_parent" android:measureAllChildren="false">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <ImageButton android:id="@id/fb_item_btn_deny" android:padding="5.0dp" android:focusable="false" android:duplicateParentState="false" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/hub_friend_delete" android:scaleType="centerInside" android:onClick="clickDenyToMe" style="@style/HubStyleButton" />
+                    <ImageButton android:id="@id/fb_item_btn_accept" android:padding="5.0dp" android:focusable="false" android:duplicateParentState="false" android:layout_width="34.0dp" android:layout_height="34.0dp" android:src="@drawable/hub_friend_add" android:scaleType="centerInside" android:onClick="clickAcceptToMe" style="@style/HubStyleButton" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <ImageButton android:id="@id/fb_item_btn_request" android:padding="5.0dp" android:focusable="false" android:duplicateParentState="false" android:layout_width="34.0dp" android:layout_height="34.0dp" android:src="@drawable/hub_friend_add" android:scaleType="centerInside" android:onClick="clickRequestToMe" style="@style/HubStyleButton" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <ImageButton android:id="@id/fb_item_btn_cancel" android:padding="5.0dp" android:focusable="false" android:duplicateParentState="false" android:layout_width="34.0dp" android:layout_height="34.0dp" android:src="@drawable/hub_friend_delete" android:scaleType="centerInside" android:onClick="clickCancelToMe" style="@style/HubStyleButton" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <TextView android:textSize="14.0dp" android:textColor="#02c902" android:gravity="center" android:layout_width="wrap_content" android:layout_height="22.0dp" android:text="ADDED" android:drawableLeft="@drawable/hub_friend_check" android:drawablePadding="3.0dp" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ERROR" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <ProgressBar android:id="@id/fb_item_navigationProgress" android:layout_width="25.0dp" android:layout_height="25.0dp" style="?android:attr/progressBarStyleSmall" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <Button android:id="@id/fb_item_btn_invite" android:focusable="false" android:duplicateParentState="false" android:layout_width="50.0dp" android:layout_height="35.0dp" android:text="INVITE" android:onClick="clickInviteToMe" style="@style/HubStyleButton" />
+                </LinearLayout>
+            </com.com2us.hub.api.ui.ViewChanger>
+        </LinearLayout>
+    </RelativeLayout>
+    <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+    <View android:background="#2a2a2a" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+</LinearLayout>

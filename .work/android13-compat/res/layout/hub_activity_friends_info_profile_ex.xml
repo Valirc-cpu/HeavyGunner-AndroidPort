@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/HubStyleCommon"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="72.379974dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/avartar_myinfo_cells" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+            <View android:background="#282828" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+            <RelativeLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:background="@drawable/xml_cell_background" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+                <ImageView android:id="@id/hub_iv_profile_avatar" android:layout_width="41.0dp" android:layout_height="41.0dp" android:layout_marginLeft="10.559998dp" android:layout_marginTop="10.559998dp" android:layout_marginRight="10.559998dp" android:src="@drawable/state_games_gameicon_onload" android:layout_alignParentLeft="true" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="50.0dp" android:layout_toLeftOf="@id/imageView1" android:layout_toRightOf="@id/hub_iv_profile_avatar">
+                    <TextView android:textSize="17.299988dp" android:typeface="sans" android:textColor="@color/HubPureWhite" android:id="@id/hub_tv_profile_username" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="25.0dp" android:layout_marginTop="16.0dp" android:text="" android:singleLine="true" android:layout_alignParentTop="true" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="0.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="0.0dp" android:layout_marginBottom="0.0dp" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+                        <TextView android:textSize="11.0dp" android:typeface="sans" android:textColor="#6a6a6a" android:id="@id/hub_tv_profile_comment" android:background="@drawable/hub_speech_bubble" android:paddingLeft="12.0dp" android:paddingTop="12.0dp" android:paddingRight="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:singleLine="false" android:layout_alignParentBottom="true" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="70.0dp" android:layout_marginRight="12.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                    <ImageView android:id="@id/hub_iv_profile_gender" android:layout_width="32.0dp" android:layout_height="32.0dp" android:scaleType="fitCenter" />
+                    <ImageView android:id="@id/hub_iv_profile_bloodtype" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:scaleType="fitCenter" />
+                    <ImageView android:id="@id/hub_iv_profile_country" android:padding="5.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:scaleType="fitCenter" />
+                    <ImageView android:id="@id/hub_iv_profile_status" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:scaleType="fitCenter" />
+                </LinearLayout>
+            </RelativeLayout>
+            <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+            <View android:background="#282828" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/hub_user_profile_btn_container" android:layout_width="wrap_content" android:layout_height="0.0dp">	Custom
+				Button
+</LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <android.support.v4.view.ViewPager android:id="@id/hub_viewpager_profile" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="-25.0dp">
+                <android.support.v4.view.PagerTitleStrip android:textAppearance="@style/HubPagerTitleStripText" android:layout_gravity="top" android:id="@id/hub_pagertitlestrip_profile" android:background="@drawable/xml_subtitle_background" android:paddingTop="3.0dp" android:paddingBottom="3.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </android.support.v4.view.ViewPager>
+            <ImageView android:layout_gravity="center_horizontal" android:paddingTop="25.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hub_icon_pagerview" />
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:id="@id/hub_status_bar" layout="@layout/hub_status_bar" />
+        <RelativeLayout android:gravity="center_vertical" style="@style/HubStyleNavigationBar">
+            <TextView android:id="@id/navigationTitle" android:text="" style="@style/HubStyleNavigationBarTitleNew" />
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                <com.com2us.hub.api.ui.ViewChanger android:id="@id/hub_friend_btn_flipper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp">
+                    <ProgressBar android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="5.0dp" android:layout_centerHorizontal="true" android:layout_centerVertical="true" style="?android:attr/progressBarStyleSmall" />
+                    <ImageButton android:id="@id/hub_btn_add_friend" android:padding="5.0dp" android:focusable="false" android:visibility="gone" android:layout_width="34.0dp" android:layout_height="34.0dp" android:src="@drawable/hub_friend_add" android:scaleType="centerInside" style="@style/HubStyleButton" />
+                    <ImageButton android:id="@id/hub_btn_delete_friend" android:padding="5.0dp" android:focusable="false" android:visibility="gone" android:layout_width="34.0dp" android:layout_height="34.0dp" android:src="@drawable/hub_friend_delete" android:scaleType="centerInside" style="@style/HubStyleButton" />
+                    <View android:layout_width="0.0dp" android:layout_height="0.0dp" />
+                </com.com2us.hub.api.ui.ViewChanger>
+            </LinearLayout>
+        </RelativeLayout>
+        <View android:background="#232323" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+        <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/HubStyleCommon"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:paddingTop="44.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:background="#ffffff" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+            <LinearLayout android:gravity="center_vertical" android:background="@drawable/xml_subtitle_background" android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="21.0dp">
+                <TextView android:textSize="12.0dp" android:typeface="sans" android:textStyle="bold" android:textColor="#000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/HUB_HOME_STATUS_BAR_1" android:shadowColor="#ffffff" android:shadowDx="0.0" android:shadowDy="2.0" android:shadowRadius="1.0" />
+            </LinearLayout>
+            <View android:background="#ffffff" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+            <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+            <View android:background="#282828" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="82.0dp" android:layout_marginLeft="10.559998dp" android:layout_marginRight="10.559998dp">
+                <Button android:layout_width="match_parent" android:layout_height="33.0dp" android:text="@string/HUB_BTN_JOIN" android:layout_weight="1.0" android:onClick="clickBtnJoin" style="@style/HubStyleButton" />
+                <View android:background="@color/HubClear" android:layout_width="9.0dp" android:layout_height="match_parent" />
+                <Button android:layout_width="match_parent" android:layout_height="33.0dp" android:text="@string/HUB_BTN_LOGIN" android:layout_weight="1.0" android:onClick="clickBtnLogin" style="@style/HubStyleButton" />
+            </LinearLayout>
+            <View android:background="#393939" android:layout_width="match_parent" android:layout_height="1.3199768dp" />
+            <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" android:layout_marginBottom="10.0dp" />
+            <View android:background="@color/HubClear" android:layout_width="match_parent" android:layout_height="16.5dp" />
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.559998dp" android:layout_marginRight="10.559998dp">
+                <TextView android:textSize="13.0dp" android:textColor="#999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="0.0dp" android:text="@string/HUB_MAINUI_TEXT01" />
+                <TextView android:textSize="13.0dp" android:textColor="#999999" android:autoLink="email" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="13.0dp" android:text="@string/HUB_EMAIL" />
+                <TextView android:textSize="10.5dp" android:textColor="#999999" android:gravity="left" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/HUB_MAINUI_TEXT02" />
+                <TextView android:textSize="15.0dp" android:textColor="#999999" android:gravity="center" android:layout_width="wrap_content" android:layout_height="20.0dp" android:text="------" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+                    <ImageView android:layout_gravity="top" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginTop="2.0dp" android:src="@drawable/home_people" android:scaleType="centerInside" />
+                    <TextView android:textSize="10.5dp" android:textColor="#999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/HUB_MAINUI_TEXT03" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+                    <ImageView android:layout_gravity="top" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginTop="2.0dp" android:src="@drawable/home_game" android:scaleType="centerInside" />
+                    <TextView android:textSize="10.5dp" android:textColor="#999999" android:gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/HUB_MAINUI_TEXT04" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+                    <ImageView android:layout_gravity="top" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginTop="2.0dp" android:src="@drawable/home_leaderboard" android:scaleType="centerInside" />
+                    <TextView android:textSize="10.5dp" android:textColor="#999999" android:gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/HUB_MAINUI_TEXT05" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+                    <ImageView android:layout_gravity="top" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginTop="2.0dp" android:src="@drawable/home_earth" android:scaleType="centerInside" />
+                    <TextView android:textSize="10.5dp" android:textColor="#999999" android:gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/HUB_MAINUI_TEXT06" />
+                </LinearLayout>
+            </LinearLayout>
+            <View android:background="@color/HubClear" android:layout_width="match_parent" android:layout_height="10.0dp" />
+            <TextView android:textSize="10.0dp" android:typeface="sans" android:textStyle="bold" android:textColor="#565656" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+            <View android:background="@color/HubClear" android:layout_width="match_parent" android:layout_height="10.0dp" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:gravity="center_vertical" style="@style/HubStyleNavigationBar">
+            <TextView android:text="@string/HUB_HOME_TITLE" style="@style/HubStyleNavigationBarTitle" />
+            <ProgressBar android:id="@id/navigationProgress" android:visibility="invisible" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginRight="10.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="?android:attr/progressBarStyleSmall" />
+        </RelativeLayout>
+        <View android:background="#232323" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+        <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+    </LinearLayout>
+</FrameLayout>

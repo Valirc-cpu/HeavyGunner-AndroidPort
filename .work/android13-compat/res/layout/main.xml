@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <android.opengl.GLSurfaceView android:id="@id/glsurfaceview" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/InputContainer" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/hideDefaultInputContainer" android:paddingTop="60.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="50.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:gravity="center" android:id="@id/InputInfoText" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <EditText android:id="@id/userinput" android:layout_width="match_parent" android:layout_height="55.0dp" android:scrollHorizontally="true" android:inputType="textShortMessage" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <Button android:id="@id/cancel" android:layout_width="110.0dp" android:layout_height="55.0dp" android:text="@string/Cancel" />
+                <Button android:id="@id/enter" android:layout_width="110.0dp" android:layout_height="55.0dp" android:text="@string/Enter" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <View android:id="@id/Skin_for_CENTER_TOP" android:background="@drawable/defaultskin_top" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" />
+    <View android:id="@id/Skin_for_CENTER_BOTTOM" android:background="@drawable/defaultskin_bottom" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    <View android:id="@id/Skin_for_CENTER_LEFT" android:background="@drawable/defaultskin_left" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_alignParentLeft="true" />
+    <View android:id="@id/Skin_for_CENTER_RIGHT" android:background="@drawable/defaultskin_right" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_alignParentRight="true" />
+    <ImageView android:id="@id/image_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    <RelativeLayout android:id="@id/ProgressStatus" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp">
+        <ProgressBar android:id="@id/progress_bar" android:layout_width="match_parent" android:layout_height="8.0dp" android:max="100" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?android:attr/progressBarStyleHorizontal" />
+        <TextView android:id="@id/progress_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/progress_bar" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <Button android:gravity="center" android:id="@id/DView_Exit_Btn" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="50.0dp" android:layout_marginTop="5.0dp" android:text="Exit" android:layout_alignParentRight="true" />
+    <TextView android:id="@id/status_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ImageButton android:id="@id/com2ushubbutton" style="@style/HubIcon" />
+    <LinearLayout android:id="@id/AutoLogin_Container" style="@style/HubNotificationBar">
+        <ImageView android:id="@id/AutoLogin_Logo" style="@style/HubNotificationBar_ImageView" />
+        <View android:background="#000000" android:layout_width="0.8000001dp" android:layout_height="match_parent" android:layout_marginBottom="1.5dp" />
+        <View android:background="#737373" android:layout_width="0.8000001dp" android:layout_height="match_parent" android:layout_marginBottom="1.5dp" />
+        <LinearLayout style="@style/HubNotificationBar_LinearLayout">
+            <TextView android:textSize="14.519989dp" android:typeface="sans" android:textStyle="bold" android:textColor="@color/HubPureWhite" android:id="@id/AutoLogin_Username" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-2.0dp" />
+            <TextView android:textSize="11.0dp" android:typeface="sans" android:textColor="#e11117" android:id="@id/AutoLogin_Welcome" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="@string/HUB_TEXT_WELCOMEBACK" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

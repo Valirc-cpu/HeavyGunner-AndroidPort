@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/HubStyleCommon"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.com2us.hub.api.ui.ViewChanger android:id="@id/hub_fb_friendtype_flipper" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="92.0dp">
+            <ImageView android:layout_width="142.0dp" android:layout_height="106.0dp" android:src="@drawable/hub_icon_for_logout" android:scaleType="fitStart" />
+            <TextView android:textSize="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:text="@string/HUB_FRIENDS_LOGOUT_MSG" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <android.support.v4.view.ViewPager android:id="@id/hub_fb_viewpager_friends" android:paddingTop="70.399994dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="-25.0dp">
+                <android.support.v4.view.PagerTitleStrip android:textAppearance="@style/HubPagerTitleStripText" android:layout_gravity="top" android:id="@id/hub_fb_pagertitlestrip_friends" android:background="@drawable/xml_subtitle_background" android:paddingTop="3.0dp" android:paddingBottom="3.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </android.support.v4.view.ViewPager>
+            <ImageView android:layout_gravity="center_horizontal" android:paddingTop="96.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hub_icon_pagerview" />
+        </FrameLayout>
+    </com.com2us.hub.api.ui.ViewChanger>
+    <LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:id="@id/hub_status_bar" layout="@layout/hub_status_bar" /> -->
+
+        <RelativeLayout android:gravity="center_vertical" style="@style/HubStyleNavigationBar">
+            <TextView android:text="@string/HUB_FINDFRIENDS_MENU_FACEBOOK" style="@style/HubStyleNavigationBarTitleNew" />
+            <com.com2us.hub.facebook.LoginButton android:id="@id/hub_fb_btn_login" android:background="@drawable/xml_actionbar_button_background" android:paddingLeft="7.0dp" android:paddingRight="7.0dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="32.0dp" android:layout_marginRight="6.5999756dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:onClick="clickFindFriends" style="@style/HubStyleButton" />
+        </RelativeLayout>
+        <View android:background="#232323" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+        <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+    </LinearLayout>
+</FrameLayout>

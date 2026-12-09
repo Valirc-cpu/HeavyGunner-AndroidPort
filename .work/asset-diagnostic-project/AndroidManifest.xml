@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:installLocation="auto" package="com.com2us.HG">
+    <uses-sdk android:minSdkVersion="7" android:targetSdkVersion="22"/>
+    <application android:debuggable="false" android:icon="@drawable/icon" android:label="@string/app_name">
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/app_name" android:launchMode="singleTop" android:name=".MainActivityGoogle" android:screenOrientation="landscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="locale|keyboardHidden|orientation" android:label="3" android:name="com.com2us.hub.activity.TabController" android:screenOrientation="behind" android:theme="@style/HubTheme" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityGroupHome" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityHome" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityJoin" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityJoinAdditional" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityLogin" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityMyInfo" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityMyInfoEx" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityAccountEditEmail"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityAccountEditPhone" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityAccountEditRegion" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityAccountEditPassword" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityAccountEditBirthday" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityAccountEditGender" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityAccountEditAuth" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityAccountEditBloodtype" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityAccountEditPubavatar" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityAccountEditComment" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityGroupFriends" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityFriends" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityFriendsEx" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityFriendsGameOfMine" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityFriendsOtherOfMine" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivitySearchFriends" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityFriendsInfoProfile" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityFriendsInfoProfileEx" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityFriendsInfoProfileMoreFriends" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityFriendsInfoProfileMoreGames" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityFriendsInfoGame" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityGroupGames" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityGames" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityGamesWebView" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityGamesDesc" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivitySearchFriendsHub" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivitySearchFriendsDevice" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivitySearchFriendsDeviceEx" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivitySearchFriendsInvite" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivitySearchFriendsGoogle" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.com2us.hub.activity.ActivitySearchFriendsFacebook" android:theme="@style/HubTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="success" android:scheme="fbconnect"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.com2us.hub.activity.ActivitySearchFriendsTwitter" android:theme="@style/HubTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="twitter" android:scheme="com2ushub"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityImageViewer" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityDirectMessage" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityDirectMessageWrite" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityMyInfoEdit" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.ActivityCommonWebView" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.com2us.hub.activity.TabControllerEx" android:theme="@style/HubTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.cooliris.media.CropImage"/>
+        <activity android:launchMode="singleInstance" android:name="com.com2us.module.push.ShowMsgActivity" android:theme="@android:style/Theme.Translucent"/>
+        <activity android:launchMode="singleInstance" android:name="com.com2us.module.push.NotificationMessage" android:theme="@android:style/Theme.Translucent"/>
+        <activity android:launchMode="singleInstance" android:name="com.com2us.module.push.PushWakeLock" android:theme="@android:style/Theme.Translucent"/>
+        <receiver android:name="com.com2us.module.push.LocalPushReceiver" android:process=":remote"/>
+        <receiver android:name="com.com2us.module.push.DeviceStatusReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <category android:name="com.com2us.HG"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.google.android.gcm.GCMBroadcastReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+                <action android:name="com.google.android.c2dm.intent.REGISTRATION"/>
+                <category android:name="com.com2us.HG"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.com2us.module.push.GCMIntentService"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.com2us.module.activeuser.useragree.AgreementUIActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <receiver android:exported="true" android:name="com.com2us.module.activeuser.downloadcheck.InstallReceiver">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER"/>
+            </intent-filter>
+        </receiver>
+    </application>
+    <supports-screens android:largeScreens="true" android:normalScreens="true" android:smallScreens="true" android:xlargeScreens="true"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.UPDATE_DEVICE_STATS"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <permission android:name="com.com2us.HG.permission.C2D_MESSAGE" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.com2us.HG.permission.C2D_MESSAGE"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+</manifest>

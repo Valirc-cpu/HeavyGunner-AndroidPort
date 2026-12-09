@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/HubStyleCommon"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:paddingTop="72.379974dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:background="#ffffff" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+            <LinearLayout android:gravity="center_vertical" android:background="@drawable/xml_subtitle_background" android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="21.0dp">
+                <TextView android:textSize="12.0dp" android:typeface="sans" android:textStyle="bold" android:textColor="#000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/HUB_ACCOUNTEDIT_PHONE_STATUS_BAR_1" android:shadowColor="#ffffff" android:shadowDx="0.0" android:shadowDy="2.0" android:shadowRadius="1.0" />
+            </LinearLayout>
+            <View android:background="#ffffff" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+                <View android:background="#282828" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+                <RelativeLayout android:background="@drawable/xml_cell_background" android:clickable="false" android:layout_width="match_parent" android:layout_height="49.0dp">
+                    <TextView android:textSize="12.0dp" android:typeface="sans" android:textColor="#ffffff" android:id="@id/cellName" android:paddingLeft="10.0dp" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/HUB_ACCOUNTEDIT_PHONE_SUB_1" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                    <ImageView android:id="@id/cellDot" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/common_dots" android:layout_alignRight="@id/cellName" />
+                    <EditText android:textSize="12.0dp" android:typeface="sans" android:textColor="#999999" android:id="@id/editText_phone" android:background="@color/HubClear" android:paddingLeft="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:hint="@string/HUB_ACCOUNTEDIT_PHONE_HINT_1" android:singleLine="true" android:layout_toRightOf="@id/cellDot" android:layout_centerVertical="true" android:inputType="phone" />
+                </RelativeLayout>
+                <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+                <View android:background="#282828" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:id="@id/hub_status_bar" layout="@layout/hub_status_bar" />
+        <RelativeLayout android:gravity="center_vertical" style="@style/HubStyleNavigationBar">
+            <TextView android:id="@id/navigationTitle" android:text="@string/HUB_ACCOUNTEDIT_PHONE_TITLE" style="@style/HubStyleNavigationBarTitleNew" />
+            <Button android:textSize="13.0dp" android:typeface="sans" android:textStyle="bold" android:textColor="@color/hub_xml_btn_text" android:background="@drawable/xml_button_save" android:focusable="true" android:clickable="true" android:layout_width="60.0dp" android:layout_height="36.0dp" android:layout_marginRight="6.5999756dp" android:text="@string/HUB_ACCOUNTEDIT_BTN_SAVE" android:singleLine="true" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:onClick="clickBtnSave" />
+        </RelativeLayout>
+        <View android:background="#232323" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+        <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+    </LinearLayout>
+</FrameLayout>

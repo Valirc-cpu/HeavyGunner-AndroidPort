@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dp" android:textColor="@color/HubPureWhite" android:id="@id/textView_policy_username" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="gamer's username" android:singleLine="true" />
+    <TextView android:textSize="14.0dp" android:textColor="@color/HubPureWhite" android:id="@id/textView_policy_email" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="gameremail@gmail.com" android:singleLine="true" />
+</LinearLayout>

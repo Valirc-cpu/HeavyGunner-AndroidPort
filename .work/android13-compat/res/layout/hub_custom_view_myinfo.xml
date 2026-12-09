@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:gravity="top" android:layout_gravity="top" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/HubStyleCommon"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:background="@drawable/xml_cell_background" android:clickable="true" android:layout_width="match_parent" android:layout_height="52.0dp" android:onClick="clickGotoClub">
+            <ImageView android:id="@id/hub_icon_club" android:paddingLeft="18.0dp" android:layout_width="40.0dp" android:layout_height="wrap_content" android:src="@drawable/hub_icon_club" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="17.0dp" android:typeface="sans" android:textColor="@color/HubPureWhite" android:paddingLeft="18.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/HUB_MYINFO_CLUB_LINK" android:singleLine="true" android:layout_toRightOf="@id/hub_icon_club" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" />
+        <RelativeLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:background="@drawable/xml_cell_background" android:clickable="true" android:layout_width="match_parent" android:layout_height="52.0dp" android:onClick="clickGotoWall">
+            <ImageView android:id="@id/hub_icon_wall" android:paddingLeft="18.0dp" android:layout_width="40.0dp" android:layout_height="wrap_content" android:src="@drawable/hub_icon_wall" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="17.0dp" android:typeface="sans" android:textColor="@color/HubPureWhite" android:paddingLeft="18.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/HUB_MYINFO_WALL_LINK" android:singleLine="true" android:layout_toRightOf="@id/hub_icon_wall" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" />
+        <View android:layout_width="match_parent" android:layout_height="150.0dp" />
+        <Button android:layout_width="match_parent" android:layout_height="31.0dp" android:layout_marginLeft="14.0dp" android:layout_marginRight="14.0dp" android:text="@string/HUB_MYINFO_BTN_LOGOUT" android:onClick="clickBtnLogout" style="@style/HubStyleButton" />
+        <View android:layout_width="match_parent" android:layout_height="10.0dp" />
+        <LinearLayout android:gravity="right" android:paddingRight="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="4.0dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="v" style="@style/HubVersion" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

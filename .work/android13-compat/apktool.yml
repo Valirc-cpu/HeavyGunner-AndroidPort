@@ -1,0 +1,45 @@
+version: 3.0.3
+apkFileName: 00734-HeavyGunner3D-v1.0.8.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 7
+  targetSdkVersion: 22
+versionInfo:
+  versionCode: 9
+  versionName: 1.0.8
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- jpg
+- png
+- assets/common/game_res_kor/Bullet_Hit_Long
+- assets/common/game_res_kor/Chaser_Shot_L
+- assets/common/game_res_kor/Chaser_Shot_R
+- assets/common/game_res_kor/Danger_Alert
+- assets/common/game_res_kor/EFFECT_gun06_smoke01.peft
+- assets/common/game_res_kor/Explosion_Big
+- assets/common/game_res_kor/Menuover
+- assets/common/game_res_kor/Missile_Launcher_Shot_L
+- assets/common/game_res_kor/Missile_Launcher_Shot_R
+- assets/common/game_res_kor/MissionComplete
+- assets/common/game_res_kor/ReloadLMG
+- assets/common/game_res_kor/Reload_Touch
+- assets/common/game_res_kor/Shield_Regeneration
+- assets/common/game_res_kor/Shower_Shot_L
+- assets/common/game_res_kor/Shower_Shot_R
+- assets/common/game_res_kor/Thunderbolt_Hit
+- assets/common/game_res_kor/Thundrbolt_Shot
+- assets/common/game_res_kor/UI_Cancel
+- assets/common/game_res_kor/UI_Warning
+- assets/common/game_res_kor/Weapon_Attaching
+- assets/common/game_res_kor/bgm_1_body
+- assets/common/game_res_kor/bgm_1_head
+- assets/common/game_res_kor/bgm_2
+- assets/common/game_res_kor/bgm_3_body
+- assets/common/game_res_kor/bgm_3_head
+- assets/common/game_res_kor/bgm_4_body
+- assets/common/game_res_kor/bgm_5
+- assets/common/game_res_kor/title_tail

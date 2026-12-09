@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@color/HubPureBlack" android:layout_width="match_parent" android:layout_height="26.399994dp">
+        <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <ImageView android:layout_width="wrap_content" android:layout_height="13.0dp" android:layout_marginLeft="5.939972dp" android:src="@drawable/hub_logo" android:scaleType="fitStart" android:adjustViewBounds="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="right" android:background="@color/HubClear" android:visibility="gone" android:clickable="true" android:layout_width="50.0dp" android:layout_height="match_parent" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:onClick="clickBtnHubClose">
+            <Button android:layout_gravity="right|center" android:id="@id/hubExitBtn" android:background="@drawable/xml_btn_close_x" android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginRight="7.919983dp" android:onClick="clickBtnHubClose" />
+        </LinearLayout>
+    </RelativeLayout>
+    <View android:background="#b9080d" android:layout_width="match_parent" android:layout_height="1.3199768dp" />
+    <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+</LinearLayout>

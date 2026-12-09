@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/HubStyleCommon"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingTop="72.379974dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:background="#353535" android:layout_width="match_parent" android:layout_height="43.0dp">
+            <EditText android:id="@id/editText_email" android:layout_width="match_parent" android:layout_height="27.0dp" android:layout_marginLeft="8.0dp" android:layout_marginRight="70.0dp" android:text="" android:hint="@string/HUB_FINDFRIENDS_INVITE_FRIENDS_HINT" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:inputType="text" android:imeOptions="actionSearch" style="@style/HubStyleEditText" />
+            <Button android:layout_width="56.0dp" android:layout_height="26.0dp" android:layout_marginRight="7.0dp" android:text="@string/HUB_FINDFRIENDS_INVITE_FRIENDS_INVITE_BTN" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:onClick="clickInvite" style="@style/HubStyleButton" />
+        </RelativeLayout>
+        <View android:background="#232323" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+        <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:id="@id/hub_status_bar" layout="@layout/hub_status_bar" />
+        <RelativeLayout android:gravity="center_vertical" style="@style/HubStyleNavigationBar">
+            <TextView android:text="@string/HUB_FINDFRIENDS_MENU_INVITE_FRIENDS" style="@style/HubStyleNavigationBarTitleNew" />
+            <ImageView android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/hub_find_icon_mail" android:scaleType="fitXY" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:background="#232323" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+        <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+    </LinearLayout>
+</FrameLayout>

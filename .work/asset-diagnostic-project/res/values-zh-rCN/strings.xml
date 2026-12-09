@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="HUB_NETWORK_LOADING">载入中…请稍等</string>
+    <string name="HUB_LIST_MORE_CELL">查看更多</string>
+    <string name="HUB_TEXT_WELCOME">欢迎</string>
+    <string name="HUB_TEXT_WELCOMEBACK">欢迎归来</string>
+    <string name="HUB_ERRORMSG_NETWORK_OFFLINE">服务器繁忙，请稍候再试。</string>
+    <string name="HUB_ERRORMSG_NETWORK_UNKNOWNHOST">服务器繁忙，请稍候再试。</string>
+    <string name="HUB_ERRORMSG_NETWORK_TIMEOUT">服务器繁忙，请稍候再试。</string>
+    <string name="HUB_HOME_TITLE">欢迎</string>
+    <string name="HUB_HOME_STATUS_BAR_1">欢迎归来</string>
+    <string name="HUB_BTN_JOIN">注册</string>
+    <string name="HUB_BTN_LOGIN">登录</string>
+    <string name="HUB_MAINUI_TEXT01">咨询</string>
+    <string name="HUB_EMAIL">info@com2us.cn</string>
+    <string name="HUB_MAINUI_TEXT02">Com2uS Hub是一种全方位手机游戏社交平台，您可以在这里和全球的朋友一起尽情体验探讨我们精心打造的游戏和应用。您的满意就是我们的追求！</string>
+    <string name="HUB_MAINUI_TEXT03">来看看您的好友都正在PK中的游戏吧。</string>
+    <string name="HUB_MAINUI_TEXT04">多种精彩的活动等着你来参加，不要错过喔！</string>
+    <string name="HUB_MAINUI_TEXT05">与朋友们一决高下吧。</string>
+    <string name="HUB_MAINUI_TEXT06">与来自全世界的玩家一起尽情游戏吧。</string>
+    <string name="HUB_LOGIN_TITLE">欢迎</string>
+    <string name="HUB_LOGIN_STATUS_BAR_1">登录Com2uS Hub</string>
+    <string name="HUB_LOGIN_BTN_LOGIN">登录</string>
+    <string name="HUB_LOGIN_TEXT_JOIN_TO_USED">请加入Com2uS Hub~</string>
+    <string name="HUB_LOGIN_LINK_FORGETPASSWORD">忘记密码</string>
+    <string name="HUB_LOGIN_HINT_ID">用户名/邮箱</string>
+    <string name="HUB_LOGIN_HINT_PW">密码</string>
+    <string name="HUB_ERRORMSG_LOGIN_CORRECTLY">请输入正确的邮箱/用户名或密码。</string>
+    <string name="HUB_MYINFO_EDIT_STATUS_BAR_1">我的信息</string>
+    <string name="HUB_MYINFO_STATUS_BAR_1">前往</string>
+    <string name="HUB_MYINFO_STATUS_BAR_2">最近</string>
+    <string name="HUB_MYINFO_STATUS_BAR_3">%s的好友</string>
+    <string name="HUB_MYINFO_TEXT_ACCOUNTNAME">用户名</string>
+    <string name="HUB_MYINFO_TEXT_EMAIL">邮箱地址</string>
+    <string name="HUB_MYINFO_TEXT_PHONE">电话</string>
+    <string name="HUB_MYINFO_TEXT_RESION">国家及地区</string>
+    <string name="HUB_MYINFO_TEXT_PASSWORD">密码</string>
+    <string name="HUB_MYINFO_TEXT_BIRTHDAY">生日</string>
+    <string name="HUB_MYINFO_TEXT_GENDER">性别</string>
+    <string name="HUB_MYINFO_TEXT_BLOODTYPE">血型</string>
+    <string name="HUB_MYINFO_TEXT_AUTH">隐私设置</string>
+    <string name="HUB_MYINFO_BTN_LOGOUT">注销</string>
+    <string name="HUB_MYINFO_TEXT_PRIVATE_AVATAR">个人头像</string>
+    <string name="HUB_MYINFO_TEXT_PRIVATE_AVATAR_DESC">仅好友查看的图片</string>
+    <string name="HUB_MYINFO_TEXT_PUBLIC_AVATAR">选择你的头像吧</string>
+    <string name="HUB_MYINFO_TEXT_PUBLIC_AVATAR_DESC">设置你的个性头像吧</string>
+    <string name="HUB_MYINFO_TEXT_AUTH_EVERYONE">任何人可见</string>
+    <string name="HUB_MYINFO_TEXT_AUTH_FRIENDONLY">仅好友可见</string>
+    <string name="HUB_MYINFO_TEXT_AUTH_NONE">仅自己可见</string>
+    <string name="HUB_MYINFO_TEXT_BLOODTYPE_A">A</string>
+    <string name="HUB_MYINFO_TEXT_BLOODTYPE_B">B</string>
+    <string name="HUB_MYINFO_TEXT_BLOODTYPE_AB">AB</string>
+    <string name="HUB_MYINFO_TEXT_BLOODTYPE_O">O</string>
+    <string name="HUB_MYINFO_TEXT_BLOODTYPE_NONE">未选择</string>
+    <string name="HUB_MYINFO_TEXT_SELECT_PRIVATE">选择个人头像</string>
+    <string name="HUB_MYINFO_TEXT_SELECT_PUBLIC">选择公开的头像</string>
+    <string name="HUB_MYINFO_TEXT_TAKE_A_PHOTO">照相</string>
+    <string name="HUB_MYINFO_TEXT_TAKE_A_GALLERY">选择照片</string>
+    <string name="HUB_MYINFO_TEXT_USE_PUBLIC">使用公开头像</string>
+    <string name="HUB_MYINFO_TEXT_SELECT_CHARACTER">在游戏角色中选择</string>
+    <string name="HUB_MYINFO_TEXT_USE_CANCEL">取消</string>
+    <string name="HUB_MYINFO_TEXT_NOT_PUBLIC_AVARTAR_URL">该角色无法使用。</string>
+    <string name="HUB_MYINFO_GAMES_LIST_NO_EXIST">暂无</string>
+    <string name="HUB_MYINFO_FRIENDS_LIST_NO_EXIST">没有添加好友</string>
+    <string name="HUB_MYINFO_CLUB_LINK">连接游戏俱乐部</string>
+    <string name="HUB_MYINFO_WALL_LINK">返回我的空间</string>
+    <string name="HUB_FRIENDS_TITLE">好友</string>
+    <string name="HUB_FRIENDS_TAB_FRIENDS">好友</string>
+    <string name="HUB_FRIENDS_TAB_REQUESTS">添加好友</string>
+    <string name="HUB_FRIENDS_LOGOUT_MSG">查看好友列表，请先登录。</string>
+    <string name="HUB_FRIENDS_STATUS_BAR_1">正在玩%s的朋友</string>
+    <string name="HUB_FRIENDS_STATUS_BAR_1_FOR_NULL">这款游戏</string>
+    <string name="HUB_FRIENDS_STATUS_BAR_2">其他好友</string>
+    <string name="HUB_FRIENDS_STATUS_BAR_3">好友请求</string>
+    <string name="HUB_FRIENDS_STATUS_BAR_4">已发送好友申请</string>
+    <string name="HUB_FRIENDS_NOT_EXIST">没有添加好友</string>
+    <string name="HUB_FRIENDS_NO_REQUEST_FROM_OTHER_TO_YOU">没有好友请求，请点击左上角“+”按钮，添加好友。</string>
+    <string name="HUB_FRIENDS_NO_REQUEST_FROM_YOU_TO_OHTER">目前没有申请中的好友</string>
+    <string name="HUB_FRIENDS_INFO_PROFILE_REQUEST_FRIEND_SUCCESS">您的好友添加请求已发送成功，正在等待对方确认。</string>
+    <string name="HUB_FRIENDS_INFO_PROFILE_REQUEST_FRIEND_FAIL">对方拒绝了您的好友添加请求。</string>
+    <string name="HUB_FRIENDS_INFO_PROFILE_REQUEST_FRIEND_ALREADY_FROM_YOU_TO_ME">对方接受了您的好友添加请求。</string>
+    <string name="HUB_FRIENDS_INFO_PROFILE_REQUEST_FRIEND_ALREADY_FROM_ME_TO_YOU">您已经向对方发送过好友添加请求。</string>
+    <string name="HUB_FRIENDS_INFO_PROFILE_DELETE_FRIEND_SUCCESS">成功添加该好友。</string>
+    <string name="HUB_FRIENDS_INFO_PROFILE_DELETE_FRIEND_FAIL">添加好友失败。</string>
+    <string name="HUB_FRIENDS_INFO_UPDATE_SUCCESS">好友关系修改成功。</string>
+    <string name="HUB_FRIENDS_INFO_UPDATE_FAIL">好友关系修改失败。</string>
+    <string name="HUB_SEARCH_FRIENDS_INVITE_NO_MATCH">没有找到符合条件的用户</string>
+    <string name="HUB_GAMES_STATUS_BAR_1">游戏</string>
+    <string name="HUB_GAMES_TEXT_ALL">全部</string>
+    <string name="HUB_GAMES_TEXT_PAID">付费</string>
+    <string name="HUB_GAMES_TEXT_FREE">免费</string>
+    <string name="HUB_JOIN_TITLE">注册</string>
+    <string name="HUB_JOIN_TEXT_EMAIL">邮箱地址</string>
+    <string name="HUB_JOIN_TEXT_PASSWORD">密码</string>
+    <string name="HUB_JOIN_TEXT_ACCOUNTNAME">用户名</string>
+    <string name="HUB_JOIN_TEXT_AGE">年龄</string>
+    <string name="HUB_JOIN_TEXT_USERS_YOUNGER_THAN">: 13岁以下的用户必须在获得监护人的同意之后进行注册。</string>
+    <string name="HUB_JOIN_TEXT_UP">13+</string>
+    <string name="HUB_JOIN_TEXT_DOWN">1 – 13</string>
+    <string name="HUB_JOIN_NOTICE_SUBJECT">通知</string>
+    <string name="HUB_JOIN_NOTICE_CONTENTS">因为某些原因，无法再使用您的邮箱地址时，可以利用这些信息重置密码。</string>
+    <string name="HUB_JOIN_MODAL_PRIVACY_TITLE">监护人的同意</string>
+    <string name="HUB_JOIN_MODAL_PRIVACY_YES">是</string>
+    <string name="HUB_JOIN_MODAL_PRIVACY_NO">否</string>
+    <string name="HUB_JOIN_MODAL_PRIVACY_CONTENTS">13岁以下的用户必须在获得监护人的同意之后进行注册。您是否已获得监护人的同意？</string>
+    <string name="HUB_JOIN_BTN_JOINCONFIRM">同意条款后注册</string>
+    <string name="HUB_JOIN_LINK_POLICY">使用协议</string>
+    <string name="HUB_JOIN_MODAL_POLICY_SUBJECT">使用协议</string>
+    <string name="HUB_JOIN_MODAL_POLICY_CLOSE">关闭</string>
+    <string name="HUB_JOIN_HINT_EMAIL">请输入正确的邮箱地址</string>
+    <string name="HUB_JOIN_HINT_PASSWORD">密码（4~25位英文字母或数字）</string>
+    <string name="HUB_JOIN_HINT_ACCOUNTNAME">用户名（4~12位英文字母或数字）</string>
+    <string name="HUB_JOIN_MODAL_CONFIRM_SUBJECT">完成</string>
+    <string name="HUB_JOIN_MODAL_CONFIRM_CONFIRM">确认</string>
+    <string name="HUB_JOIN_MODAL_CONFIRM_CANCEL">取消</string>
+    <string name="HUB_JOIN_ACCOUNTNAME_MSG">注册之后无法更改用户名。请慎重选择。</string>
+    <string name="HUB_ERRORMSG_JOIN_EMAIL_001">请输入正确的邮箱地址</string>
+    <string name="HUB_ERRORMSG_JOIN_EMAIL_002">请输入正确的邮箱地址</string>
+    <string name="HUB_ERRORMSG_JOIN_EMAIL_003">请输入正确的邮箱地址</string>
+    <string name="HUB_ERRORMSG_JOIN_EMAIL_004">请输入正确的邮箱地址</string>
+    <string name="HUB_ERRORMSG_JOIN_EMAIL_005">请输入正确的邮箱地址</string>
+    <string name="HUB_ERRORMSG_JOIN_EMAIL_006">请输入正确的邮箱地址</string>
+    <string name="HUB_ERRORMSG_JOIN_EMAIL_007">请输入正确的邮箱地址</string>
+    <string name="HUB_ERRORMSG_JOIN_EMAIL_008">请输入正确的邮箱地址</string>
+    <string name="HUB_ERRORMSG_JOIN_EMAIL_009">请输入正确的邮箱地址</string>
+    <string name="HUB_ERRORMSG_JOIN_PASSWORD_001">密码（4~25位英文字母或数字）</string>
+    <string name="HUB_ERRORMSG_JOIN_PASSWORD_002">密码（4~25位英文字母或数字）</string>
+    <string name="HUB_ERRORMSG_JOIN_PASSWORD_003">密码（4~25位英文字母或数字）</string>
+    <string name="HUB_ERRORMSG_JOIN_USERNAME_001">用户名（4~12位英文字母或数字）</string>
+    <string name="HUB_ERRORMSG_JOIN_USERNAME_002">用户名（4~12位英文字母或数字）</string>
+    <string name="HUB_ERRORMSG_JOIN_USERNAME_003">用户名（4~12位英文字母或数字）</string>
+    <string name="HUB_ERRORMSG_JOIN_USERNAME_004">用户名（4~12位英文字母或数字）</string>
+    <string name="HUB_ERRORMSG_JOIN_AGE_001">请选择您的年龄段。</string>
+    <string name="HUB_ERRORMSG_JOIN_GENDER_001">请选择性别.</string>
+    <string name="HUB_ERRORMSG_JOIN_PHONENUMBER_001">请输入电话号码</string>
+    <string name="HUB_ERRORMSG_JOIN_PHONENUMBER_002">您输入的手机号码太长。</string>
+    <string name="HUB_ERRORMSG_JOIN_PHONENUMBER_003">除( ) + - / # * .以外的特殊字符都无法使用！</string>
+    <string name="HUB_ERRORMSG_JOIN_HUBID_EQUAL_PASSWORD">密码与账号不能相同，请重新设置。</string>
+    <string name="HUB_JOIN_ADDITIONAL_TITLE">附加</string>
+    <string name="HUB_JOIN_ADDITIONAL_SUBTITLE">附加信息</string>
+    <string name="HUB_JOIN_ADDITIONAL_SUBSUBTITLE">重置帐号时，所需要的信息。</string>
+    <string name="HUB_JOIN_ADDITIONAL_REGION">国家及地区</string>
+    <string name="HUB_JOIN_ADDITIONAL_PHONENUMBER">电话</string>
+    <string name="HUB_JOIN_ADDITIONAL_DATEOFBIRTH">出生日期</string>
+    <string name="HUB_JOIN_ADDITIONAL_GENDER">性别</string>
+    <string name="HUB_JOIN_ADDITIONAL_GENDER_MAN">男</string>
+    <string name="HUB_JOIN_ADDITIONAL_GENDER_WOMAN">女</string>
+    <string name="HUB_BTN_JOIN_ADDITIONAL_SKIP">跳过</string>
+    <string name="HUB_BTN_JOIN_ADDITIONAL_SAVE">保存</string>
+    <string name="HUB_BTN_JOIN_ADDITIONAL_HINT_PHONENUMBER">请输入电话号码</string>
+    <string name="HUB_JOIN_ADDITIONAL_MODAL_WARNING_SUBJECT">警告</string>
+    <string name="HUB_JOIN_ADDITIONAL_MODAL_WARNING_CONTENTS">当您遗失账号时，利用附加信息重置帐号。</string>
+    <string name="HUB_JOIN_ADDITIONAL_MODAL_WARNING_YES">是</string>
+    <string name="HUB_JOIN_ADDITIONAL_MODAL_WARNING_NO">否</string>
+    <string name="HUB_ERRORMSG_JOIN_ADDITIONAL_GENDER_001">请选择性别.</string>
+    <string name="HUB_ERRORMSG_JOIN_ADDITIONAL_PHONE_001">请输入电话号码</string>
+    <string name="HUB_ACCOUNTEDIT_BTN_SAVE">保存</string>
+    <string name="HUB_ACCOUNTEDIT_BTN_CANCEL">取消</string>
+    <string name="HUB_ACCOUNTEDIT_USERNAME_TITLE" />
+    <string name="HUB_ACCOUNTEDIT_USERNAME_STATUS_BAR_1" />
+    <string name="HUB_ACCOUNTEDIT_USERNAME_SUB_1" />
+    <string name="HUB_ACCOUNTEDIT_USERNAME_SUB_2" />
+    <string name="HUB_ACCOUNTEDIT_USERNAME_SUB_3" />
+    <string name="HUB_ACCOUNTEDIT_USERNAME_HINT_1" />
+    <string name="HUB_ACCOUNTEDIT_USERNAME_HINT_2" />
+    <string name="HUB_ACCOUNTEDIT_USERNAME_HINT_3" />
+    <string name="HUB_ACCOUNTEDIT_USERNAME_CONFIRM" />
+    <string name="HUB_ACCOUNTEDIT_EMAIL_TITLE">邮箱地址</string>
+    <string name="HUB_ACCOUNTEDIT_EMAIL_STATUS_BAR_1">修改邮箱地址</string>
+    <string name="HUB_ACCOUNTEDIT_EMAIL_SUB_1">新邮箱地址</string>
+    <string name="HUB_ACCOUNTEDIT_EMAIL_SUB_2">确认</string>
+    <string name="HUB_ACCOUNTEDIT_EMAIL_SUB_3">密码</string>
+    <string name="HUB_ACCOUNTEDIT_EMAIL_HINT_1">请输入新的邮箱地址</string>
+    <string name="HUB_ACCOUNTEDIT_EMAIL_HINT_2">再次输入邮箱地址</string>
+    <string name="HUB_ACCOUNTEDIT_EMAIL_HINT_3">请输入现在的密码</string>
+    <string name="HUB_ERRORMSG_ACCOUNTEDIT_EMAIL_001">您输入的邮箱地址有误。</string>
+    <string name="HUB_ACCOUNTEDIT_PHONE_TITLE">电话</string>
+    <string name="HUB_ACCOUNTEDIT_PHONE_STATUS_BAR_1">更改电话</string>
+    <string name="HUB_ACCOUNTEDIT_PHONE_SUB_1">新电话</string>
+    <string name="HUB_ACCOUNTEDIT_PHONE_HINT_1">请输入电话号码</string>
+    <string name="HUB_ACCOUNTEDIT_REGION_TITLE">国家及地区</string>
+    <string name="HUB_ACCOUNTEDIT_REGION_STATUS_BAR_1">更改国家</string>
+    <string name="HUB_ACCOUNTEDIT_REGION_SUB_1">国家及地区</string>
+    <string name="HUB_ACCOUNTEDIT_PASSWORD_TITLE">密码</string>
+    <string name="HUB_ACCOUNTEDIT_PASSWORD_STATUS_BAR_1">更改密码</string>
+    <string name="HUB_ACCOUNTEDIT_PASSWORD_SUB_1">密码</string>
+    <string name="HUB_ACCOUNTEDIT_PASSWORD_SUB_2">新的密码</string>
+    <string name="HUB_ACCOUNTEDIT_PASSWORD_SUB_3">确认新的密码</string>
+    <string name="HUB_ACCOUNTEDIT_PASSWORD_HINT_1">请输入现在的密码</string>
+    <string name="HUB_ACCOUNTEDIT_PASSWORD_HINT_2">请输入新的密码</string>
+    <string name="HUB_ACCOUNTEDIT_PASSWORD_HINT_3">再次输入新密码</string>
+    <string name="HUB_ACCOUNTEDIT_BIRTHDAY_TITLE">生日</string>
+    <string name="HUB_ACCOUNTEDIT_BIRTHDAY_STATUS_BAR_1">更改生日</string>
+    <string name="HUB_ACCOUNTEDIT_BIRTHDAY_SUB_1">生日</string>
+    <string name="HUB_ACCOUNTEDIT_GENDER_TITLE">性别</string>
+    <string name="HUB_ACCOUNTEDIT_GENDER_SUB_1">性别</string>
+    <string name="HUB_ACCOUNTEDIT_GENDER_STATUS_BAR_1">更改性别</string>
+    <string name="HUB_ACCOUNTEDIT_GENDER_TEXT_MAN">男</string>
+    <string name="HUB_ACCOUNTEDIT_GENDER_TEXT_WOMAN">女</string>
+    <string name="HUB_ACCOUNTEDIT_GENDER_TEXT_NOT">未选择</string>
+    <string name="HUB_ACCOUNTEDIT_BLOODTYPE_TITLE">血型</string>
+    <string name="HUB_ACCOUNTEDIT_BLOODTYPE_SUB_1">血型</string>
+    <string name="HUB_ACCOUNTEDIT_BLOODTYPE_STATUS_BAR_1">更改血型</string>
+    <string name="HUB_ACCOUNTEDIT_BLOODTYPE_TEXT_A">A</string>
+    <string name="HUB_ACCOUNTEDIT_BLOODTYPE_TEXT_B">B</string>
+    <string name="HUB_ACCOUNTEDIT_BLOODTYPE_TEXT_AB">AB</string>
+    <string name="HUB_ACCOUNTEDIT_BLOODTYPE_TEXT_O">O</string>
+    <string name="HUB_ACCOUNTEDIT_BLOODTYPE_TEXT_NONE">未选择</string>
+    <string name="HUB_ACCOUNTEDIT_AUTH_TITLE">隐私设置</string>
+    <string name="HUB_ACCOUNTEDIT_AUTH_STATUS_BAR_1">修改隐私设置</string>
+    <string name="HUB_ACCOUNTEDIT_AUTH_TEXT_EVERYONE">任何人可见</string>
+    <string name="HUB_ACCOUNTEDIT_AUTH_TEXT_FRIENDONLY">仅好友可见</string>
+    <string name="HUB_ACCOUNTEDIT_AUTH_TEXT_NONE">仅自己可见</string>
+    <string name="HUB_ACCOUNTEDIT_AUTH_TEXT_EVERYONE_DESC">所有用户都能看到我的好友列表。</string>
+    <string name="HUB_ACCOUNTEDIT_AUTH_TEXT_FRIENDONLY_DESC">向好友公开我的好友列表。</string>
+    <string name="HUB_ACCOUNTEDIT_AUTH_TEXT_NONE_DESC">不公开好友列表。</string>
+    <string name="HUB_ACCOUNTEDIT_COMMENT_TITLE">个性签名</string>
+    <string name="HUB_ACCOUNTEDIT_COMMENT_STATUS_BAR_1">编辑个性签名</string>
+    <string name="HUB_ACCOUNTEDIT_COMMENT_SUB_1">个性签名</string>
+    <string name="HUB_ACCOUNTEDIT_COMMENT_HINT_1">输入您的个性签名</string>
+    <string name="HUB_ACCOUNTEDIT_PUBAVATAR_TITLE">公开头像</string>
+    <string name="HUB_ACCOUNTEDIT_PUBAVATAR_DIALOG_TITLE">确认</string>
+    <string name="HUB_ACCOUNTEDIT_PUBAVATAR_DIALOG_MESSAGE">确定更改吗？</string>
+    <string name="HUB_ACCOUNTEDIT_PUBAVATAR_DIALOG_YES">是</string>
+    <string name="HUB_ACCOUNTEDIT_PUBAVATAR_DIALOG_NO">否</string>
+    <string name="HUB_FINDFRIENDS_TITLE">查找好友</string>
+    <string name="HUB_FINDFRIENDS_MENU_SEARCH_COM2US_HUB">在Com2uS Hub中查找</string>
+    <string name="HUB_FINDFRIENDS_MENU_FIND_ANDROID_CONTACTS">从本机通讯录中导入</string>
+    <string name="HUB_FINDFRIENDS_MENU_INVITE_FRIENDS">Email邀请好友</string>
+    <string name="HUB_FINDFRIENDS_MENU_FACEBOOK">查找Facebook的好友</string>
+    <string name="HUB_FINDFRIENDS_MENU_TWITTER">查找Twitter的好友</string>
+    <string name="HUB_FINDFRIENDS_MENU_GOOGLE">Google通讯录中导入</string>
+    <string name="HUB_FINDFRIENDS_COM2US_HUB_HINT">请输入用户名或邮箱地址</string>
+    <string name="HUB_FINDFRIENDS_COM2US_HUB_SEARCH_BTN">搜索</string>
+    <string name="HUB_FINDFRIENDS_ANDROID_CONTACTS_STATUS_BAR_1">Com2uS Hub注册用户</string>
+    <string name="HUB_FINDFRIENDS_ANDROID_CONTACTS_STATUS_BAR_2">邀请加入Com2uS Hub</string>
+    <string name="HUB_FINDFRIENDS_ANDROID_CONTACTS_NOT_EXIST_FRINEDS">没有添加好友</string>
+    <string name="HUB_FINDFRIENDS_INVITE_FRIENDS_HINT">请输入邮箱地址</string>
+    <string name="HUB_FINDFRIENDS_INVITE_FRIENDS_INVITE_BTN">邀请</string>
+    <string name="HUB_FINDFRIENDS_FACEBOOK_STATUS_BAR_1">Com2uS Hub注册用户</string>
+    <string name="HUB_FINDFRIENDS_FACEBOOK_STATUS_BAR_2">邀请加入Com2uS Hub</string>
+    <string name="HUB_OPEN_AT_BROWSER">用浏览器打开</string>
+    <string name="wrapper_userinput_confirm">Confirm</string>
+    <string name="wrapper_userinput_cancel">Cancel</string>
+    <string name="wrapper_userinput_textview" />
+    <string name="wrapper_utility_exit_type_hacked_title">Memory Hack Application Detected</string>
+    <string name="wrapper_utility_exit_type_hacked_message">"Shutdown this Application. Run again after memory hack application is 'absolutely' terminated."</string>
+    <string name="wrapper_utility_exit_type_rooted_title">The device is rooted</string>
+    <string name="wrapper_utility_exit_type_rooted_message">无法在Rooting状态下使用。请在原版固件环境下运行。应用程序即将关闭。</string>
+    <string name="progress_text">Downloading the resource package...</string>
+    <string name="Enter">Enter</string>
+    <string name="Cancel">Cancel</string>
+    <string name="InfoTel">"Input your phonenumber without '-' symbol"</string>
+    <string name="InfoElse">Touch Enter button to confirm</string>
+    <string name="region_spinner_str">Choose your region</string>
+    <string name="util_context">"Shutdown this Application. Run again after memory hack application is 'absolutely' terminated."</string>
+    <string name="superuser_context">"Shutdown this Application. Run again after 'UnRooting' ."</string>
+    <string name="device_is_rooted_context">无法在Rooting状态下使用。请在原版固件环境下运行。应用程序即将关闭。</string>
+    <string name="activeuser_version_code">1</string>
+    <string name="activeuser_service_title">游戏使用条款</string>
+    <string name="activeuser_service_message">"1. Heavy Gunner包括知识产权在内的一切权利归Com2uS公司所有。
+
+2. 对于擅自修改软件并传播的行为，Com2uS公司将追究其法律责任。
+
+3. 在游戏中因用户操作所引起的一切问题，由用户负责。
+
+4. 通过非正常的手段下载游戏或使用破解设备进行游戏，可能会导致游戏功能异常。
+
+5. 发现系统错误或漏洞时，用户必须立即通知Com2uS公司。一经发现私自将其内容传播给别的用户或用于不正当的用途，将直接严惩！
+
+6. 拔掉设备电池或因电量不足等原因导致游戏非正常结束时，有可能发生数据错误和丢失，且无法恢复。
+
+7. 如使用辱骂、诽谤等性质的言词作为游戏的ID，将会给予无警告,直接删除账号的惩罚或者是中断一切服务。
+
+8. 根据网络情况，有可能会发生网络延迟等现象。
+
+9. 由于定期检测、服务器维护、服务器变更或其它原因，有可能会导致Com2uS Hub功能及网络服务暂停或受到限制，望广大用户见谅。
+
+10. 游戏中的道具、金币、角色等所有数据的最终解释权归Com2uS公司所有，用户只有使用权。
+
+11. 游戏内一切道具的相关版权属Com2uS所有，玩家只享有使用权。
+如发现有玩家对游戏内容进行非法操作（包含但不限于所有违反版权相关法律文献的行为）时，Com2uS有权对其追究法律责任。
+
+12. 消耗性道具及金币，在购买后一律不予退还。游戏中一切道具的有效期为游戏服务终止为止。
+
+13. 用户个人之间进行任何的线下交易时，出现的一切问题，Com2uS公司不承担任何责任。
+
+14. 删除账号及角色时，数据将无法还原，请谨慎处理。
+
+15. 机器初始化或游戏重装后，以游客身份登录进行的游戏数据将被删除，且无法恢复。（建议登录Com2uS Hub后进行游戏。）
+
+16. 请保管好自己的账号密码，因用户自身原因导致的一切游戏数据丢失及财产损失，Com2uS公司对此概不负责。"</string>
+    <string name="activeuser_privacy_title" />
+    <string name="activeuser_privacy_message" />
+    <string name="activeuser_sms_title" />
+    <string name="activeuser_sms_message" />
+    <string name="activeuser_confirm">确认</string>
+    <string name="activeuser_detail">仔细</string>
+    <string name="activeuser_errmsg">必须在所有项目中打钩。</string>
+    <string name="activeuser_agreement">同意</string>
+    <string name="activeuser_disagreement">I disagree</string>
+    <string name="app_name">Heavy Gunner</string>
+    <string name="hello">Hello World!</string>
+</resources>

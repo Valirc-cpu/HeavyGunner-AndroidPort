@@ -1,0 +1,161 @@
+.class Lcom/com2us/hub/activity/ex;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field private final synthetic a:Landroid/graphics/Bitmap;
+
+.field final synthetic a:Lcom/com2us/hub/activity/ew;
+
+.field private final synthetic a:Lcom/com2us/hub/api/resource/CurrentUser;
+
+.field private final synthetic a:Ljava/util/HashMap;
+
+.field private final synthetic b:Landroid/graphics/Bitmap;
+
+
+# direct methods
+.method constructor <init>(Lcom/com2us/hub/activity/ew;Ljava/util/HashMap;Landroid/graphics/Bitmap;Lcom/com2us/hub/api/resource/CurrentUser;Landroid/graphics/Bitmap;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/com2us/hub/activity/ex;->a:Lcom/com2us/hub/activity/ew;
+
+    iput-object p2, p0, Lcom/com2us/hub/activity/ex;->a:Ljava/util/HashMap;
+
+    iput-object p3, p0, Lcom/com2us/hub/activity/ex;->a:Landroid/graphics/Bitmap;
+
+    iput-object p4, p0, Lcom/com2us/hub/activity/ex;->a:Lcom/com2us/hub/api/resource/CurrentUser;
+
+    iput-object p5, p0, Lcom/com2us/hub/activity/ex;->b:Landroid/graphics/Bitmap;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 4
+
+    iget-object v0, p0, Lcom/com2us/hub/activity/ex;->a:Ljava/util/HashMap;
+
+    const-string v1, "result"
+
+    invoke-virtual {v0, v1}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/com2us/hub/activity/ex;->a:Ljava/util/HashMap;
+
+    const-string v1, "result"
+
+    invoke-virtual {v0, v1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    const-string v1, "100"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/com2us/hub/activity/ex;->a:Lcom/com2us/hub/activity/ew;
+
+    invoke-static {v0}, Lcom/com2us/hub/activity/ew;->a(Lcom/com2us/hub/activity/ew;)Lcom/com2us/hub/activity/ActivityMyInfoEdit;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/com2us/hub/activity/ActivityMyInfoEdit;->a(Lcom/com2us/hub/activity/ActivityMyInfoEdit;)Landroid/widget/ImageView;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/com2us/hub/activity/ex;->a:Landroid/graphics/Bitmap;
+
+    const/high16 v2, 0x41300000    # 11.0f
+
+    const/4 v3, 0x2
+
+    invoke-static {v1, v2, v3}, Lcom/com2us/hub/util/Util;->setRoundedCornerBitmap(Landroid/graphics/Bitmap;FI)Landroid/graphics/Bitmap;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
+
+    iget-object v1, p0, Lcom/com2us/hub/activity/ex;->a:Lcom/com2us/hub/api/resource/CurrentUser;
+
+    iget-object v0, p0, Lcom/com2us/hub/activity/ex;->a:Ljava/util/HashMap;
+
+    const-string v2, "privavatar"
+
+    invoke-virtual {v0, v2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    iput-object v0, v1, Lcom/com2us/hub/api/resource/CurrentUser;->pubavatar:Ljava/lang/String;
+
+    iget-object v0, p0, Lcom/com2us/hub/activity/ex;->a:Lcom/com2us/hub/api/resource/CurrentUser;
+
+    iget-object v1, p0, Lcom/com2us/hub/activity/ex;->b:Landroid/graphics/Bitmap;
+
+    iput-object v1, v0, Lcom/com2us/hub/api/resource/CurrentUser;->bmp_pubavatar:Landroid/graphics/Bitmap;
+
+    iget-object v0, p0, Lcom/com2us/hub/activity/ex;->a:Lcom/com2us/hub/activity/ew;
+
+    invoke-static {v0}, Lcom/com2us/hub/activity/ew;->a(Lcom/com2us/hub/activity/ew;)Lcom/com2us/hub/activity/ActivityMyInfoEdit;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/com2us/hub/activity/ActivityMyInfoEdit;->c(Lcom/com2us/hub/activity/ActivityMyInfoEdit;)V
+
+    :goto_0
+    invoke-static {}, Lcom/com2us/hub/internal/UIAssistance;->dismissProgressDialog()V
+
+    return-void
+
+    :cond_0
+    iget-object v0, p0, Lcom/com2us/hub/activity/ex;->a:Lcom/com2us/hub/activity/ew;
+
+    invoke-static {v0}, Lcom/com2us/hub/activity/ew;->a(Lcom/com2us/hub/activity/ew;)Lcom/com2us/hub/activity/ActivityMyInfoEdit;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/com2us/hub/activity/ActivityMyInfoEdit;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/com2us/hub/activity/ex;->a:Lcom/com2us/hub/activity/ew;
+
+    invoke-static {v1}, Lcom/com2us/hub/activity/ew;->a(Lcom/com2us/hub/activity/ew;)Lcom/com2us/hub/activity/ActivityMyInfoEdit;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/com2us/hub/activity/ActivityMyInfoEdit;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    const-string v2, "R.string.HUB_ERRORMSG_NETWORK_OFFLINE"
+
+    invoke-static {v2}, Lcom/com2us/hub/api/resource/Resource;->R(Ljava/lang/String;)I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Lcom/com2us/hub/internal/UIAssistance;->showToast(Landroid/content/Context;Ljava/lang/String;)V
+
+    goto :goto_0
+.end method

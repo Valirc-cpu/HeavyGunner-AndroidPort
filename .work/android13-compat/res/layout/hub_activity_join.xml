@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/HubStyleCommon"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:paddingTop="72.379974dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+                    <View android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="10.0dp" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="13.0dp">
+                        <TextView android:textSize="14.5dp" android:typeface="sans" android:textColor="#cccccc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="1.0dp" android:text="@string/HUB_JOIN_TEXT_EMAIL" />
+                        <EditText android:id="@id/editText_email" android:layout_width="match_parent" android:layout_height="28.0dp" android:text="" android:hint="@string/HUB_JOIN_HINT_EMAIL" android:inputType="textEmailAddress" style="@style/HubStyleEditText" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="13.0dp">
+                        <TextView android:textSize="14.5dp" android:typeface="sans" android:textColor="#cccccc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="1.0dp" android:text="@string/HUB_JOIN_TEXT_PASSWORD" />
+                        <EditText android:id="@id/editText_password" android:layout_width="match_parent" android:layout_height="28.0dp" android:text="" android:hint="@string/HUB_JOIN_HINT_PASSWORD" android:privateImeOptions="defaultInputmode=english;symbol=false" style="@style/HubStyleEditText" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="13.0dp">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="1.0dp">
+                            <TextView android:textSize="14.5dp" android:typeface="sans" android:textColor="#cccccc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="1.0dp" android:text="@string/HUB_JOIN_TEXT_ACCOUNTNAME" />
+                            <ProgressBar android:id="@id/progress_username" android:visibility="gone" android:layout_width="13.0dp" android:layout_height="13.0dp" android:layout_marginLeft="10.0dp" style="?android:attr/progressBarStyleSmall" />
+                        </LinearLayout>
+                        <EditText android:id="@id/editText_username" android:layout_width="match_parent" android:layout_height="28.0dp" android:text="" android:hint="@string/HUB_JOIN_HINT_ACCOUNTNAME" android:inputType="textPersonName" android:privateImeOptions="defaultInputmode=english;symbol=false" style="@style/HubStyleEditText" />
+                        <TextView android:textSize="10.0dp" android:textColor="#8a8a8a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/HUB_JOIN_ACCOUNTNAME_MSG" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="13.0dp">
+                        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="1.0dp">
+                            <TextView android:textSize="14.5dp" android:textColor="#cccccc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/HUB_JOIN_TEXT_AGE" />
+                            <TextView android:textSize="10.0dp" android:textColor="#8a8a8a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/HUB_JOIN_TEXT_USERS_YOUNGER_THAN" />
+                        </LinearLayout>
+                        <View android:background="#333333" android:layout_width="match_parent" android:layout_height="0.6600001dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="7.0dp" />
+                        <RadioGroup android:orientation="horizontal" android:id="@id/radioBtnGroup" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="25.0dp" android:layout_marginRight="15.0dp" android:baselineAligned="true">
+                            <RelativeLayout android:layout_width="45.0dp" android:layout_height="match_parent">
+                                <TextView android:textSize="12.0dp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="20.0dp" android:text="@string/HUB_JOIN_TEXT_DOWN" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+                            </RelativeLayout>
+                            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="2.0dp" android:src="@drawable/common_dots" android:layout_alignParentRight="true" />
+                            <RadioButton android:textSize="12.0dp" android:gravity="left|center" android:id="@id/age_under" android:tag="0" android:layout_height="match_parent" android:text="" android:layout_weight="1.0" />
+                            <RelativeLayout android:layout_width="45.0dp" android:layout_height="match_parent">
+                                <TextView android:textSize="12.0dp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/HUB_JOIN_TEXT_UP" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+                            </RelativeLayout>
+                            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="2.0dp" android:src="@drawable/common_dots" android:layout_alignParentRight="true" />
+                            <RadioButton android:textSize="12.0dp" android:gravity="left|center" android:id="@id/age_upper" android:tag="1" android:layout_height="match_parent" android:text="" android:layout_weight="1.0" />
+                        </RadioGroup>
+                        <View android:background="#333333" android:layout_width="match_parent" android:layout_height="0.6600001dp" android:layout_marginTop="7.0dp" android:layout_marginBottom="0.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="12.0dp" android:textColor="#00b1fe" android:gravity="center" android:id="@id/policyText" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/HUB_JOIN_LINK_POLICY" android:onClick="clickPolicy" />
+                    </LinearLayout>
+                    <Button android:layout_width="match_parent" android:layout_height="33.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="23.75998dp" android:text="@string/HUB_JOIN_BTN_JOINCONFIRM" android:onClick="clickBtnJoinConfirm" style="@style/HubStyleButton" />
+                </LinearLayout>
+            </LinearLayout>
+            <View android:background="#2c2c2c" android:layout_width="match_parent" android:layout_height="1.3999939dp" android:layout_marginBottom="10.0dp" />
+            <LinearLayout android:layout_gravity="left" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="30.0dp">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp">
+                    <ImageView android:paddingTop="1.0dp" android:layout_width="17.0dp" android:layout_height="17.0dp" android:src="@drawable/notice_icon" />
+                    <TextView android:textSize="12.0dp" android:textStyle="bold" android:textColor="#d0d0d0" android:gravity="left" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/HUB_JOIN_NOTICE_SUBJECT" />
+                </LinearLayout>
+                <TextView android:textSize="11.0dp" android:textColor="#999999" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="3.0dp" android:text="@string/HUB_JOIN_NOTICE_CONTENTS" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:id="@id/hub_status_bar" layout="@layout/hub_status_bar" />
+        <RelativeLayout android:gravity="center_vertical" style="@style/HubStyleNavigationBar">
+            <TextView android:id="@id/navigationTitle" android:text="@string/HUB_JOIN_TITLE" style="@style/HubStyleNavigationBarTitleNew" />
+        </RelativeLayout>
+        <View android:background="#232323" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+        <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.6600001dp" />
+    </LinearLayout>
+</FrameLayout>

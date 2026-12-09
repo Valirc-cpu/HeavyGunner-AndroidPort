@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wrapper_userinput_confirm">Confirm</string>
+    <string name="wrapper_userinput_cancel">Cancel</string>
+    <string name="wrapper_userinput_textview" />
+    <string name="wrapper_utility_exit_type_hacked_title">Memory Hack Application Detected</string>
+    <string name="wrapper_utility_exit_type_hacked_message">"Shutdown this Application. Run again after memory hack application is 'absolutely' terminated."</string>
+    <string name="wrapper_utility_exit_type_rooted_title">The device is rooted</string>
+    <string name="wrapper_utility_exit_type_rooted_message">Das Spiel kann nicht im Root-Zustand geöffnet werden. Bitte wechseln Sie zur offiziellen Firmware. Die Anwendung wird in wenigen Sekunden geschlossen.</string>
+    <string name="progress_text">Downloading the resource package...</string>
+    <string name="Enter">Enter</string>
+    <string name="Cancel">Cancel</string>
+    <string name="InfoTel">"Input your phonenumber without '-' symbol"</string>
+    <string name="InfoElse">Touch Enter button to confirm</string>
+    <string name="region_spinner_str">Choose your region</string>
+    <string name="util_context">"Shutdown this Application. Run again after memory hack application is 'absolutely' terminated."</string>
+    <string name="superuser_context">"Shutdown this Application. Run again after 'UnRooting' ."</string>
+    <string name="device_is_rooted_context">Das Spiel kann nicht im Root-Zustand geöffnet werden. Bitte wechseln Sie zur offiziellen Firmware. Die Anwendung wird in wenigen Sekunden geschlossen.</string>
+    <string name="activeuser_version_code">1</string>
+    <string name="activeuser_service_title">Geschäftsbedingungen</string>
+    <string name="activeuser_service_message">"1. Alle Rechte an Heavy Gunner, inklusive des Rechts an geistigem Eigentum, gehören Com2uS.
+
+2. Jegliche Manipulation oder Veränderung der Heavy Gunner Software kann mit gerichtlichen Schritten geahndet werden.
+
+3. Com2uS ist nicht verantwortlich für online von Benutzern erstellte Inhalte oder Interaktionen.
+
+4. Das Benutzen modifizierter Geräte sowie die Installation der Anwendung von einer nicht authorisierten Quelle können dazu führen, dass Heavy Gunner nicht richtig funktioniert. Com2uS ist dafür nicht verantwortlich.
+
+5. Die Spieler sind dazu verpflichtet, Informationen über gefundene Fehler in Spiel oder System sofort an Com2uS weiterzugeben. Sollten falsche Informationen an andere Spieler übermittelt werden, wird dies ohne Vorwarnung mit einem Serververbot geahndet.
+
+6. Sollte die Batterie des Geräts herausgenommen werden oder leer sein, oder das Spiel anderweitig unregelmäßig beendet werden, können Daten verloren gehen und nicht wieder hergestellt werden.
+
+7. Der Gebrauch vulgärer Sprache und/ oder Beleidigungen sowie (im Ermessen von Com2uS) unangebrachtes Verhalten können zu einem Netzwerk- oder Serververbot führen.
+
+8. Je nach Netzwerkzustand kann es zu Verbindungsschwierigkeiten oder -verzögerungen kommen.
+
+9. Aufgrund von Wartungsarbeiten, Reparaturen, Serveraustausch oder anderen Problemen, kann es zu fehlender oder eingeschränkter Verbindung zum Com2uS Hub oder anderen Online-Game-Services kommen.
+
+10. Alle Gegenstände, Spielgeld, Figuren etc. Gehören Com2uS. Den Spielern ist lediglich die Nutzung der Programmeigenschaften gestattet.
+
+11. Alle Gegenstände im Spiel sind ein Teil der Spielesoftware. Demnach gehören alle Rechte nur Com2uS und die Spieler haben lediglich die Erlaubnis, diese Software zu benutzen. Eine Verletzung des geistigen Eigentums kann gemäß der Urheberrechtsbestimmungen geahndet werden.
+
+12. Sobald der Kauf getätigt wurde, können In-App Items und Bargeld nicht zurückerstattet werden. Eine Wiederherstellung von verlorenen Items ist nicht möglich. Außerdem können alle innerhalb des Spiels getätigten Einkäufe nur solange genutzt werden, wie das Spiel und die dazugehörigen Dienstleistungen angeboten werden.
+
+13. Com2uS ist nicht für Probleme verantwortlich, die bei Geldtransaktionen zwischen Spielern entstehen.
+
+14. Konten und/ oder Gegenstände, Figuren und andere Daten können nicht wieder hergestellt werden, sobald sie einmal gelöscht wurden.
+
+15. Wird das Spiel im Gastmodus gespielt und initialisiert, werden die Spieldaten gelöscht und können nicht wieder hergestellt werden. (Wir empfehlen den Spielern, sich vor Spielbeginn im Com2uS Hub anzumelden.)
+
+16. Com2uS ist nicht verantwortlich für durch unvorsichtiges Verwalten von Benutzerkonten verursachte Probleme. Alle Spieler sind deshalb dazu verpflichtet, ihre Benutzerkonten nicht mit anderen Spielern zu teilen."</string>
+    <string name="activeuser_privacy_title" />
+    <string name="activeuser_privacy_message" />
+    <string name="activeuser_sms_title" />
+    <string name="activeuser_sms_message" />
+    <string name="activeuser_confirm">Bestätigen</string>
+    <string name="activeuser_detail">Details</string>
+    <string name="activeuser_errmsg">Du musst allen Bestimmungen zustimmen.</string>
+    <string name="activeuser_agreement">Ich stimme zu.</string>
+    <string name="activeuser_disagreement">I disagree</string>
+    <string name="app_name">Heavy Gunner</string>
+    <string name="hello">Hello World!</string>
+</resources>
