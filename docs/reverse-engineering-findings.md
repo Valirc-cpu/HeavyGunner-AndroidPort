@@ -29,7 +29,8 @@ APK asli dapat dipasang setelah dibuat ulang dengan `targetSdk=22`, tetapi game 
 6. APK memiliki aset `assets/common/game_res/Logo.png.jpg`. Entri ZIP-nya disimpan tanpa kompresi, dan kode Java menetapkan `GAME_ASSETS_PATH="common/game_res"` serta akhiran `.jpg`.
 7. Probe sementara pada `WrapperJinterface.GetFileDescriptor` lolos verifikasi class setelah perbaikan instrumentasi, tetapi tidak menghasilkan log `HGAssetProbe` sebelum crash. Dengan demikian belum ada bukti bahwa metode itu dipanggil pada jalur pemuatan logo; keberadaan aset di ZIP juga belum membuktikan native berhasil membukanya atau mendekodenya.
 8. Trace statis mempersempit jalur aset: `LoadFile` memanggil `CS_knlGetResourceID`; fungsi itu mengembalikan `-1` jika global `theResourceManager` null, atau meneruskan permintaan ke `ResourceManager::Add`. `Add` mencoba cache lalu `File::Open`; `File::Open` menyelesaikan path melalui `File::GetFullPathName` sebelum mencoba `open()`.
-9. `File::GetFullPathName` memiliki cabang yang memanggil `CS_fsGetFileDescriptor`/`jGetFileDescriptorEx`, tetapi percobaan runtime tidak merekam callback Java tersebut. Belum diketahui apakah resource manager null, lookup memilih cabang path lain, atau callback JNI gagal/terlewati. Ini mempersempit pencarian, bukan membuktikan akar masalah.
+9. `File::GetFullPathName` memiliki cabang yang memanggil `CS_fsGetFileDescriptor`/`jGetFileDescriptorEx`, tetapi percobaan runtime tidak merekam callback Java tersebut. Belum diketahui apakah lookup memilih cabang path lain atau callback JNI gagal/terlewati. Ini mempersempit pencarian, bukan membuktikan akar masalah.
+10. Pada jalur statis `nativeInit`, `jGetRenderer` mengembalikan `5`, lalu nilai itu diteruskan ke `InitializeApp`. Jalur tersebut membuat `ResourceManager` dan menulis pointer ke `theResourceManager`; cabang normal `CountryInformation::Initialize` kembali tanpa membersihkan manager. Ini membuat hipotesis manager null kurang mungkin pada jalur startup normal, tetapi pointer belum diperiksa langsung saat runtime dan panggilan lain masih perlu dikesampingkan.
 
 ## Patch eksperimental yang tidak berhasil
 
@@ -47,7 +48,7 @@ Keduanya bukan perbaikan. Melewati render atau pembebasan memori dapat merusak a
 | HG-ANDROID14-001 | Blocker | Crash native saat startup ketika `DrawLogo` menggambar handle gambar null. | Belum diperbaiki; penyebab handle null belum diketahui. |
 | HG-ANDROID14-002 | Blocker untuk `targetSdk >= 23` | Linker Android 14 menolak `libgame.so` yang memiliki `DT_TEXTREL`. | Belum diperbaiki; perlu perubahan native yang benar, bukan hanya mengganti target SDK. |
 | HG-MEMORY-001 | Tinggi | Patch no-op logo diikuti abort Scudo `invalid chunk state` pada deallocation. | Akar masalah belum ditentukan; kemungkinan double-free, stale pointer, atau korupsi heap belum dibedakan. |
-| HG-RESOURCE-001 | Tinggi | Jalur pembukaan/dekode aset logo oleh native belum terverifikasi. `CS_knlGetResourceID` dapat gagal sebelum pembukaan file jika `theResourceManager` null. | Probe `GetFileDescriptor` tidak mencatat pemanggilan; penyebab kegagalan lookup masih belum ditentukan. |
+| HG-RESOURCE-001 | Tinggi | Jalur pembukaan/dekode aset logo oleh native belum terverifikasi. | Probe `GetFileDescriptor` tidak mencatat pemanggilan; penyebab kegagalan lookup masih belum ditentukan. Manager null kurang mungkin pada jalur `nativeInit` statis, tetapi belum diperiksa saat runtime. |
 | HG-ABI-001 | Risiko kompatibilitas | APK hanya menyediakan native 32-bit ARM lama. | Perlu diuji terhadap kebijakan dan dukungan perangkat; belum terbukti sebagai penyebab crash saat ini. |
 
 ## Validasi yang dilakukan
@@ -62,7 +63,7 @@ Keberhasilan build dan pemasangan hanya membuktikan bahwa paket dapat dibuat dan
 
 ## Langkah lanjutan yang disarankan
 
-1. Buktikan saat runtime apakah `theResourceManager` null ketika `startClet` memanggil `LoadImage`; jika tidak null, rekam nama file, jalur path yang dipilih, dan hasil `File::Open`/dekode.
+1. Buktikan saat runtime nilai `theResourceManager` dan hasil `CS_knlGetResourceID` ketika `startClet` memanggil `LoadImage`; jika manager aktif, rekam nama file, jalur path yang dipilih, dan hasil `File::Open`/dekode.
 2. Verifikasi path aktual, format gambar, dan hasil dekode melalui jalur native yang benar. Jangan menyimpulkan masalahnya hanya dari nama file atau keberadaan aset di APK.
 3. Perbaiki akar masalah atau sediakan aset pengganti yang cocok dengan format yang diharapkan, tanpa melewati lifecycle timer dan memory management.
 4. Setelah perbaikan native terbukti, tangani `DT_TEXTREL` secara terpisah sebelum menaikkan `targetSdk`; uji startup, tampilan nyata (bukan layar hitam), navigasi, dan kestabilan proses pada perangkat.
