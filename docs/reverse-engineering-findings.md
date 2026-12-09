@@ -8,7 +8,7 @@
 
 APK asli dapat dipasang setelah dibuat ulang dengan `targetSdk=22`, tetapi game masih crash saat mulai di Android 14. Menaikkan `targetSdk` ke 23 atau lebih bukan solusi: Android linker menolak `libgame.so` karena `DT_TEXTREL`. Patch eksperimental yang melewati pemanggilan gambar logo juga belum menghasilkan game yang dapat dimainkan.
 
-**Status:** belum ada build yang terbukti berfungsi. APK legacy `HeavyGunner3D-InfinixNote30-Android14-legacy.apk` dipulihkan ke perangkat setelah pengujian diagnostik. Jangan gunakan APK probe atau patch eksperimental sebagai rilis.
+**Status:** belum ada build yang terbukti berfungsi. APK legacy `HeavyGunner3D-InfinixNote30-Android14-legacy.apk` tetap terpasang; APK diagnostik berada di package terpisah `com.heavygunner.nativeprobe`. Jangan gunakan APK probe atau patch eksperimental sebagai rilis.
 
 ## Artefak dan integritas
 
@@ -31,6 +31,10 @@ APK asli dapat dipasang setelah dibuat ulang dengan `targetSdk=22`, tetapi game 
 8. Trace statis mempersempit jalur aset: `LoadFile` memanggil `CS_knlGetResourceID`; fungsi itu mengembalikan `-1` jika global `theResourceManager` null, atau meneruskan permintaan ke `ResourceManager::Add`. `Add` mencoba cache lalu `File::Open`; `File::Open` menyelesaikan path melalui `File::GetFullPathName` sebelum mencoba `open()`.
 9. `File::GetFullPathName` memiliki cabang yang memanggil `CS_fsGetFileDescriptor`/`jGetFileDescriptorEx`, tetapi percobaan runtime tidak merekam callback Java tersebut. Belum diketahui apakah lookup memilih cabang path lain atau callback JNI gagal/terlewati. Ini mempersempit pencarian, bukan membuktikan akar masalah.
 10. Pada jalur statis `nativeInit`, `jGetRenderer` mengembalikan `5`, lalu nilai itu diteruskan ke `InitializeApp`. Jalur tersebut membuat `ResourceManager` dan menulis pointer ke `theResourceManager`; cabang normal `CountryInformation::Initialize` kembali tanpa membersihkan manager. Ini membuat hipotesis manager null kurang mungkin pada jalur startup normal, tetapi pointer belum diperiksa langsung saat runtime dan panggilan lain masih perlu dikesampingkan.
+11. Instrumentasi Java pada APK diagnostik package terpisah merekam `onSurfaceCreated`, `WrapperJinterface.initialize`, pemanggilan `nativeInit`, dan kembalinya `nativeInit`. Sesudahnya proses crash dengan `SIGSEGV` di alamat nol; backtrace menunjukkan `CSOGL_grpGetImageFrameBuffer` dipanggil oleh `CSOGL_grpDrawImage`. Ini memastikan crash terjadi pada jalur render logo setelah inisialisasi native selesai, bukan karena callback GL atau `nativeInit` tidak dijalankan.
+12. Aset `Logo.png.jpg` ternyata PNG paletted 480×320. Mengganti konten aset di APK diagnostik menjadi JPEG RGB 480×320 dengan nama yang sama tidak mengubah crash `CSOGL_grpGetImageFrameBuffer`. Jadi ketidakcocokan ekstensi `.jpg` dengan konten PNG saja bukan perbaikan yang cukup; masalah path, pembacaan, decode, atau handle masih terbuka.
+13. Trampoline native sementara yang dimaksudkan mencatat pemanggilan `LoadFile` tidak menghasilkan log dan mengubah perilaku sehingga proses crash sebelum `nativeInit` kembali. Hasil tersebut tidak valid untuk menyimpulkan apakah `LoadFile` dicapai; library ber-trampoline harus dianggap probe rusak dan tidak digunakan.
+14. Perangkat Android 14 menolak pemasangan ulang package target 22 tanpa opsi ADB `--bypass-low-target-sdk-block`; opsi ini hanya melewati kebijakan pemasangan untuk pengujian lokal, bukan memperbaiki kompatibilitas runtime atau menaikkan target SDK.
 
 ## Patch eksperimental yang tidak berhasil
 
@@ -48,15 +52,16 @@ Keduanya bukan perbaikan. Melewati render atau pembebasan memori dapat merusak a
 | HG-ANDROID14-001 | Blocker | Crash native saat startup ketika `DrawLogo` menggambar handle gambar null. | Belum diperbaiki; penyebab handle null belum diketahui. |
 | HG-ANDROID14-002 | Blocker untuk `targetSdk >= 23` | Linker Android 14 menolak `libgame.so` yang memiliki `DT_TEXTREL`. | Belum diperbaiki; perlu perubahan native yang benar, bukan hanya mengganti target SDK. |
 | HG-MEMORY-001 | Tinggi | Patch no-op logo diikuti abort Scudo `invalid chunk state` pada deallocation. | Akar masalah belum ditentukan; kemungkinan double-free, stale pointer, atau korupsi heap belum dibedakan. |
-| HG-RESOURCE-001 | Tinggi | Jalur pembukaan/dekode aset logo oleh native belum terverifikasi. | Probe `GetFileDescriptor` tidak mencatat pemanggilan; penyebab kegagalan lookup masih belum ditentukan. Manager null kurang mungkin pada jalur `nativeInit` statis, tetapi belum diperiksa saat runtime. |
+| HG-RESOURCE-001 | Tinggi | Handle gambar logo null pada jalur render; penyebabnya belum diketahui. | Crash setelah `nativeInit` kembali terkonfirmasi pada `CSOGL_grpGetImageFrameBuffer`. Mengganti PNG bernama `.jpg` menjadi JPEG tidak menyelesaikan crash. Jalur lookup/dekode, hasil `LoadFile`, dan pointer manager belum terukur; native trampoline saat ini tidak valid. |
 | HG-ABI-001 | Risiko kompatibilitas | APK hanya menyediakan native 32-bit ARM lama. | Perlu diuji terhadap kebijakan dan dukungan perangkat; belum terbukti sebagai penyebab crash saat ini. |
 
 ## Validasi yang dilakukan
 
 - `apktool` berhasil membangun ulang DEX diagnostik.
-- APK probe ditandatangani dan berhasil dipasang pada perangkat melalui ADB.
-- Peluncuran probe menunjukkan crash native yang sama pada `DrawLogo`; instrumentasi Java tidak mengubah gejala utama.
-- APK legacy dipasang kembali setelah pengujian. Perangkat terakhir terdeteksi sebagai `Infinix_X6833B` dengan Android 14.
+- APK probe ditandatangani dan berhasil dipasang berdampingan dengan APK legacy pada package terpisah melalui ADB. Untuk target 22, pemasangan ulang memerlukan `--bypass-low-target-sdk-block` pada perangkat ini.
+- Instrumentasi Java berhasil memverifikasi permukaan GL dan `nativeInit`; dengan library asli proses kembali dari `nativeInit`, lalu crash di `CSOGL_grpGetImageFrameBuffer` saat `CSOGL_grpDrawImage`.
+- Penggantian konten logo PNG menjadi JPEG di probe tidak mengubah crash. Probe native trampoline tidak valid karena mengubah jalannya startup dan tidak boleh dipakai sebagai bukti lookup aset.
+- APK asli tetap tidak berubah (SHA-256 diverifikasi kembali). Perangkat uji terdeteksi sebagai Infinix `X6833B` dengan Android 14.
 - SHA-256 APK asli diperiksa kembali dan tetap sama.
 
 Keberhasilan build dan pemasangan hanya membuktikan bahwa paket dapat dibuat dan dipasang; itu **bukan** bukti bahwa game dapat berjalan.
