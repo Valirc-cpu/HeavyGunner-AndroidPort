@@ -10,7 +10,7 @@ Semua kesimpulan utama dicatat di laporan tersebut. Logcat mentah di `.work/nati
 
 ## Status terakhir
 
-Per 17 Desember 2026, probe diagnostik berhasil membaca offset/length `Logo.png.jpg` dan `UI_loading_eng.png.jpg` setelah callback Java, dan kedua `CreateImageEx` berhasil. Proses tetap abort sekitar 1–2 detik kemudian karena Scudo `invalid chunk state` pada `TM_Run+118`. **Belum ada APK yang terbukti playable.** Lihat laporan utama untuk detail dan batas keyakinan.
+Per 17 Desember 2026, probe pristine dengan patch JNI/timer native mencapai title sekitar 20 detik, tetapi menu/gameplay belum teruji. Pada Android 14/API 34, `WrapperEventHandler.initialize(Z)` memilih `MultiTouchListener` karena `SDK_INT >= 5`; tap satu jari tercatat di Java sebagai event down/up `0x80000004`/`0x80000006`, bukan kode fallback `SingleTouchListener` `0x80000001`/`0x80000003`. `param1=1` adalah pointer-ID+1 dan `param2` mengemas koordinat hasil viewport dalam dua halfword. Trace native statis menunjukkan konversi event EX, tetapi probe gate callback belum menghasilkan marker native, jadi cabang popup/callback yang terjadi saat runtime masih belum diketahui. Screenshot setelah tap tetap `TAP SCREEN`. APK baseline probe telah dipulihkan dan hash perangkat cocok (`5e2d80d8…17f4`); `com.com2us.HG` tidak disentuh. **Belum ada APK yang terbukti playable.** Lihat laporan utama untuk bukti dan batas keyakinan.
 
 ## Batas aman uji perangkat
 
@@ -25,7 +25,7 @@ Per 17 Desember 2026, probe diagnostik berhasil membaca offset/length `Logo.png.
 
 - Baseline probe yang dipulihkan terakhir memiliki SHA-256 `5e2d80d8e580f83062411fbbdbba5d95e88c82bd6572fece7663734dd0ef17f4`. Verifikasi artefak sebelum menggunakannya; jangan menganggap file APK diagnostik sebagai rilis.
 - Opsi `--bypass-low-target-sdk-block` hanya untuk pengujian lokal Android 14. Itu tidak memperbaiki runtime atau membuat APK siap distribusi.
-- Jangan menonaktifkan `free()` atau melewati render sebagai perbaikan. Prioritas investigasi saat ini adalah mencari pemilik node timer invalid di `TM_Run+118`.
+- Jangan menonaktifkan `free()` atau melewati render sebagai perbaikan. Prioritas sekarang: uji hipotesis stale cursor pada hapus-head `TM_Run` di build bersih tanpa wrapper logger; bila Scudo tetap terjadi, instrumentasikan kepemilikan node dari `TM_Set` sampai `free()`.
 
 ## Kriteria klaim selesai
 
