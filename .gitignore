@@ -9,3 +9,6 @@
 .signing-pass
 .env
 .env.*
+
+# Full device logcat captures may contain unrelated app and personal activity.
+.work/native-resource-probe/*.log
