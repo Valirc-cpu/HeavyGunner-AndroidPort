@@ -1,0 +1,2 @@
+    topResumedActivity=ActivityRecord{4348b74 u0 com.heavygunner.nativeprobe/com.com2us.HG.MainActivityGoogle t1717}
+  ResumedActivity: ActivityRecord{4348b74 u0 com.heavygunner.nativeprobe/com.com2us.HG.MainActivityGoogle t1717}

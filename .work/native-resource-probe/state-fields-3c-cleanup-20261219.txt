@@ -1,0 +1,6 @@
+host time: 2026-12-19T22:35:13,021234529+07:00
+device model: Infinix X6833B
+device API: 34
+current user: 0
+installed probe APK: package:/data/app/~~_pu2jOMW5wCSty_eWhzZMg==/com.heavygunner.nativeprobe-dmbsGh6VzjRBgCTUxVncfA==/base.apk
+probe PID: none
